@@ -2,8 +2,8 @@
 
 > The Voice AI Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-11-30T22:44:04.661440+00:00
-Current catalog records: 289
+Snapshot collected: 2026-12-02T07:03:53.233607+00:00
+Current catalog records: 292
 
 ## Sources and interpretation
 
@@ -23,14 +23,14 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 ## Current catalog sample
 
 - [debpalash/VoiceStudio](https://voice.kymatalabs.com/p/debpalash-voicestudio/) — Voice Cloning & Conversion
+- [OpenMontageInc/OpenMontage](https://voice.kymatalabs.com/p/openmontageinc-openmontage/) — Voice Agents & Realtime
 - [jamiepine/voicebox](https://voice.kymatalabs.com/p/jamiepine-voicebox/) — Speech-to-Text
 - [lemomo-ai/lemo-opuscar](https://voice.kymatalabs.com/p/lemomo-ai-lemo-opuscar/) — Voice Agents & Realtime
-- [OpenMontageInc/OpenMontage](https://voice.kymatalabs.com/p/openmontageinc-openmontage/) — Voice Agents & Realtime
 - [ggml-org/whisper.cpp](https://voice.kymatalabs.com/p/ggml-org-whisper-cpp/) — Speech-to-Text
 - [jub0t/Concat](https://voice.kymatalabs.com/p/jub0t-concat/) — Speech-to-Text
-- [bilibili/GPT-SoVITS](https://voice.kymatalabs.com/p/bilibili-gpt-sovits/) — Voice Cloning & Conversion
 - [cjpais/Handy](https://voice.kymatalabs.com/p/cjpais-handy/) — Speech-to-Text
 - [agentscope-ai/agentscope](https://voice.kymatalabs.com/p/agentscope-ai-agentscope/) — Voice Agents & Realtime
+- [bilibili/GPT-SoVITS](https://voice.kymatalabs.com/p/bilibili-gpt-sovits/) — Voice Cloning & Conversion
 - [wquguru/cicada](https://voice.kymatalabs.com/p/wquguru-cicada/) — Speech-to-Text
 - [SYSTRAN/faster-whisper](https://voice.kymatalabs.com/p/systran-faster-whisper/) — Speech-to-Text
 - [DrewThomasson/ebook2audiobook](https://voice.kymatalabs.com/p/drewthomasson-ebook2audiobook/) — Voice Cloning & Conversion
@@ -44,24 +44,24 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [leon-ai/leon](https://voice.kymatalabs.com/p/leon-ai-leon/) — Voice Agents & Realtime
 - [pipecat-ai/pipecat](https://voice.kymatalabs.com/p/pipecat-ai-pipecat/) — Toolkits & Frameworks
 - [k2-fsa/sherpa-onnx](https://voice.kymatalabs.com/p/k2-fsa-sherpa-onnx/) — Toolkits & Frameworks
-- [k2-fsa/OmniVoice](https://voice.kymatalabs.com/p/k2-fsa-omnivoice/) — Voice Cloning & Conversion
 - [livekit/agents](https://voice.kymatalabs.com/p/livekit-agents/) — Toolkits & Frameworks
 - [alphacep/vosk-api](https://voice.kymatalabs.com/p/alphacep-vosk-api/) — Toolkits & Frameworks
 - [krillinai/OpenCreator](https://voice.kymatalabs.com/p/krillinai-opencreator/) — Voice Agents & Realtime
 - [huggingface/speech-to-speech](https://voice.kymatalabs.com/p/huggingface-speech-to-speech/) — Voice Agents & Realtime
+- [k2-fsa/OmniVoice](https://voice.kymatalabs.com/p/k2-fsa-omnivoice/) — Voice Cloning & Conversion
 - [rany2/edge-tts](https://voice.kymatalabs.com/p/rany2-edge-tts/) — Speech-to-Text
 - [OpenWhispr/openwhispr](https://voice.kymatalabs.com/p/openwhispr-openwhispr/) — Speech-to-Text
+- [QuentinFuxa/WhisperLiveKit](https://voice.kymatalabs.com/p/quentinfuxa-whisperlivekit/) — Voice Agents & Realtime
 - [TEN-framework/ten-framework](https://voice.kymatalabs.com/p/ten-framework-ten-framework/) — Toolkits & Frameworks
-- [pyannote/pyannote-audio](https://voice.kymatalabs.com/p/pyannote-pyannote-audio/) — Enhancement & Analysis
 - [Huanshere/VideoLingo](https://voice.kymatalabs.com/p/huanshere-videolingo/) — Speech-to-Text
 - [speechbrain/speechbrain](https://voice.kymatalabs.com/p/speechbrain-speechbrain/) — Toolkits & Frameworks
 - [nexmoe/VidBee](https://voice.kymatalabs.com/p/nexmoe-vidbee/) — Enhancement & Analysis
+- [pyannote/pyannote-audio](https://voice.kymatalabs.com/p/pyannote-pyannote-audio/) — Enhancement & Analysis
 - [snakers4/silero-vad](https://voice.kymatalabs.com/p/snakers4-silero-vad/) — Enhancement & Analysis
 - [espnet/espnet](https://voice.kymatalabs.com/p/espnet-espnet/) — Toolkits & Frameworks
-- [voicepaw/so-vits-svc-fork](https://voice.kymatalabs.com/p/voicepaw-so-vits-svc-fork/) — Voice Cloning & Conversion
+- [QwenAudio/SenseVoice](https://voice.kymatalabs.com/p/qwenaudio-sensevoice/) — Enhancement & Analysis
 - [anomalyco/hex](https://voice.kymatalabs.com/p/anomalyco-hex/) — Speech-to-Text
-- [QuentinFuxa/WhisperLiveKit](https://voice.kymatalabs.com/p/quentinfuxa-whisperlivekit/) — Voice Agents & Realtime
-- [Uberi/speech_recognition](https://voice.kymatalabs.com/p/uberi-speech-recognition/) — Speech-to-Text
+- [voicepaw/so-vits-svc-fork](https://voice.kymatalabs.com/p/voicepaw-so-vits-svc-fork/) — Voice Cloning & Conversion
 
 ## Unranked inclusion-review references
 

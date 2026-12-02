@@ -598,6 +598,29 @@
         }
       ],
       "evidence_sha256": "949c9f1839185bf882d6262970ff9614944c5fc9ad470f1b15bb4f1e50ba507a"
+    },
+    {
+      "slug": "synesthesiam-rhasspy",
+      "entity": "synesthesiam/rhasspy",
+      "canonical_url": "https://voice.kymatalabs.com/p/synesthesiam-rhasspy/",
+      "repository": "https://github.com/synesthesiam/rhasspy",
+      "summary": "Publisher description of synesthesiam/rhasspy: Rhasspy voice assistant for offline home automation. The saved 2026-11-30 catalog classified it under Voice Agents & Realtime.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Voice Agents & Realtime work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements. The publisher has archived the repository, so it is read-only and no longer maintained there.",
+      "last_catalog_snapshot": "2026-11-30T22:44:04.661440+00:00",
+      "reviewed_on": "2026-12-02",
+      "last_successful_source_commit": "7b1f70466a56bd3f0536a083ab7b00c8c333c5e9",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-02 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/synesthesiam/rhasspy/blob/master/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "3566a97c6c9bbf105468d51e350b4b66938cec537ca4af8fd25c8e11ee1c0a5e",
+          "blob_sha": "d7b78f87bd02e17204af55c51b0977bb5996e495"
+        }
+      ],
+      "evidence_sha256": "3566a97c6c9bbf105468d51e350b4b66938cec537ca4af8fd25c8e11ee1c0a5e"
     }
   ],
   "retirements": [],
