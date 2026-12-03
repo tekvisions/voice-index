@@ -621,6 +621,52 @@
         }
       ],
       "evidence_sha256": "3566a97c6c9bbf105468d51e350b4b66938cec537ca4af8fd25c8e11ee1c0a5e"
+    },
+    {
+      "slug": "jxlarrea-voice-satellite-card-integration",
+      "entity": "jxlarrea/voice-satellite-card-integration",
+      "canonical_url": "https://voice.kymatalabs.com/p/jxlarrea-voice-satellite-card-integration/",
+      "repository": "https://github.com/jxlarrea/voice-satellite-card-integration",
+      "summary": "Publisher description of jxlarrea/voice-satellite-card-integration: Voice Satellite turns any tablet, phone, or browser into a hands-free voice assistant for Home Assistant. The saved 2026-12-02 catalog classified it under Voice Agents & Realtime.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Voice Agents & Realtime work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-02T07:03:53.233607+00:00",
+      "reviewed_on": "2026-12-03",
+      "last_successful_source_commit": "729c234631ac07f75bddc1aba7c2dfa5fa9ebb2d",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-03 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/jxlarrea/voice-satellite-card-integration/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "bf93b45653012afc811491819d0e4eb6e9391f91a1267c9ef3cd2333d26aa797",
+          "blob_sha": "398e23b6756b3d430a95f56b83da20f8bb2948a0"
+        }
+      ],
+      "evidence_sha256": "bf93b45653012afc811491819d0e4eb6e9391f91a1267c9ef3cd2333d26aa797"
+    },
+    {
+      "slug": "rapidaai-voice-ai",
+      "entity": "rapidaai/voice-ai",
+      "canonical_url": "https://voice.kymatalabs.com/p/rapidaai-voice-ai/",
+      "repository": "https://github.com/rapidaai/voice-ai",
+      "summary": "Publisher description of rapidaai/voice-ai: Rapida is an open-source, end-to-end voice AI orchestration platform for building real-time conversational voice agents with audio streaming, STT, TTS, VAD, multi-channel integration, agent state management, and observability. The saved 2026-12-02 catalog classified it under Toolkits & Frameworks.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Toolkits & Frameworks work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-02T07:03:53.233607+00:00",
+      "reviewed_on": "2026-12-03",
+      "last_successful_source_commit": "729c234631ac07f75bddc1aba7c2dfa5fa9ebb2d",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-03 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/rapidaai/voice-ai/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "90c10dd0969938f2da8f61fe9e1fc64552a4b9ad425044b29c544a2e2e65b748",
+          "blob_sha": "8dcd99218e8a4796d9ad5ef1e06e3c763bbdb5c6"
+        }
+      ],
+      "evidence_sha256": "90c10dd0969938f2da8f61fe9e1fc64552a4b9ad425044b29c544a2e2e65b748"
     }
   ],
   "retirements": [],
