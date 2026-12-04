@@ -2,8 +2,8 @@
 
 > The Voice AI Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-03T11:46:15.986907+00:00
-Current catalog records: 289
+Snapshot collected: 2026-12-04T18:09:34.732852+00:00
+Current catalog records: 288
 
 ## Sources and interpretation
 
@@ -29,22 +29,22 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [ggml-org/whisper.cpp](https://voice.kymatalabs.com/p/ggml-org-whisper-cpp/) — Speech-to-Text
 - [simplexai-labs/linger](https://voice.kymatalabs.com/p/simplexai-labs-linger/) — Voice Agents & Realtime
 - [cjpais/Handy](https://voice.kymatalabs.com/p/cjpais-handy/) — Speech-to-Text
-- [jub0t/Concat](https://voice.kymatalabs.com/p/jub0t-concat/) — Speech-to-Text
 - [agentscope-ai/agentscope](https://voice.kymatalabs.com/p/agentscope-ai-agentscope/) — Voice Agents & Realtime
+- [Zackriya-Solutions/meetily](https://voice.kymatalabs.com/p/zackriya-solutions-meetily/) — Enhancement & Analysis
+- [jub0t/Concat](https://voice.kymatalabs.com/p/jub0t-concat/) — Speech-to-Text
 - [bilibili/GPT-SoVITS](https://voice.kymatalabs.com/p/bilibili-gpt-sovits/) — Voice Cloning & Conversion
 - [wquguru/cicada](https://voice.kymatalabs.com/p/wquguru-cicada/) — Speech-to-Text
-- [SYSTRAN/faster-whisper](https://voice.kymatalabs.com/p/systran-faster-whisper/) — Speech-to-Text
 - [DrewThomasson/ebook2audiobook](https://voice.kymatalabs.com/p/drewthomasson-ebook2audiobook/) — Voice Cloning & Conversion
-- [JosssphZhou/poki](https://voice.kymatalabs.com/p/josssphzhou-poki/) — Voice Agents & Realtime
 - [OpenBMB/VoxCPM](https://voice.kymatalabs.com/p/openbmb-voxcpm/) — Text-to-Speech
-- [fishaudio/fish-speech](https://voice.kymatalabs.com/p/fishaudio-fish-speech/) — Text-to-Speech
-- [Zackriya-Solutions/meetily](https://voice.kymatalabs.com/p/zackriya-solutions-meetily/) — Enhancement & Analysis
-- [m-bain/whisperX](https://voice.kymatalabs.com/p/m-bain-whisperx/) — Enhancement & Analysis
+- [SYSTRAN/faster-whisper](https://voice.kymatalabs.com/p/systran-faster-whisper/) — Speech-to-Text
 - [jianchang512/pyvideotrans](https://voice.kymatalabs.com/p/jianchang512-pyvideotrans/) — Speech-to-Text
 - [NVIDIA-NeMo/Speech](https://voice.kymatalabs.com/p/nvidia-nemo-speech/) — Toolkits & Frameworks
 - [leon-ai/leon](https://voice.kymatalabs.com/p/leon-ai-leon/) — Voice Agents & Realtime
 - [pipecat-ai/pipecat](https://voice.kymatalabs.com/p/pipecat-ai-pipecat/) — Toolkits & Frameworks
 - [k2-fsa/sherpa-onnx](https://voice.kymatalabs.com/p/k2-fsa-sherpa-onnx/) — Toolkits & Frameworks
+- [JosssphZhou/poki](https://voice.kymatalabs.com/p/josssphzhou-poki/) — Voice Agents & Realtime
+- [fishaudio/fish-speech](https://voice.kymatalabs.com/p/fishaudio-fish-speech/) — Text-to-Speech
+- [m-bain/whisperX](https://voice.kymatalabs.com/p/m-bain-whisperx/) — Enhancement & Analysis
 - [livekit/agents](https://voice.kymatalabs.com/p/livekit-agents/) — Toolkits & Frameworks
 - [alphacep/vosk-api](https://voice.kymatalabs.com/p/alphacep-vosk-api/) — Toolkits & Frameworks
 - [krillinai/OpenCreator](https://voice.kymatalabs.com/p/krillinai-opencreator/) — Voice Agents & Realtime
@@ -54,14 +54,14 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [OpenWhispr/openwhispr](https://voice.kymatalabs.com/p/openwhispr-openwhispr/) — Speech-to-Text
 - [QuentinFuxa/WhisperLiveKit](https://voice.kymatalabs.com/p/quentinfuxa-whisperlivekit/) — Voice Agents & Realtime
 - [TEN-framework/ten-framework](https://voice.kymatalabs.com/p/ten-framework-ten-framework/) — Toolkits & Frameworks
-- [pyannote/pyannote-audio](https://voice.kymatalabs.com/p/pyannote-pyannote-audio/) — Enhancement & Analysis
 - [Huanshere/VideoLingo](https://voice.kymatalabs.com/p/huanshere-videolingo/) — Speech-to-Text
-- [speechbrain/speechbrain](https://voice.kymatalabs.com/p/speechbrain-speechbrain/) — Toolkits & Frameworks
-- [nexmoe/VidBee](https://voice.kymatalabs.com/p/nexmoe-vidbee/) — Enhancement & Analysis
+- [pyannote/pyannote-audio](https://voice.kymatalabs.com/p/pyannote-pyannote-audio/) — Enhancement & Analysis
 - [espnet/espnet](https://voice.kymatalabs.com/p/espnet-espnet/) — Toolkits & Frameworks
 - [QwenAudio/SenseVoice](https://voice.kymatalabs.com/p/qwenaudio-sensevoice/) — Enhancement & Analysis
 - [anomalyco/hex](https://voice.kymatalabs.com/p/anomalyco-hex/) — Speech-to-Text
-- [getopenscreen/openscreen](https://voice.kymatalabs.com/p/getopenscreen-openscreen/) — Speech-to-Text
+- [voicepaw/so-vits-svc-fork](https://voice.kymatalabs.com/p/voicepaw-so-vits-svc-fork/) — Voice Cloning & Conversion
+- [speechbrain/speechbrain](https://voice.kymatalabs.com/p/speechbrain-speechbrain/) — Toolkits & Frameworks
+- [nexmoe/VidBee](https://voice.kymatalabs.com/p/nexmoe-vidbee/) — Enhancement & Analysis
 
 ## Unranked inclusion-review references
 
