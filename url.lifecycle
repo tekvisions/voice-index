@@ -667,6 +667,75 @@
         }
       ],
       "evidence_sha256": "90c10dd0969938f2da8f61fe9e1fc64552a4b9ad425044b29c544a2e2e65b748"
+    },
+    {
+      "slug": "ayush0chaudhary-blurr",
+      "entity": "Ayush0Chaudhary/blurr",
+      "canonical_url": "https://voice.kymatalabs.com/p/ayush0chaudhary-blurr/",
+      "repository": "https://github.com/Ayush0Chaudhary/blurr",
+      "summary": "Publisher description of Ayush0Chaudhary/blurr: This app can now use Android, just like a human. The saved 2026-12-05 catalog classified it under Voice Agents & Realtime.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Voice Agents & Realtime work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-05T18:12:21.669606+00:00",
+      "reviewed_on": "2026-12-06",
+      "last_successful_source_commit": "95d07f4aa382a948502a2120c641b1bf51b2f34e",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-06 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/Ayush0Chaudhary/blurr/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "8d4389e57860636cd97709db2610a4c6f6bc21701e400e9f0ee4c625393c7861",
+          "blob_sha": "fa11c0c61e1c051b958970349fca94704462e8ed"
+        }
+      ],
+      "evidence_sha256": "8d4389e57860636cd97709db2610a4c6f6bc21701e400e9f0ee4c625393c7861"
+    },
+    {
+      "slug": "travisvn-chatterbox-tts-api",
+      "entity": "travisvn/chatterbox-tts-api",
+      "canonical_url": "https://voice.kymatalabs.com/p/travisvn-chatterbox-tts-api/",
+      "repository": "https://github.com/travisvn/chatterbox-tts-api",
+      "summary": "Publisher description of travisvn/chatterbox-tts-api: Local, OpenAI-compatible text-to-speech (TTS) API using Chatterbox, enabling users to generate voice cloned speech anywhere the OpenAI API is used (e.g. Open WebUI, AnythingLLM, etc.). The saved 2026-12-05 catalog classified it under Voice Cloning & Conversion.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Voice Cloning & Conversion work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-05T18:12:21.669606+00:00",
+      "reviewed_on": "2026-12-06",
+      "last_successful_source_commit": "95d07f4aa382a948502a2120c641b1bf51b2f34e",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-06 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/travisvn/chatterbox-tts-api/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "0f4fb31f61744751e0b85e6eacb3a867d165fceb3cf8c76f0d6c9631040802d2",
+          "blob_sha": "40c4cba5b69ed4f851f1d8453faca4b8be40cf8f"
+        }
+      ],
+      "evidence_sha256": "0f4fb31f61744751e0b85e6eacb3a867d165fceb3cf8c76f0d6c9631040802d2"
+    },
+    {
+      "slug": "zavora-ai-adk-rust",
+      "entity": "zavora-ai/adk-rust",
+      "canonical_url": "https://voice.kymatalabs.com/p/zavora-ai-adk-rust/",
+      "repository": "https://github.com/zavora-ai/adk-rust",
+      "summary": "Publisher description of zavora-ai/adk-rust: Rust Agent Development Kit (ADK-Rust): Build AI agents in Rust with modular components for models, tools, memory, realtime voice, and more. ADK-Rust is a flexible framework for developing AI agents with simplicity and power. Model-agnostic, deployment-agnostic, optimized for frontier AI models. Includes support for real-time voice agents. The saved 2026-12-05 catalog classified it under Toolkits & Frameworks.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Toolkits & Frameworks work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-05T18:12:21.669606+00:00",
+      "reviewed_on": "2026-12-06",
+      "last_successful_source_commit": "95d07f4aa382a948502a2120c641b1bf51b2f34e",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-06 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/zavora-ai/adk-rust/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "c2f8e3e5d00da1e944ad19f36484deab50bb4b071042a90b7755d40d64546ec0",
+          "blob_sha": "2dc95afb44819794ba5262ef2bb87bce4bef3269"
+        }
+      ],
+      "evidence_sha256": "c2f8e3e5d00da1e944ad19f36484deab50bb4b071042a90b7755d40d64546ec0"
     }
   ],
   "retirements": [],
