@@ -736,6 +736,51 @@
         }
       ],
       "evidence_sha256": "c2f8e3e5d00da1e944ad19f36484deab50bb4b071042a90b7755d40d64546ec0"
+    },
+    {
+      "slug": "bolna-ai-bolna",
+      "entity": "bolna-ai/bolna",
+      "canonical_url": "https://voice.kymatalabs.com/p/bolna-ai-bolna/",
+      "repository": "https://github.com/bolna-ai/bolna",
+      "summary": "Publisher description of bolna-ai/bolna: Conversational voice AI agents. The saved 2026-12-06 catalog classified it under Voice Agents & Realtime.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Voice Agents & Realtime work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-06T18:00:37.109495+00:00",
+      "reviewed_on": "2026-12-07",
+      "last_successful_source_commit": "4fa06b12ee3baa934d6a2a2532da243ee3437b78",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-07 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/bolna-ai/bolna/blob/master/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "95e0ae28f3a75389157cafcb9a50af8b7483c1e255eb67a4a230df5f08ecdbd4",
+          "blob_sha": "3ce8f656b693fcaa5f2bcbbfad8f576290326efa"
+        }
+      ],
+      "evidence_sha256": "95e0ae28f3a75389157cafcb9a50af8b7483c1e255eb67a4a230df5f08ecdbd4"
+    },
+    {
+      "slug": "debpalash-voicestudio",
+      "entity": "debpalash/VoiceStudio",
+      "canonical_url": "https://voice.kymatalabs.com/p/debpalash-voicestudio/",
+      "repository": "https://github.com/debpalash/VoiceStudio",
+      "summary": "The saved 2026-12-06 catalog classified debpalash/VoiceStudio under Voice Cloning & Conversion and recorded the publisher description: VoiceStudio is the open-source, fully-local ElevenLabs alternative, voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages. The publisher repository returned HTTP 404 on the GitHub API during the 2026-12-07 check; that does not establish whether it was deleted, renamed without a redirect or made private.",
+      "selection_context": "Use this dated reference to trace the previously indexed project and its historical catalog classification; choose a currently available alternative from the ranked catalog.",
+      "limitations": "The publisher source is currently unavailable, so this reference relies on an archived copy of its page from December 2026. Current documentation, installation, licensing and maintenance could not be verified. No current rank or momentum score is assigned, and no runtime test or benchmark is claimed.",
+      "last_catalog_snapshot": "2026-12-06T18:00:37.109495+00:00",
+      "reviewed_on": "2026-12-07",
+      "last_successful_source_commit": "4fa06b12ee3baa934d6a2a2532da243ee3437b78",
+      "decision": "Preserve the existing published URL as a dated historical reference while the publisher source is unavailable.",
+      "upstream_status": "publisher source unavailable (HTTP 404) on the 2026-12-07 automated check; archived copy used",
+      "primary_sources": [
+        {
+          "url": "https://web.archive.org/web/20261205193749/https://github.com/debpalash/VoiceStudio",
+          "title": "Archived publisher page (Wayback Machine capture 2026-12-05)",
+          "evidence_sha256": "2d0de4a5321840bf41903184300fc2a61e7b86367685b95950eadcbbc7955dab"
+        }
+      ],
+      "evidence_sha256": "2d0de4a5321840bf41903184300fc2a61e7b86367685b95950eadcbbc7955dab"
     }
   ],
   "retirements": [],
