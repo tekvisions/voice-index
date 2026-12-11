@@ -20,6 +20,34 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [Current source snapshot (JSON)](https://voice.kymatalabs.com/data.json)
 - [Sitemap of published pages](https://voice.kymatalabs.com/sitemap.xml)
 
+## Editor-reviewed projects
+
+- [whisper.cpp](https://voice.kymatalabs.com/p/ggml-org-whisper-cpp/) — Dependency-free C/C++ Whisper inference for laptops, phones and servers.
+- [Mycroft Core](https://voice.kymatalabs.com/p/mycroftai-mycroft-core/) — The archived open-source voice assistant, succeeded by OpenVoiceOS and Neon.
+- [OpenAI Whisper](https://voice.kymatalabs.com/p/openai-whisper/) — The reference implementation of OpenAI's multilingual speech recognition model.
+- [so-vits-svc-fork](https://voice.kymatalabs.com/p/voicepaw-so-vits-svc-fork/) — A realtime-capable fork of so-vits-svc for singing voice conversion, no longer maintained.
+- [RVC WebUI](https://voice.kymatalabs.com/p/rvc-project-retrieval-based-voice-conversion-webui/) — Retrieval-based voice conversion that trains usable models from about ten minutes of audio.
+- [Silero VAD](https://voice.kymatalabs.com/p/snakers4-silero-vad/) — A small, accurate pre-trained voice activity detector that runs on CPU.
+- [MetaVoice-1B](https://voice.kymatalabs.com/p/metavoiceio-metavoice-src/) — An Apache-2.0 1.2B-parameter text-to-speech model focused on expressive English.
+- [Const-me Whisper](https://voice.kymatalabs.com/p/const-me-whisper/) — A Windows GPU port of Whisper using Direct3D compute, no longer updated by its author.
+- [Coqui TTS](https://voice.kymatalabs.com/p/coqui-ai-tts/) — A deep-learning text-to-speech toolkit with XTTS, unmaintained since Coqui shut down.
+- [Kokoro-FastAPI](https://voice.kymatalabs.com/p/remsky-kokoro-fastapi/) — A Dockerised, OpenAI-compatible speech API for the small Kokoro-82M TTS model.
+- [Kaldi](https://voice.kymatalabs.com/p/kaldi-asr-kaldi/) — The classic speech recognition research toolkit, succeeded by next-generation Kaldi projects.
+- [VALL-E X (open)](https://voice.kymatalabs.com/p/plachtaa-vall-e-x/) — An archived open reimplementation of Microsoft's VALL-E X multilingual zero-shot TTS.
+- [Mozilla TTS](https://voice.kymatalabs.com/p/mozilla-tts/) — Mozilla's deep-learning TTS library, the predecessor of Coqui TTS, now inactive.
+- [IndexTTS](https://voice.kymatalabs.com/p/index-tts-index-tts/) — Controllable zero-shot text-to-speech that clones a voice from one reference clip.
+- [Speech To Speech](https://voice.kymatalabs.com/p/huggingface-speech-to-speech/) — Hugging Face's fully local, swappable voice agent pipeline that speaks the OpenAI Realtime protocol.
+- [faster-whisper](https://voice.kymatalabs.com/p/systran-faster-whisper/) — A CTranslate2 reimplementation of Whisper that is faster and lighter on memory.
+- [SpeechBrain](https://voice.kymatalabs.com/p/speechbrain-speechbrain/) — An all-in-one PyTorch toolkit for speech recognition, speaker and enhancement research.
+- [NeMo Speech](https://voice.kymatalabs.com/p/nvidia-nemo-speech/) — NVIDIA's speech AI framework for training and deploying ASR and TTS at scale.
+- [Pipecat](https://voice.kymatalabs.com/p/pipecat-ai-pipecat/) — An open-source Python framework for realtime voice and multimodal agents, maintained by Daily.
+- [LiveKit Agents](https://voice.kymatalabs.com/p/livekit-agents/) — A framework for realtime voice, video and multimodal agents running as LiveKit participants.
+- [WhisperX](https://voice.kymatalabs.com/p/m-bain-whisperx/) — Whisper transcription with accurate word-level timestamps and speaker diarisation.
+- [Fish Speech](https://voice.kymatalabs.com/p/fishaudio-fish-speech/) — An open text-to-speech system with strong multilingual voice cloning under a community licence.
+- [Piper](https://voice.kymatalabs.com/p/rhasspy-piper/) — A fast local neural text-to-speech engine; development has moved to OHF-Voice/piper1-gpl.
+- [sherpa-onnx](https://voice.kymatalabs.com/p/k2-fsa-sherpa-onnx/) — Offline speech recognition, synthesis, diarisation and VAD on almost any device, from next-gen Kaldi.
+- [pyannote.audio](https://voice.kymatalabs.com/p/pyannote-pyannote-audio/) — The standard open-source toolkit for speaker diarisation, with pretrained pipelines.
+
 ## Current catalog sample
 
 - [debpalash/VoiceStudio](https://voice.kymatalabs.com/p/debpalash-voicestudio/) — Voice Cloning & Conversion

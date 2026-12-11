@@ -99,6 +99,8 @@ def apply(root):
         if url.netloc!=host:raise ValueError('Quality pass accepts only existing same-host sitemap routes')
         path=root/url.path.strip('/')/'index.html' if url.path!='/' else root/'index.html'
         paths.add(checked_path(root,path))
+    import curation
+    paths.update(checked_path(root,path) for path in curation.noindex_pages(root))
     # Validate every output/ancestor before enhancing or mutating even one page.
     for path in paths:checked_path(root,path)
     updates={}

@@ -137,7 +137,18 @@ def verify(root=ROOT):
         if decision.get('action') != 'retire' or not all(decision.get(key) for key in ('canonical_url', 'reason', 'reviewed_on', 'primary_source')):
             raise ValueError('URL retirement requires an explicit reviewed reason and source')
         explicit[decision['canonical_url']] = decision
-    unexplained = removed - set(explicit)
+    noindexed = set()
+    if rules.get('noindex_policy'):
+        decision = rules['noindex_policy']
+        if decision.get('action') != 'noindex-follow' or not all(decision.get(key) for key in ('reason', 'reviewed_on', 'primary_source', 'approved_by')):
+            raise ValueError('Noindex policy requires an explicit reviewed reason, source and approval')
+        date.fromisoformat(decision['reviewed_on'])
+        import curation
+        for canonical in removed - set(explicit):
+            page = root / urlparse(canonical).path.lstrip('/') / 'index.html'
+            if page.is_file() and not page.is_symlink() and curation.is_noindex_follow(page.read_text(encoding='utf-8')):
+                noindexed.add(canonical)
+    unexplained = removed - set(explicit) - noindexed
     if unexplained:
         raise ValueError('Protected captured/planned URLs need a retention/retirement decision before release: ' + ', '.join(sorted(unexplained)))
     for canonical in planned:
@@ -145,7 +156,7 @@ def verify(root=ROOT):
         if parsed.scheme != 'https' or parsed.netloc != rules['host']:
             raise ValueError('Planned sitemap contains an off-host URL')
     return {'published_capture_count': len(rules['captured_public_urls']), 'protected_release_count': len(protected), 'planned_count': len(planned),
-            'newly_added': sorted(planned - set(rules['captured_public_urls'])), 'explicitly_retired': sorted(removed), 'reviewed_proposed_aliases': len(alias_decisions)}
+            'newly_added': sorted(planned - set(rules['captured_public_urls'])), 'explicitly_retired': sorted(removed - noindexed), 'noindexed_not_listed': len(noindexed), 'reviewed_proposed_aliases': len(alias_decisions)}
 
 
 if __name__ == '__main__':
