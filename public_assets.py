@@ -55,6 +55,12 @@ def planned_files(root=ROOT):
             raise ValueError('Unsupported public sitemap shape: ' + name)
         if not safe_file(root, name): raise ValueError('Missing sitemap output: ' + name)
         files.add(name)
+    import curation
+    for path in curation.noindex_pages(root):
+        name = path.relative_to(root).as_posix()
+        if not (SAFE_DETAIL.fullmatch(name) or SAFE_PAGE.fullmatch(name)) or not safe_file(root, name):
+            raise ValueError('Unsupported noindex page: ' + name)
+        files.add(name)
     # New badges must correspond to current or explicitly registered entities.
     for name in list(files):
         if SAFE_DETAIL.fullmatch(name):
@@ -66,7 +72,7 @@ def planned_files(root=ROOT):
 def fingerprint(root, files):
     # Build/tooling inputs stay private but participate in freshness checks.
     inputs = {p.name for p in root.iterdir() if (p.is_file() or p.is_symlink()) and (p.suffix == '.py' or p.name in
-              {'home.template', 'selection.guide', 'url.lifecycle', 'inclusion.policy', 'public.assets'})}
+              {'home.template', 'selection.guide', 'url.lifecycle', 'inclusion.policy', 'public.assets', 'editorial.json'})}
     inputs |= {name for name in ('repos.json',) if (root / name).exists() or (root / name).is_symlink()}
     inputs |= set(files)
     for name in inputs:

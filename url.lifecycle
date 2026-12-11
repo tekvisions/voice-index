@@ -848,5 +848,13 @@
     }
   ],
   "site_name": "The Voice AI Index",
-  "detail_prefix": "p"
+  "detail_prefix": "p",
+  "noindex_policy": {
+    "action": "noindex-follow",
+    "scope": "Generated GitHub-mirror detail pages without original editorial analysis stay published and linked but emit robots noindex,follow and are not listed in sitemap.xml. Only the home guide and the editor-reviewed pages in editorial.json are listed.",
+    "reason": "Google November 2026 core update dropped this host to Crawled - currently not indexed; thin mirrors duplicate GitHub metadata. Concentrate crawl and quality signals on original editorial pages.",
+    "reviewed_on": "2026-12-11",
+    "primary_source": "https://developers.google.com/search/docs/crawling-indexing/block-indexing",
+    "approved_by": "Niko Pamboukas, 2026-12-11 (t179u)"
+  }
 }

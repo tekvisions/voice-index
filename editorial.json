@@ -1,0 +1,2183 @@
+{
+ "reviewed_on": "2026-12-11",
+ "policy": "Only the home guide and these editor-reviewed pages are indexable and listed in sitemap.xml; other generated catalog pages are noindex,follow. Reviewed pages stay pinned even if a project leaves the daily snapshot.",
+ "home": {
+  "title": "Open-Source Voice AI Tools Compared: Editor's Guide",
+  "description": "Editor's guide to open-source voice AI: Whisper ports, text-to-speech, voice cloning and voice agent frameworks, plus a daily GitHub momentum index.",
+  "heading": "How to choose open-source voice AI tools in 2026",
+  "intro": [
+   "Voice AI splits into a few jobs: detecting speech, turning speech into text, turning text into speech, changing one voice into another, and stitching all of it into a conversation. Most products combine several tools, so the right question is which tool fits each stage of your pipeline. This guide covers the projects we have reviewed by hand; the ranked catalog below it is a daily snapshot of GitHub activity and is a discovery aid, not a quality verdict.",
+   "For speech-to-text, OpenAI's [[openai-whisper|Whisper]] remains the reference model, but most teams deploy a faster port: [[systran-faster-whisper|faster-whisper]] on Python servers, [[ggml-org-whisper-cpp|whisper.cpp]] in native apps, [[m-bain-whisperx|WhisperX]] when word timing and speaker labels matter, and [[k2-fsa-sherpa-onnx|sherpa-onnx]] on mobile and embedded hardware. For text-to-speech, small fast voices like [[rhasspy-piper|Piper]] and [[remsky-kokoro-fastapi|Kokoro]] sit at one end and controllable cloning models such as [[index-tts-index-tts|IndexTTS]] and [[fishaudio-fish-speech|Fish Speech]] at the other.",
+   "Two cautions apply across the field. Several well-known projects are archived or frozen, including [[mycroftai-mycroft-core|Mycroft]], [[coqui-ai-tts|Coqui TTS]] and the original Piper repository, so check maintenance status before building on them. And many newer models ship under community or research licences rather than standard open-source ones, so read the licence before you ship. Any tool that clones or converts voices needs the speaker's consent."
+  ],
+  "use_cases": [
+   {
+    "need": "Transcribe recordings",
+    "advice": "Use [[systran-faster-whisper|faster-whisper]] on servers or [[ggml-org-whisper-cpp|whisper.cpp]] locally; add [[m-bain-whisperx|WhisperX]] for subtitles and speaker labels."
+   },
+   {
+    "need": "Know who spoke when",
+    "advice": "[[pyannote-pyannote-audio|pyannote.audio]] is the standard open diarisation toolkit; keep speakers on separate channels when you can."
+   },
+   {
+    "need": "Build a realtime voice agent",
+    "advice": "[[pipecat-ai-pipecat|Pipecat]] or [[livekit-agents|LiveKit Agents]] for production; [[huggingface-speech-to-speech|Speech To Speech]] for a fully local prototype. Put [[snakers4-silero-vad|Silero VAD]] in front of recognition."
+   },
+   {
+    "need": "Give an app a voice",
+    "advice": "[[rhasspy-piper|Piper]] for tiny devices, [[remsky-kokoro-fastapi|Kokoro-FastAPI]] for an OpenAI-style self-hosted API, [[index-tts-index-tts|IndexTTS]] when you need a specific voice with emotion control."
+   },
+   {
+    "need": "Convert or clone a voice",
+    "advice": "[[rvc-project-retrieval-based-voice-conversion-webui|RVC]] converts voices from small datasets; [[fishaudio-fish-speech|Fish Speech]] clones from short samples. Get consent and check licences first."
+   },
+   {
+    "need": "Train or fine-tune your own models",
+    "advice": "[[nvidia-nemo-speech|NeMo Speech]] on NVIDIA GPUs, [[speechbrain-speechbrain|SpeechBrain]] for research across many tasks, and [[kaldi-asr-kaldi|Kaldi]] only for legacy systems."
+   }
+  ],
+  "picks_heading": "Editor-reviewed projects",
+  "groups": [
+   {
+    "title": "Speech-to-text",
+    "slugs": [
+     "openai-whisper",
+     "ggml-org-whisper-cpp",
+     "systran-faster-whisper",
+     "m-bain-whisperx",
+     "const-me-whisper",
+     "k2-fsa-sherpa-onnx"
+    ]
+   },
+   {
+    "title": "Text-to-speech",
+    "slugs": [
+     "rhasspy-piper",
+     "remsky-kokoro-fastapi",
+     "index-tts-index-tts",
+     "fishaudio-fish-speech",
+     "metavoiceio-metavoice-src",
+     "coqui-ai-tts",
+     "mozilla-tts",
+     "plachtaa-vall-e-x"
+    ]
+   },
+   {
+    "title": "Voice conversion",
+    "slugs": [
+     "rvc-project-retrieval-based-voice-conversion-webui",
+     "voicepaw-so-vits-svc-fork"
+    ]
+   },
+   {
+    "title": "Voice agents and assistants",
+    "slugs": [
+     "pipecat-ai-pipecat",
+     "livekit-agents",
+     "huggingface-speech-to-speech",
+     "mycroftai-mycroft-core"
+    ]
+   },
+   {
+    "title": "Toolkits and audio analysis",
+    "slugs": [
+     "snakers4-silero-vad",
+     "pyannote-pyannote-audio",
+     "speechbrain-speechbrain",
+     "nvidia-nemo-speech",
+     "kaldi-asr-kaldi"
+    ]
+   }
+  ],
+  "method": "How we pick reviews: we write original analysis for the voice projects searchers and builders ask about most, checked against each project's README, documentation, licence and repository status on the review date. We do not run benchmarks or accept payment for coverage. Pages without an editor review remain available from the catalog as data records."
+ },
+ "pages": [
+  {
+   "slug": "ggml-org-whisper-cpp",
+   "name": "whisper.cpp",
+   "blurb": "Dependency-free C/C++ Whisper inference for laptops, phones and servers.",
+   "title": "whisper.cpp review: fast local Whisper transcription",
+   "description": "whisper.cpp review: how the C/C++ port runs Whisper speech recognition locally on CPUs, Apple Silicon and GPUs, its tradeoffs, and faster-whisper alternatives.",
+   "heading": "whisper.cpp is the default way to run Whisper locally",
+   "lede": "whisper.cpp reimplements OpenAI's Whisper speech recognition model in plain C and C++ with no runtime dependencies. It is the engine behind a large share of offline transcription apps.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "It runs Whisper models on ordinary CPUs with AVX or ARM NEON, on Apple Silicon through Metal and Core ML, and on GPUs through backends such as Vulkan and CUDA. Integer quantisation shrinks models so larger ones fit on modest hardware, and the library avoids memory allocations at runtime. It is MIT licensed and maintained by the ggml organisation, which also maintains llama.cpp."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "App developers who need transcription inside a desktop, mobile or embedded product without shipping Python, and anyone who wants private, offline speech-to-text on a laptop.",
+      "Typical products include dictation tools, meeting note apps, subtitle generators and voice commands on single-board computers, where a single native binary is far easier to distribute than a Python environment."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "On NVIDIA servers, [[systran-faster-whisper|faster-whisper]] is often the more convenient high-throughput choice for Python pipelines. [[m-bain-whisperx|WhisperX]] adds word-level timestamps and speaker labels that whisper.cpp does not provide on its own. For many languages and tasks beyond Whisper, [[k2-fsa-sherpa-onnx|sherpa-onnx]] covers more model families. Like every Whisper variant, it can hallucinate text during long silences, so pair it with a voice activity detector such as [[snakers4-silero-vad|Silero VAD]]."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Transcribe a set of your own recordings with two or three model sizes and quantisation levels, and compare word error rate and speed on your target hardware. Check memory use on the smallest device you support. If you build a mobile app, test the Core ML or Metal paths on real phones, since thermal throttling changes sustained performance. Keep the model files and their checksums under version control so builds are reproducible."
+     ]
+    }
+   ],
+   "choose": [
+    "You need offline transcription in a native app or device.",
+    "Apple Silicon or CPU-only hardware is your target.",
+    "You want one small dependency-free library."
+   ],
+   "skip": [
+    "You need diarisation and word timestamps out of the box.",
+    "Your stack is Python on NVIDIA GPUs and throughput is the priority.",
+    "Streaming with very low latency is the core requirement."
+   ],
+   "snapshot": {
+    "slug": "ggml-org-whisper-cpp",
+    "name": "whisper.cpp",
+    "full_name": "ggml-org/whisper.cpp",
+    "owner": "ggml-org",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/134263123?v=4",
+    "url": "https://github.com/ggml-org/whisper.cpp",
+    "description": "Port of OpenAI's Whisper model in C/C++",
+    "category": "Speech-to-Text",
+    "stars": 56091,
+    "forks": 6430,
+    "momentum": 83,
+    "rank": 4,
+    "language": "C++",
+    "license": "MIT",
+    "topics": [
+     "inference",
+     "openai",
+     "speech-recognition",
+     "speech-to-text",
+     "transformer",
+     "whisper"
+    ],
+    "pushed_at": "2026-12-10T14:20:05Z",
+    "created_at": "2022-09-25T18:26:37Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "mycroftai-mycroft-core",
+   "name": "Mycroft Core",
+   "blurb": "The archived open-source voice assistant, succeeded by OpenVoiceOS and Neon.",
+   "title": "Mycroft Core review: archived, plus successor options",
+   "description": "Mycroft Core review: the open-source voice assistant is archived and unmaintained. What that means, and how OpenVoiceOS, Neon and Home Assistant compare.",
+   "heading": "Mycroft Core is archived: use a successor instead",
+   "lede": "Mycroft was one of the best-known open-source voice assistants, with its own smart speakers. The repository is now archived, and its README says it is no longer maintained and probably will not work on current systems.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "Mycroft Core provided wake-word detection, speech recognition, intent parsing and a skills system for a privacy-focused assistant. The company behind it wound down, and the Apache-2.0 code remains available for reference."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Today it fits only people studying its architecture or maintaining old devices. The README itself recommends OpenVoiceOS and Neon Core as spiritual successors, and some of the original code lives on in those projects.",
+      "If you own a Mark II or older Mycroft device, the successor communities document how to keep hardware useful, which is a better path than trying to revive the original software stack."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "For a maintained open-source assistant, OpenVoiceOS and Neon continue the Mycroft approach. Home Assistant's voice features combine speech recognition with local text-to-speech such as [[rhasspy-piper|Piper]]. Developers building their own assistant can assemble components: [[snakers4-silero-vad|Silero VAD]] for detecting speech, [[ggml-org-whisper-cpp|whisper.cpp]] for transcription, and a voice agent framework like [[pipecat-ai-pipecat|Pipecat]] to tie them together."
+     ]
+    },
+    {
+     "heading": "A practical migration path",
+     "body": [
+      "If you depend on Mycroft today, list the skills you actually use and check whether OpenVoiceOS or Neon provides equivalents. Avoid exposing an unmaintained assistant to the internet, since its dependencies will not receive security fixes. Export any custom skills and settings before migrating. For new builds, decide first whether you want a ready assistant or a component stack you control."
+     ]
+    },
+    {
+     "heading": "Where it fits in a voice stack",
+     "body": [
+      "Mycroft was a complete stack: wake word, recognition, intent handling, skills and speech output in one package. Modern builds usually split those jobs between specialised tools, which is more flexible but means you choose and maintain each piece yourself."
+     ]
+    }
+   ],
+   "choose": [
+    "You are studying how a full open-source assistant was designed.",
+    "You maintain legacy Mycroft hardware during migration.",
+    "You need its code as a reference for a successor project."
+   ],
+   "skip": [
+    "You are building a new voice assistant.",
+    "The device will be internet-facing.",
+    "You need support or security updates."
+   ],
+   "snapshot": {
+    "slug": "mycroftai-mycroft-core",
+    "name": "mycroft-core",
+    "full_name": "MycroftAI/mycroft-core",
+    "owner": "MycroftAI",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/14171097?v=4",
+    "url": "https://github.com/MycroftAI/mycroft-core",
+    "description": "Mycroft Core, the Mycroft Artificial Intelligence platform.",
+    "category": "Speech-to-Text",
+    "stars": 6606,
+    "forks": 1287,
+    "momentum": 41,
+    "rank": 193,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "topics": [
+     "ai",
+     "arch",
+     "artificial-intelligence",
+     "fedora",
+     "hacktoberfest",
+     "linux",
+     "natural-language",
+     "natural-language-processing",
+     "nlp",
+     "open-source",
+     "oss",
+     "personal-assistant",
+     "python",
+     "raspberry-pi",
+     "skills",
+     "voice-as-an-interface",
+     "voice-assistant"
+    ],
+    "pushed_at": "2024-09-08T08:02:02Z",
+    "created_at": "2016-05-20T14:11:07Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "openai-whisper",
+   "name": "OpenAI Whisper",
+   "blurb": "The reference implementation of OpenAI's multilingual speech recognition model.",
+   "title": "OpenAI Whisper review: reference speech recognition",
+   "description": "OpenAI Whisper review: what the open model does well, multilingual transcription and translation, why most teams deploy a faster port, and how to choose one.",
+   "heading": "OpenAI Whisper is the reference; most people run a faster port",
+   "lede": "Whisper is the general-purpose speech recognition model OpenAI released with code and weights. The original repository is the reference PyTorch implementation that most other Whisper projects build on.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "Whisper transcribes many languages, translates speech into English and identifies the spoken language, using a Transformer trained on a large and diverse audio dataset. Several model sizes trade accuracy against speed. The code and weights are MIT licensed, and the repository last saw activity in August 2026."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Researchers who need the canonical behaviour, people transcribing occasional files with a simple command-line tool, and developers prototyping before choosing an optimised runtime.",
+      "It is also the reference point when comparing ports: if an optimised version gives different results on your audio, checking against the original tells you whether the difference comes from the port or the model."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "The reference implementation is slower and uses more memory than optimised ports. [[systran-faster-whisper|faster-whisper]] reports up to four times the speed at the same accuracy, [[ggml-org-whisper-cpp|whisper.cpp]] runs without Python on CPUs and Apple Silicon, and [[m-bain-whisperx|WhisperX]] adds accurate word timestamps and diarisation. Whisper can produce invented text during silence or music, and it processes audio in 30-second windows, which complicates live streaming."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Pick the smallest model that meets your accuracy target on a sample of your own audio, including accents and background noise you expect. Measure word error rate rather than judging by eye. Use voice activity detection to skip silence. When you move to production, rerun the same test set on the port you choose, since decoding settings differ between implementations."
+     ]
+    },
+    {
+     "heading": "Where it fits in a voice stack",
+     "body": [
+      "Whisper is the recognition stage. In a production pipeline it typically sits after voice activity detection and before any language model or search index, and in that slot most teams swap the reference code for an optimised runtime while keeping the same model weights and behaviour."
+     ]
+    }
+   ],
+   "choose": [
+    "You need the canonical Whisper behaviour for research.",
+    "Occasional transcription with a simple CLI is enough.",
+    "You are benchmarking ports against the original."
+   ],
+   "skip": [
+    "You need production throughput or low cost per hour.",
+    "Live streaming transcription is required.",
+    "You need word timestamps or speaker labels."
+   ],
+   "snapshot": {
+    "slug": "openai-whisper",
+    "name": "whisper",
+    "full_name": "openai/whisper",
+    "owner": "openai",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
+    "url": "https://github.com/openai/whisper",
+    "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+    "category": "Speech-to-Text",
+    "stars": 114497,
+    "forks": 13870,
+    "momentum": 69,
+    "rank": 81,
+    "language": "Python",
+    "license": "MIT",
+    "topics": [],
+    "pushed_at": "2026-08-31T17:19:19Z",
+    "created_at": "2022-09-16T20:02:54Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "voicepaw-so-vits-svc-fork",
+   "name": "so-vits-svc-fork",
+   "blurb": "A realtime-capable fork of so-vits-svc for singing voice conversion, no longer maintained.",
+   "title": "so-vits-svc-fork review: singing voice conversion",
+   "description": "so-vits-svc-fork review: realtime singing voice conversion with an improved interface, why the maintainers stopped, model compatibility, and RVC alternatives.",
+   "heading": "so-vits-svc-fork made singing voice conversion easy, then stepped back",
+   "lede": "This fork of so-vits-svc added realtime conversion and a much friendlier interface to a popular singing voice conversion model. Its README now states that the project is no longer maintained.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "It converts a singing or speaking voice into a target voice learned from training data, with tools for training, inference and live conversion. It is based on the so-vits-svc 4.0 branch, and the README notes which model versions are compatible."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Hobbyists and researchers who already have trained models for this fork and want to keep using them, and people studying how singing voice conversion pipelines are put together.",
+      "Because existing tutorials and community models still reference it, it remains a useful historical reference for how the so-vits-svc family evolved."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "The maintainers say the technology moved on quickly and better alternatives exist. [[rvc-project-retrieval-based-voice-conversion-webui|RVC]] is the most common alternative for voice conversion with small datasets, and GPT-SoVITS combines voice cloning with text-to-speech. For speech rather than singing, zero-shot TTS models such as [[index-tts-index-tts|IndexTTS]] can clone a voice without training. Any voice conversion raises consent and impersonation risks, so only convert voices you have permission to use."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "If you still rely on it, pin the exact version and Python environment that works, and keep your trained models backed up with their configuration files. Test whether an RVC model trained on the same data gives comparable quality before investing more time. Document consent for every voice in your datasets. Do not expect bug fixes for new GPUs or operating systems."
+     ]
+    },
+    {
+     "heading": "Where it fits in a voice stack",
+     "body": [
+      "Singing voice conversion sits after vocal separation and before mixing: you isolate the vocal track, convert it, and blend it back with the instrumental. Each stage affects quality, so poor separation will hurt results regardless of which conversion model you use."
+     ]
+    }
+   ],
+   "choose": [
+    "You have existing models trained for this fork.",
+    "You are studying singing voice conversion pipelines.",
+    "A pinned, frozen environment is acceptable."
+   ],
+   "skip": [
+    "You are starting a new voice conversion project.",
+    "You need ongoing fixes and support.",
+    "You lack consent for the target voice."
+   ],
+   "snapshot": {
+    "slug": "voicepaw-so-vits-svc-fork",
+    "name": "so-vits-svc-fork",
+    "full_name": "voicepaw/so-vits-svc-fork",
+    "owner": "voicepaw",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/131225614?v=4",
+    "url": "https://github.com/voicepaw/so-vits-svc-fork",
+    "description": "so-vits-svc fork with realtime support, improved interface and more features.",
+    "category": "Voice Cloning & Conversion",
+    "stars": 9317,
+    "forks": 1208,
+    "momentum": 75,
+    "rank": 40,
+    "language": "Python",
+    "license": "NOASSERTION",
+    "topics": [
+     "contentvec",
+     "deep-learning",
+     "gan",
+     "hubert",
+     "lightning",
+     "pytorch",
+     "pytorch-lightning",
+     "realtime",
+     "so-vits-svc",
+     "softvc",
+     "sovits",
+     "speech-synthesis",
+     "vits",
+     "voice-changer",
+     "voice-conversion"
+    ],
+    "pushed_at": "2026-12-10T21:49:20Z",
+    "created_at": "2023-03-15T14:15:50Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "rvc-project-retrieval-based-voice-conversion-webui",
+   "name": "RVC WebUI",
+   "blurb": "Retrieval-based voice conversion that trains usable models from about ten minutes of audio.",
+   "title": "RVC WebUI review: voice conversion with little data",
+   "description": "RVC WebUI review: how retrieval-based voice conversion trains a voice from about ten minutes of audio, realtime use, hardware needs, consent and alternatives.",
+   "heading": "RVC is the popular choice for voice conversion with small datasets",
+   "lede": "Retrieval-based Voice Conversion, usually called RVC, lets you train a voice conversion model from roughly ten minutes of clean recordings and use it through a web interface or in realtime.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "It converts an input voice to a target voice while keeping pitch and timing, using a retrieval step that pulls features from the training set to reduce timbre leakage. The web UI covers dataset preparation, training, vocal separation and inference. The project is MIT licensed, documentation is primarily in Chinese with translations, and the last push was in August 2026."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Creators producing covers or character voices with permission, game and animation teams prototyping voices, and researchers comparing conversion methods.",
+      "Its large community means trained models, guides and troubleshooting threads are easy to find, which matters more than usual for a tool with many training settings."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "RVC converts existing speech or singing; it does not generate speech from text. For text-to-speech with a cloned voice, look at [[index-tts-index-tts|IndexTTS]], [[fishaudio-fish-speech|Fish Speech]] or GPT-SoVITS. [[voicepaw-so-vits-svc-fork|so-vits-svc-fork]] is an older alternative that is no longer maintained. Quality depends heavily on clean, dry training audio, and impersonation without consent can be illegal as well as harmful."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Prepare ten to twenty minutes of clean, dry recordings with explicit consent from the speaker, train with default settings, then compare outputs on unseen phrases and songs. Check pitch extraction settings for singing. Measure realtime latency on your actual GPU if you plan live use. Keep training data, model files and consent records together so you can prove provenance later."
+     ]
+    },
+    {
+     "heading": "Where it fits in a voice stack",
+     "body": [
+      "In a cover-song workflow, RVC sits between vocal separation and the final mix. For live use, such as streaming or calls, it runs as a realtime changer between your microphone and the application, where GPU latency decides whether conversations feel natural."
+     ]
+    }
+   ],
+   "choose": [
+    "You need voice conversion from a small dataset.",
+    "A web UI and large community matter to you.",
+    "You have consent for the target voice."
+   ],
+   "skip": [
+    "You need text-to-speech rather than conversion.",
+    "You cannot secure consent for the voice.",
+    "You need an English-first, enterprise-supported product."
+   ],
+   "snapshot": {
+    "slug": "rvc-project-retrieval-based-voice-conversion-webui",
+    "name": "Retrieval-based-Voice-Conversion-WebUI",
+    "full_name": "RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
+    "owner": "RVC-Project",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/131328897?v=4",
+    "url": "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
+    "description": "Easily train a good VC model with voice data <= 10 mins!",
+    "category": "Voice Cloning & Conversion",
+    "stars": 39564,
+    "forks": 5395,
+    "momentum": 59,
+    "rank": 134,
+    "language": "Python",
+    "license": "MIT",
+    "topics": [
+     "audio-analysis",
+     "change",
+     "conversational-ai",
+     "conversion",
+     "converter",
+     "retrieval-model",
+     "retrieve-data",
+     "rvc",
+     "so-vits-svc",
+     "sovits",
+     "vc",
+     "vits",
+     "voice",
+     "voice-conversion",
+     "voice-converter",
+     "voiceconversion"
+    ],
+    "pushed_at": "2026-08-04T07:47:32Z",
+    "created_at": "2023-03-27T09:59:10Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "snakers4-silero-vad",
+   "name": "Silero VAD",
+   "blurb": "A small, accurate pre-trained voice activity detector that runs on CPU.",
+   "title": "Silero VAD review: lightweight voice activity detection",
+   "description": "Silero VAD review: what the pre-trained voice activity detector does, why voice agents and transcription pipelines use it, its limits, and TEN VAD alternatives.",
+   "heading": "Silero VAD is the quiet workhorse of voice pipelines",
+   "lede": "Voice activity detection decides when someone is speaking. Silero VAD is a small pre-trained model that does this accurately on ordinary CPUs, and it shows up inside many transcription and voice agent stacks.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "It splits audio into speech and non-speech segments so downstream models only process speech, saving compute and cutting the hallucinations speech recognisers produce on silence. It runs from Python via PyTorch or ONNX, and the README lists modest system requirements. It is MIT licensed; the same team also publishes speech-to-text models."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Anyone building transcription, voice agents or call analytics who needs reliable turn and segment detection without a GPU.",
+      "For example, the default pipeline in [[huggingface-speech-to-speech|Hugging Face Speech To Speech]] starts with Silero VAD, and it is a common pre-processing step before [[ggml-org-whisper-cpp|whisper.cpp]] or [[systran-faster-whisper|faster-whisper]]."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "Voice activity detection is not end-of-turn detection: a pause does not always mean the speaker has finished, so conversational agents often add a turn-detection model on top. TEN VAD is a newer alternative focused on low latency for realtime agents, and [[pyannote-pyannote-audio|pyannote.audio]] provides segmentation as part of diarisation. Thresholds tuned for clean audio may fail on noisy phone lines."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Run it on recordings that match production: phone calls, meetings, far-field microphones and background noise. Tune the speech threshold and minimum silence duration, then measure how often it clips the start of words or splits sentences. For voice agents, test interruptions and short replies like yes and no, which are easy to miss."
+     ]
+    },
+    {
+     "heading": "Where it fits in a voice stack",
+     "body": [
+      "It is the first stage after the microphone or file reader, deciding which audio reaches the expensive models. Getting it right reduces cost and errors everywhere downstream, which is why it is worth tuning even though it is the smallest component in the stack."
+     ]
+    }
+   ],
+   "choose": [
+    "You need fast, accurate speech detection on CPU.",
+    "You want to cut transcription cost and silence hallucinations.",
+    "A permissive licence matters."
+   ],
+   "skip": [
+    "You need to know when a speaker has finished their turn.",
+    "You need speaker identification, not just speech detection.",
+    "Your audio is unlike anything you can test against."
+   ],
+   "snapshot": {
+    "slug": "snakers4-silero-vad",
+    "name": "silero-vad",
+    "full_name": "snakers4/silero-vad",
+    "owner": "snakers4",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/12515440?v=4",
+    "url": "https://github.com/snakers4/silero-vad",
+    "description": "Silero VAD: pre-trained enterprise-grade Voice Activity Detector",
+    "category": "Enhancement & Analysis",
+    "stars": 10867,
+    "forks": 916,
+    "momentum": 73,
+    "rank": 50,
+    "language": "Python",
+    "license": "MIT",
+    "topics": [
+     "onnx",
+     "onnx-runtime",
+     "onnxruntime",
+     "pytorch",
+     "speech",
+     "speech-processing",
+     "vad",
+     "voice-activity-detection",
+     "voice-commands",
+     "voice-control",
+     "voice-detection",
+     "voice-recognition"
+    ],
+    "pushed_at": "2026-11-26T15:44:16Z",
+    "created_at": "2020-11-23T09:54:16Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "metavoiceio-metavoice-src",
+   "name": "MetaVoice-1B",
+   "blurb": "An Apache-2.0 1.2B-parameter text-to-speech model focused on expressive English.",
+   "title": "MetaVoice-1B review: expressive open TTS model",
+   "description": "MetaVoice-1B review: the 1.2B-parameter open text-to-speech model, zero-shot cloning of American and British voices, project activity, licence and alternatives.",
+   "heading": "MetaVoice-1B was a strong open English TTS release that has gone quiet",
+   "lede": "MetaVoice-1B is a 1.2-billion-parameter base model for text-to-speech, trained on 100,000 hours of speech and released under Apache-2.0 so it can be used without restrictions.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "It targets emotional rhythm and tone in English speech, zero-shot cloning of American and British voices from about 30 seconds of reference audio, and cross-lingual cloning with fine-tuning. It can synthesise text of arbitrary length."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Developers who want a permissively licensed English TTS base model to fine-tune, and researchers comparing open TTS architectures from the 2024 generation.",
+      "The permissive licence is its strongest remaining argument, since several newer open models carry research-only or community licences that restrict commercial use."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "The repository's last push was in July 2024, so expect no fixes or new releases. Newer open models such as [[index-tts-index-tts|IndexTTS]] and [[fishaudio-fish-speech|Fish Speech]] add more languages and control, but check their licences, which are less permissive. For lightweight local speech, [[rhasspy-piper|Piper]] is far smaller. Voice cloning requires consent from the person whose voice you use."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Generate the same scripts with MetaVoice and one or two current models, and compare naturalness, pronunciation of names and numbers, and stability on long passages. Measure GPU memory and latency for your batch sizes. Pin dependencies, since an inactive project may not install cleanly on new CUDA versions. Keep records of consent for any cloned voices."
+     ]
+    },
+    {
+     "heading": "Where it fits in a voice stack",
+     "body": [
+      "As a text-to-speech model it sits at the end of the pipeline, turning generated or scripted text into audio. In practice it is better suited to offline generation, such as narration or prototypes, than to interactive agents where response latency matters most. Treat it as a starting point for fine-tuning rather than a finished product."
+     ]
+    }
+   ],
+   "choose": [
+    "You need an Apache-2.0 English TTS model to fine-tune.",
+    "Expressive English output matters more than language coverage.",
+    "You can maintain your own fork."
+   ],
+   "skip": [
+    "You need active maintenance.",
+    "You need many languages.",
+    "Latency on small devices is critical."
+   ],
+   "snapshot": {
+    "slug": "metavoiceio-metavoice-src",
+    "name": "metavoice-src",
+    "full_name": "metavoiceio/metavoice-src",
+    "owner": "metavoiceio",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/107063843?v=4",
+    "url": "https://github.com/metavoiceio/metavoice-src",
+    "description": "Foundational model for human-like, expressive TTS",
+    "category": "Text-to-Speech",
+    "stars": 4200,
+    "forks": 688,
+    "momentum": 39,
+    "rank": 204,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "topics": [
+     "ai",
+     "deep-learning",
+     "pytorch",
+     "speech",
+     "speech-synthesis",
+     "text-to-speech",
+     "tts",
+     "voice-clone",
+     "zero-shot-tts"
+    ],
+    "pushed_at": "2024-07-30T22:13:01Z",
+    "created_at": "2024-02-06T17:04:29Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "const-me-whisper",
+   "name": "Const-me Whisper",
+   "blurb": "A Windows GPU port of Whisper using Direct3D compute, no longer updated by its author.",
+   "title": "Const-me Whisper review: Windows GPU transcription",
+   "description": "Const-me Whisper review: the Windows GPU port of whisper.cpp for fast transcription on DirectX GPUs, its 2023 freeze, and maintained alternatives for Windows.",
+   "heading": "Const-me Whisper brought fast GPU Whisper to Windows PCs, then froze",
+   "lede": "This project is a Windows port of whisper.cpp that runs Whisper on the GPU through Direct3D compute shaders, so it works on NVIDIA, AMD and Intel graphics without CUDA. The author notes it has not been updated since 2023.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "It offers a desktop app and a library for transcribing audio files and live capture on Windows with GPU acceleration. The code is MPL-2.0 licensed. The author now sells a closed-source commercial successor with newer backends and models."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Windows users who need quick local transcription on hardware without NVIDIA GPUs, and developers maintaining apps already built on its library.",
+      "It is particularly handy on laptops with integrated or AMD graphics, where CUDA-based tools are not an option.",
+      "Students and journalists on budget Windows laptops have used it to transcribe lectures and interviews quickly without installing Python or CUDA."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "Because it is frozen, it lacks improvements made in [[ggml-org-whisper-cpp|whisper.cpp]] since 2023, which now supports Vulkan and other GPU backends on Windows. [[systran-faster-whisper|faster-whisper]] is a better fit on NVIDIA machines with Python. Newer Whisper model versions and non-Whisper models are not supported here."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Compare transcription speed and accuracy against a current whisper.cpp build with Vulkan on the same Windows machine; for many users the maintained option now matches or beats it. If you keep using it, pin the version, test on each Windows and driver update, and avoid processing untrusted media in an unmaintained application."
+     ]
+    },
+    {
+     "heading": "Where it fits in a voice stack",
+     "body": [
+      "It covers the recognition stage on Windows desktops, usually for files or live captions on a single machine. It is not designed for server pipelines, and it lacks the extras, such as diarisation or word alignment, that more recent Whisper tooling adds around the model."
+     ]
+    }
+   ],
+   "choose": [
+    "You need GPU transcription on Windows without CUDA today.",
+    "Your app already depends on its library.",
+    "A frozen, known-good tool is acceptable."
+   ],
+   "skip": [
+    "You need newer models or ongoing fixes.",
+    "You can use maintained whisper.cpp builds.",
+    "You are not on Windows."
+   ],
+   "snapshot": {
+    "slug": "const-me-whisper",
+    "name": "Whisper",
+    "full_name": "Const-me/Whisper",
+    "owner": "Const-me",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/925112?v=4",
+    "url": "https://github.com/Const-me/Whisper",
+    "description": "High-performance GPGPU inference of OpenAI's Whisper automatic speech recognition (ASR) model",
+    "category": "Speech-to-Text",
+    "stars": 10725,
+    "forks": 985,
+    "momentum": 61,
+    "rank": 125,
+    "language": "C++",
+    "license": "MPL-2.0",
+    "topics": [],
+    "pushed_at": "2026-09-22T15:47:38Z",
+    "created_at": "2023-01-07T17:25:57Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "coqui-ai-tts",
+   "name": "Coqui TTS",
+   "blurb": "A deep-learning text-to-speech toolkit with XTTS, unmaintained since Coqui shut down.",
+   "title": "Coqui TTS review: XTTS toolkit after Coqui's shutdown",
+   "description": "Coqui TTS review: the toolkit behind XTTS v2, its status since the company closed, model licence limits, community forks and current open TTS alternatives.",
+   "heading": "Coqui TTS is still widely used, but check licences and forks first",
+   "lede": "Coqui TTS is a deep-learning toolkit for training and running text-to-speech models, best known for XTTS v2, a multilingual voice cloning model. The company behind it closed, and this repository's last push was in August 2024.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "It bundles many architectures, pretrained models in a large number of languages, fine-tuning recipes and dataset tools. XTTS v2 supports 16 languages and streaming. The code is MPL-2.0, but XTTS weights use the Coqui Public Model License, which restricts commercial use."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Researchers and hobbyists who want many TTS architectures in one toolkit, and projects already built on XTTS that need a known, stable reference.",
+      "Its recipes and dataset utilities are still a useful education in how TTS models are trained, even if you deploy something else."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "A community-maintained fork published as coqui-tts on PyPI continues development and is a safer choice than the original repository. For commercial use, check model licences carefully; [[rhasspy-piper|Piper]] voices and [[metavoiceio-metavoice-src|MetaVoice-1B]] offer more permissive options, while [[index-tts-index-tts|IndexTTS]] and [[fishaudio-fish-speech|Fish Speech]] are newer cloning models with their own licence terms. Its predecessor [[mozilla-tts|Mozilla TTS]] is unmaintained."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Decide first whether you need commercial rights; that alone rules XTTS in or out. If you continue, install the maintained community fork, pin versions and test on your GPU drivers. Compare XTTS output with one or two newer models on the same scripts, especially for names, numbers and long passages."
+     ]
+    },
+    {
+     "heading": "Where it fits in a voice stack",
+     "body": [
+      "Coqui TTS covers the speech output stage and the training work behind it. Teams often used it for both research and production voices, which is why many existing products still depend on it. In new builds, consider splitting those roles: a maintained runtime for production and a toolkit for training experiments."
+     ]
+    }
+   ],
+   "choose": [
+    "You need many TTS architectures and recipes in one place.",
+    "Non-commercial XTTS voice cloning fits your use.",
+    "You will use the maintained community fork."
+   ],
+   "skip": [
+    "You need commercial rights to XTTS output.",
+    "You want vendor support.",
+    "A small, fast on-device voice is the goal."
+   ],
+   "snapshot": {
+    "slug": "coqui-ai-tts",
+    "name": "TTS",
+    "full_name": "coqui-ai/TTS",
+    "owner": "coqui-ai",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/75583352?v=4",
+    "url": "https://github.com/coqui-ai/TTS",
+    "description": "🐸💬 - a deep learning toolkit for Text-to-Speech, battle-tested in research and production",
+    "category": "Toolkits & Frameworks",
+    "stars": 46337,
+    "forks": 6167,
+    "momentum": 50,
+    "rank": 154,
+    "language": "Python",
+    "license": "MPL-2.0",
+    "topics": [
+     "deep-learning",
+     "glow-tts",
+     "hifigan",
+     "melgan",
+     "multi-speaker-tts",
+     "python",
+     "pytorch",
+     "speaker-encoder",
+     "speaker-encodings",
+     "speech",
+     "speech-synthesis",
+     "tacotron",
+     "text-to-speech",
+     "tts",
+     "tts-model",
+     "vocoder",
+     "voice-cloning",
+     "voice-conversion",
+     "voice-synthesis"
+    ],
+    "pushed_at": "2024-08-16T12:07:14Z",
+    "created_at": "2020-05-20T15:45:28Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "remsky-kokoro-fastapi",
+   "name": "Kokoro-FastAPI",
+   "blurb": "A Dockerised, OpenAI-compatible speech API for the small Kokoro-82M TTS model.",
+   "title": "Kokoro-FastAPI review: self-hosted OpenAI-style TTS",
+   "description": "Kokoro-FastAPI review: a Docker server exposing Kokoro-82M text-to-speech through an OpenAI-compatible API on CPU or GPU, features, security notes.",
+   "heading": "Kokoro-FastAPI makes a tiny TTS model easy to self-host",
+   "lede": "Kokoro-82M is a small text-to-speech model with good quality for its size. Kokoro-FastAPI wraps it in a Docker container with an OpenAI-compatible speech endpoint, so existing clients can switch to it by changing a URL.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "It runs on CPU or on AMD and NVIDIA GPUs, supports multiple speakers and voice blending, caption timestamps, SSML, websockets and an optional read-along web interface. It is Apache-2.0 licensed and actively maintained."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Developers who want cheap, private text-to-speech for apps, audiobooks, assistants or accessibility features without paying per character, especially those already using the OpenAI speech API format.",
+      "Because the model is small, it runs acceptably on modest CPUs, which suits home servers and side projects."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "Kokoro's small size limits expressiveness and voice cloning compared with larger models such as [[index-tts-index-tts|IndexTTS]] or [[fishaudio-fish-speech|Fish Speech]]. [[rhasspy-piper|Piper]] is even lighter for embedded devices. The README addresses a November 2026 security demonstration involving the upstream model's Hugging Face account and says users of this server were not affected; it is still good practice to pin model files by checksum."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Run the container on your target hardware, send the texts your product uses, and measure latency to first audio and total generation time. Check pronunciation of names, abbreviations and numbers. Verify model file checksums, put the API behind authentication if it is exposed beyond localhost, and test the OpenAI-compatible endpoint with your existing client library."
+     ]
+    },
+    {
+     "heading": "Where it fits in a voice stack",
+     "body": [
+      "It sits at the output end of a voice pipeline as a network service, so chat apps, agents or batch jobs can request speech over HTTP or websockets. Running it next to your recognition and language model services keeps all audio on your own infrastructure."
+     ]
+    }
+   ],
+   "choose": [
+    "You want self-hosted TTS behind an OpenAI-style API.",
+    "CPU-only servers are your budget.",
+    "Natural default voices are enough without cloning."
+   ],
+   "skip": [
+    "You need cloning of specific voices.",
+    "Maximum expressiveness is required.",
+    "You need managed hosting with an SLA."
+   ],
+   "snapshot": {
+    "slug": "remsky-kokoro-fastapi",
+    "name": "Kokoro-FastAPI",
+    "full_name": "remsky/Kokoro-FastAPI",
+    "owner": "remsky",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/25017870?v=4",
+    "url": "https://github.com/remsky/Kokoro-FastAPI",
+    "description": "Dockerized OpenAI-compatible wrapper for Kokoro-82M text-to-speech w/multiplatform CPU, AMD, NVIDIA GPU PyTorch; multi-speaker, clone-tuning, caption timestamps, SSML, websockets, optional readalong web UI",
+    "category": "Voice Agents & Realtime",
+    "stars": 5784,
+    "forks": 971,
+    "momentum": 71,
+    "rank": 71,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "topics": [
+     "fastapi",
+     "kokoro",
+     "kokoro-82m",
+     "kokoro-tts",
+     "multi-speaker-tts",
+     "mutilingual-audio",
+     "openai-compatible-api",
+     "openwebui",
+     "pytorch",
+     "read-along",
+     "realtime-api",
+     "sillytavern",
+     "ssml",
+     "text-to-speech",
+     "tts",
+     "tts-api",
+     "tts-captions",
+     "tts-generation",
+     "voice-clone-tool",
+     "websockets"
+    ],
+    "pushed_at": "2026-12-01T04:49:16Z",
+    "created_at": "2024-12-30T11:53:42Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "kaldi-asr-kaldi",
+   "name": "Kaldi",
+   "blurb": "The classic speech recognition research toolkit, succeeded by next-generation Kaldi projects.",
+   "title": "Kaldi review: classic speech recognition toolkit",
+   "description": "Kaldi review: the C++ speech recognition toolkit and recipes that trained a generation of ASR systems, where it still fits, and next-gen Kaldi alternatives.",
+   "heading": "Kaldi built modern open speech recognition; its successors carry it on",
+   "lede": "Kaldi is the C++ toolkit and recipe collection that powered most academic and many commercial speech recognition systems before end-to-end neural models took over.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "It provides acoustic modelling, weighted finite-state transducer decoding, feature extraction and complete training recipes for many public datasets, driven by shell scripts. It remains the official location of the Kaldi project, with the last push in September 2025."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Researchers reproducing classic results, engineers maintaining existing Kaldi deployments, and anyone needing hybrid systems with explicit lexicons and grammars, such as constrained command recognition.",
+      "It is also a strong teaching resource: its recipes show every stage of a speech system, from feature extraction to decoding graphs.",
+      "Many speech engineers learned the field through Kaldi recipes, and some telephony and command-and-control systems built on it are still in service today."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "Kaldi is hard to install and learn, and end-to-end models now beat it on most open-domain tasks. The same community's next-generation projects, including k2, icefall and [[k2-fsa-sherpa-onnx|sherpa-onnx]], offer modern models with easier deployment. [[nvidia-nemo-speech|NeMo Speech]] and [[speechbrain-speechbrain|SpeechBrain]] are PyTorch toolkits for training, and Whisper variants such as [[systran-faster-whisper|faster-whisper]] are simpler for general transcription."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "If you maintain a Kaldi system, benchmark it against a modern model on your own audio before investing further; gains are often large for open vocabulary. If you need tight grammar control, test whether Kaldi's decoding graphs still give you an advantage. Budget time for building from source on current compilers."
+     ]
+    },
+    {
+     "heading": "Where it fits in a voice stack",
+     "body": [
+      "Kaldi spans the whole recognition stage, from features to decoding, and its recipes include data preparation and training. Modern stacks usually replace that entire block with a pretrained end-to-end model, keeping Kaldi only where its grammar-constrained decoding or existing investments justify the maintenance."
+     ]
+    }
+   ],
+   "choose": [
+    "You maintain existing Kaldi systems or recipes.",
+    "You need explicit lexicon or grammar control.",
+    "You are reproducing classic research."
+   ],
+   "skip": [
+    "You want easy installation and modern accuracy.",
+    "You need on-device deployment quickly.",
+    "General transcription is the goal."
+   ],
+   "snapshot": {
+    "slug": "kaldi-asr-kaldi",
+    "name": "kaldi",
+    "full_name": "kaldi-asr/kaldi",
+    "owner": "kaldi-asr",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/11650082?v=4",
+    "url": "https://github.com/kaldi-asr/kaldi",
+    "description": "kaldi-asr/kaldi is the official location of the Kaldi project.",
+    "category": "Toolkits & Frameworks",
+    "stars": 15517,
+    "forks": 5333,
+    "momentum": 45,
+    "rank": 175,
+    "language": "Shell",
+    "license": "NOASSERTION",
+    "topics": [
+     "c-plus-plus",
+     "cuda",
+     "kaldi",
+     "shell",
+     "speaker-id",
+     "speaker-verification",
+     "speech",
+     "speech-recognition",
+     "speech-to-text"
+    ],
+    "pushed_at": "2025-09-22T07:06:00Z",
+    "created_at": "2015-04-20T17:23:16Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "plachtaa-vall-e-x",
+   "name": "VALL-E X (open)",
+   "blurb": "An archived open reimplementation of Microsoft's VALL-E X multilingual zero-shot TTS.",
+   "title": "VALL-E X review: open zero-shot multilingual TTS",
+   "description": "Open VALL-E X review: zero-shot voice cloning in English, Chinese and Japanese from a short sample, archived status, consent issues and alternatives.",
+   "heading": "This open VALL-E X showed zero-shot cloning to everyone, then was archived",
+   "lede": "Microsoft described VALL-E X in a paper but released no code or weights. This project reproduced it and published a trained model, letting anyone try multilingual zero-shot voice cloning. The repository is now archived.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "From a few seconds of reference audio, it synthesises speech in the same voice in English, Chinese or Japanese, including cross-lingual speech. It is MIT licensed and includes a demo and a simple interface."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Researchers and students studying neural codec language models for speech, and hobbyists exploring early zero-shot cloning.",
+      "It is a good way to understand the codec-language-model approach that many later TTS systems refined.",
+      "Classroom demonstrations of voice cloning risks are another fair use: it shows students how little audio an attacker needs, which supports teaching about consent and fraud prevention."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "Archived code will not receive fixes, and quality has been surpassed by newer open models such as [[index-tts-index-tts|IndexTTS]] and [[fishaudio-fish-speech|Fish Speech]], which also offer more control. Zero-shot cloning makes impersonation easy, so only clone voices with explicit permission and consider watermarking outputs."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "If you use it for research, pin your environment and document model versions. Compare outputs with a current model on the same reference clips to quantify the gap. Never use reference audio from people who have not agreed to be cloned."
+     ]
+    },
+    {
+     "heading": "Where it fits in a voice stack",
+     "body": [
+      "As a zero-shot speech generator it sits at the output end of a pipeline, taking text and a short reference clip. Its value today is mostly educational: it demonstrates the codec language model approach that later systems refined with better data, control and stability. It also illustrates why consent controls matter, since a few seconds of audio are enough to imitate someone."
+     ]
+    }
+   ],
+   "choose": [
+    "You are studying codec language models for speech.",
+    "You need a reference implementation for a paper comparison.",
+    "Experimental quality is acceptable."
+   ],
+   "skip": [
+    "You need production-grade, maintained TTS.",
+    "You cannot obtain consent for reference voices.",
+    "You need more languages or emotion control."
+   ],
+   "snapshot": {
+    "slug": "plachtaa-vall-e-x",
+    "name": "VALL-E-X",
+    "full_name": "Plachtaa/VALL-E-X",
+    "owner": "Plachtaa",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/112609742?v=4",
+    "url": "https://github.com/Plachtaa/VALL-E-X",
+    "description": "An open source implementation of Microsoft's VALL-E X zero-shot TTS model. Demo is available in https://plachtaa.github.io/vallex/",
+    "category": "Enhancement & Analysis",
+    "stars": 7901,
+    "forks": 770,
+    "momentum": 42,
+    "rank": 187,
+    "language": "Python",
+    "license": "MIT",
+    "topics": [
+     "emotional-speech",
+     "gpt",
+     "text-to-speech",
+     "transformer-architecture",
+     "tts",
+     "vall-e",
+     "voice-clone"
+    ],
+    "pushed_at": "2024-02-11T15:36:45Z",
+    "created_at": "2023-07-29T07:10:10Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "mozilla-tts",
+   "name": "Mozilla TTS",
+   "blurb": "Mozilla's deep-learning TTS library, the predecessor of Coqui TTS, now inactive.",
+   "title": "Mozilla TTS review: legacy open text-to-speech",
+   "description": "Mozilla TTS review: the deep-learning text-to-speech library that preceded Coqui TTS, why it is inactive since 2023, and the maintained options to use instead.",
+   "heading": "Mozilla TTS is history; its ideas live on in newer toolkits",
+   "lede": "Mozilla TTS was the research-quality text-to-speech library from Mozilla's machine learning group. Its developers later founded Coqui and continued the work as [[coqui-ai-tts|Coqui TTS]]. The repository's last push was in November 2023.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "It provided Tacotron and related models, vocoders, pretrained voices in many languages and tools for checking dataset quality. It is MPL-2.0 licensed."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Researchers reproducing older results, and people maintaining legacy systems that were trained with it.",
+      "Its dataset analysis notebooks and documentation of early neural TTS training are still informative for anyone building a voice dataset.",
+      "Some community voice projects and accessibility tools from 2019 to 2021 still run models trained with it, and their maintainers are the main remaining audience. For them, the practical question is when to retrain on a modern architecture."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "Model quality, speed and tooling have moved far beyond it. For a broad toolkit, use the maintained community fork of Coqui TTS. For small, fast local voices, [[rhasspy-piper|Piper]] is the practical choice. For expressive or cloned speech, look at [[index-tts-index-tts|IndexTTS]] or [[fishaudio-fish-speech|Fish Speech]], checking their licences."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "If you inherited a Mozilla TTS model, measure how a modern model sounds on the same scripts before investing time in reviving the old environment. Expect installation problems with current Python and CUDA versions. Keep the original training data, since retraining on a newer architecture usually gives better results."
+     ]
+    },
+    {
+     "heading": "Where it fits in a voice stack",
+     "body": [
+      "It covered speech output and training in a single research codebase. That design influenced later toolkits, which kept the idea of reusable recipes and pretrained voices while improving speed, quality and packaging. Today the same role is filled by maintained toolkits for training and separate lightweight runtimes for serving, which is easier to operate."
+     ]
+    }
+   ],
+   "choose": [
+    "You are reproducing older research.",
+    "You maintain a legacy system trained with it.",
+    "You want to study early neural TTS training."
+   ],
+   "skip": [
+    "You are starting a new TTS project.",
+    "You need current model quality.",
+    "You need maintained dependencies."
+   ],
+   "snapshot": {
+    "slug": "mozilla-tts",
+    "name": "TTS",
+    "full_name": "mozilla/TTS",
+    "owner": "mozilla",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/131524?v=4",
+    "url": "https://github.com/mozilla/TTS",
+    "description": ":robot: :speech_balloon: Deep learning for Text to Speech  (Discussion forum: https://discourse.mozilla.org/c/tts)",
+    "category": "Text-to-Speech",
+    "stars": 10185,
+    "forks": 1314,
+    "momentum": 43,
+    "rank": 182,
+    "language": "Jupyter Notebook",
+    "license": "MPL-2.0",
+    "topics": [
+     "dataset-analysis",
+     "deep-learning",
+     "gantts",
+     "glow-tts",
+     "melgan",
+     "multiband-melgan",
+     "python",
+     "pytorch",
+     "speaker-encoder",
+     "speech",
+     "tacotron",
+     "tacotron2",
+     "tensorflow2",
+     "text-to-speech",
+     "tts",
+     "vocoder"
+    ],
+    "pushed_at": "2023-11-09T15:37:59Z",
+    "created_at": "2018-01-23T14:22:06Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "index-tts-index-tts",
+   "name": "IndexTTS",
+   "blurb": "Controllable zero-shot text-to-speech that clones a voice from one reference clip.",
+   "title": "IndexTTS review: controllable zero-shot voice cloning",
+   "description": "IndexTTS review: zero-shot TTS that clones a voice from one clip, with emotion, speed and pronunciation control in five languages, licence notes.",
+   "heading": "IndexTTS gives zero-shot cloning unusual control",
+   "lede": "IndexTTS is an industrial-level zero-shot text-to-speech system that clones a voice from a single reference recording. The latest release, IndexTTS-2.5, supports Chinese, English, Japanese, Spanish and Arabic.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "Beyond cloning, it offers fine-grained emotion control, speaking speed control and pronunciation control through Pinyin, CMU phonemes or Japanese kana, which matters for names, brands and polyphonic characters. The README reports faster inference than IndexTTS-2."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Video, game and dubbing teams that need a consistent voice with controllable emotion and timing, and Chinese-language products where pronunciation control is essential.",
+      "Pronunciation overrides make it particularly useful for content with product names, technical terms or mixed-language scripts."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "The GitHub licence field is not a standard licence, so read the repository's licence before commercial use. [[fishaudio-fish-speech|Fish Speech]] is a close competitor with its own community licence; [[remsky-kokoro-fastapi|Kokoro]] and [[rhasspy-piper|Piper]] are lighter but do not clone voices. Zero-shot cloning raises consent and fraud risks, so restrict who can upload reference audio."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Clone two or three consenting voices and generate the same scripts with varied emotions and speeds, then have listeners rate naturalness and similarity. Test pronunciation overrides on tricky names. Measure GPU memory and real-time factor for your batch sizes, and confirm the licence covers your distribution model."
+     ]
+    },
+    {
+     "heading": "Where it fits in a voice stack",
+     "body": [
+      "IndexTTS sits at the output end of dubbing, narration or agent pipelines. Its controls fit offline production best, where you can review and regenerate lines, though faster inference also opens interactive uses on capable GPUs. Pair it with a translation or script stage upstream for dubbing, and with human review before publishing. Cache generated lines where scripts repeat to save GPU time."
+     ]
+    }
+   ],
+   "choose": [
+    "You need cloning plus emotion and pronunciation control.",
+    "Chinese or multilingual output is central.",
+    "GPU inference is available."
+   ],
+   "skip": [
+    "Licence terms do not fit your commercial use.",
+    "You need tiny on-device TTS.",
+    "You cannot verify consent for reference voices."
+   ],
+   "snapshot": {
+    "slug": "index-tts-index-tts",
+    "name": "index-tts",
+    "full_name": "index-tts/index-tts",
+    "owner": "index-tts",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/196291161?v=4",
+    "url": "https://github.com/index-tts/index-tts",
+    "description": "An Industrial-Level Controllable and Efficient Zero-Shot Text-To-Speech System",
+    "category": "Text-to-Speech",
+    "stars": 25534,
+    "forks": 2979,
+    "momentum": 67,
+    "rank": 91,
+    "language": "Python",
+    "license": "NOASSERTION",
+    "topics": [
+     "bigvgan",
+     "cross-lingual",
+     "indextts",
+     "text-to-speech",
+     "tts",
+     "voice-clone",
+     "zero-shot-tts"
+    ],
+    "pushed_at": "2026-09-29T16:06:53Z",
+    "created_at": "2025-02-06T04:08:05Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "huggingface-speech-to-speech",
+   "name": "Speech To Speech",
+   "blurb": "Hugging Face's fully local, swappable voice agent pipeline that speaks the OpenAI Realtime protocol.",
+   "title": "Hugging Face Speech To Speech review: local voice agents",
+   "description": "Speech To Speech review: Hugging Face's open voice agent that runs locally with swappable VAD, ASR, LLM and TTS stages and an OpenAI Realtime-compatible server.",
+   "heading": "Speech To Speech is an open, local alternative to hosted realtime voice APIs",
+   "lede": "Hugging Face's Speech To Speech project builds a low-latency voice agent entirely from open models that runs on your own computer, started with one command and no API key.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "The default pipeline chains [[snakers4-silero-vad|Silero VAD]], Parakeet TDT speech recognition, a Qwen language model and Qwen3-TTS, and every stage is swappable. The server speaks the OpenAI Realtime protocol over WebSocket and WebRTC, so apps built for that API can point at your machine instead. The README says it powers conversations on the Reachy Mini robot. Apache-2.0."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Developers prototyping private voice assistants, robotics and kiosk builders, and teams that want to avoid per-minute realtime API costs or keep audio on-premises.",
+      "It is also a clear reference for how a cascaded voice agent fits together, which helps even if you later deploy a framework."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "Local models need a capable GPU or Apple Silicon machine for low latency, and small language models reason less well than frontier APIs. For production voice agents with telephony, scaling and many provider integrations, [[pipecat-ai-pipecat|Pipecat]] and [[livekit-agents|LiveKit Agents]] are more complete frameworks. Hosted realtime APIs remain simpler when data residency is not a concern."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Run the default pipeline on your target hardware and measure time from end of speech to first audio. Swap one stage at a time, for example a different TTS voice or a larger language model, and note the latency cost. Test interruptions, background noise and accents. If you plan to reuse a Realtime API client, confirm the events you depend on are supported."
+     ]
+    },
+    {
+     "heading": "Where it fits in a voice stack",
+     "body": [
+      "It is a whole stack in one project: detection, recognition, reasoning and speech output, wired together with a realtime server. That makes it a good baseline for measuring what each stage costs in latency before you replace any of them."
+     ]
+    }
+   ],
+   "choose": [
+    "You want a fully local voice agent.",
+    "Realtime-protocol compatibility helps you reuse clients.",
+    "You want to swap open models per stage."
+   ],
+   "skip": [
+    "You need telephony and large-scale deployment features.",
+    "Frontier-model reasoning is required.",
+    "You lack a capable local GPU or Mac."
+   ],
+   "snapshot": {
+    "slug": "huggingface-speech-to-speech",
+    "name": "speech-to-speech",
+    "full_name": "huggingface/speech-to-speech",
+    "owner": "huggingface",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/25720743?v=4",
+    "url": "https://github.com/huggingface/speech-to-speech",
+    "description": "Build voice agents with open-source models",
+    "category": "Voice Agents & Realtime",
+    "stars": 13988,
+    "forks": 1760,
+    "momentum": 77,
+    "rank": 25,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "topics": [
+     "ai",
+     "assistant",
+     "language-model",
+     "machine-learning",
+     "python",
+     "speech",
+     "speech-synthesis",
+     "speech-to-text",
+     "speech-translation"
+    ],
+    "pushed_at": "2026-12-10T14:14:31Z",
+    "created_at": "2024-08-07T15:32:09Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "systran-faster-whisper",
+   "name": "faster-whisper",
+   "blurb": "A CTranslate2 reimplementation of Whisper that is faster and lighter on memory.",
+   "title": "faster-whisper review: fast Whisper transcription in Python",
+   "description": "faster-whisper review: the CTranslate2 Whisper reimplementation, up to four times faster with less memory, quantisation options and alternatives.",
+   "heading": "faster-whisper is the practical Whisper for Python servers",
+   "lede": "faster-whisper reimplements Whisper on CTranslate2, a fast inference engine for Transformer models. The project reports up to four times the speed of the original for the same accuracy, with lower memory use.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "It transcribes and translates like Whisper, adds 8-bit quantisation on CPU and GPU for further gains, and supports batched inference and voice activity detection filtering. It is MIT licensed and maintained by SYSTRAN, and it is the engine underneath [[m-bain-whisperx|WhisperX]] and many transcription services."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Python developers running transcription at scale on NVIDIA GPUs or CPU servers, from podcast pipelines to call-centre analytics.",
+      "It is often the first optimisation step for teams that prototyped with [[openai-whisper|OpenAI Whisper]] and found it too slow or memory-hungry for production.",
+      "Common deployments include batch transcription of podcast archives, subtitle generation for video platforms, and post-call transcription in contact centres where cost per audio hour decides the business case."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "[[ggml-org-whisper-cpp|whisper.cpp]] is better for native apps and Apple Silicon without Python. WhisperX layers precise word timestamps and diarisation on top of faster-whisper. GPU support depends on matching CUDA and cuDNN versions, which is the most common installation problem. Streaming requires extra work, since Whisper processes fixed windows."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Benchmark model size, compute type and batch size on your hardware with a representative sample, measuring both word error rate and throughput per GPU hour. Enable VAD filtering and compare hallucination rates on recordings with long silences. Pin the CTranslate2 and CUDA versions in your container image."
+     ]
+    },
+    {
+     "heading": "Where it fits in a voice stack",
+     "body": [
+      "It is the recognition stage in most self-hosted Python transcription services, typically after voice activity detection and before alignment, diarisation, search indexing or summarisation by a language model. Because it reuses Whisper weights, you can switch to it without retraining or relabelling anything."
+     ]
+    }
+   ],
+   "choose": [
+    "You run Python transcription on GPUs or CPU servers.",
+    "Throughput and memory efficiency matter.",
+    "You want the base WhisperX uses."
+   ],
+   "skip": [
+    "You ship a native app without Python.",
+    "You need word timestamps and speakers without extra tools.",
+    "Your environment cannot match CUDA versions."
+   ],
+   "snapshot": {
+    "slug": "systran-faster-whisper",
+    "name": "faster-whisper",
+    "full_name": "SYSTRAN/faster-whisper",
+    "owner": "SYSTRAN",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/1520500?v=4",
+    "url": "https://github.com/SYSTRAN/faster-whisper",
+    "description": "Faster Whisper transcription with CTranslate2",
+    "category": "Speech-to-Text",
+    "stars": 27414,
+    "forks": 2374,
+    "momentum": 77,
+    "rank": 20,
+    "language": "Python",
+    "license": "MIT",
+    "topics": [
+     "deep-learning",
+     "inference",
+     "openai",
+     "quantization",
+     "speech-recognition",
+     "speech-to-text",
+     "transformer",
+     "whisper"
+    ],
+    "pushed_at": "2026-11-25T18:03:50Z",
+    "created_at": "2023-02-11T09:17:27Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "speechbrain-speechbrain",
+   "name": "SpeechBrain",
+   "blurb": "An all-in-one PyTorch toolkit for speech recognition, speaker and enhancement research.",
+   "title": "SpeechBrain review: PyTorch speech toolkit",
+   "description": "SpeechBrain review: the PyTorch toolkit with recipes for speech recognition, speaker verification, enhancement and separation, who it suits, alternatives.",
+   "heading": "SpeechBrain is a research toolkit covering most speech tasks",
+   "lede": "SpeechBrain is an open-source PyTorch toolkit that bundles training recipes and pretrained models for a wide range of speech tasks under one consistent design. Version 1.0 arrived in January 2024.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "It covers speech recognition, speaker recognition and verification, speech enhancement, source separation, spoken language understanding and more, with many pretrained models on Hugging Face. Recipes use readable YAML configuration so experiments are reproducible. Apache-2.0."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Researchers, students and engineers who need to train or fine-tune speech models, especially for tasks beyond plain transcription such as verifying a speaker or cleaning noisy audio.",
+      "Its tutorials are among the most approachable introductions to speech deep learning in PyTorch.",
+      "Typical projects include fine-tuning recognition for a low-resource language, building speaker verification for an access system, and cleaning noisy field recordings before transcription."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "For production transcription, a Whisper port such as [[systran-faster-whisper|faster-whisper]] is usually simpler and more accurate out of the box. [[nvidia-nemo-speech|NeMo Speech]] offers larger, GPU-optimised models with NVIDIA tooling. [[pyannote-pyannote-audio|pyannote.audio]] is more specialised and stronger for diarisation. Deploying research recipes to production takes engineering work."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Start from a pretrained model for your task, evaluate it on your own data, then fine-tune using the matching recipe. Track experiments through the YAML files. Check inference speed early if you plan to deploy, and export to a production runtime where needed."
+     ]
+    },
+    {
+     "heading": "Where it fits in a voice stack",
+     "body": [
+      "SpeechBrain is used across stages: enhancement before recognition, recognition itself, and speaker verification or language identification alongside it. Its strength is the training side, so teams often prototype and fine-tune here, then export models into a leaner runtime for production. The consistent recipe structure makes comparing approaches across tasks unusually fair and repeatable."
+     ]
+    }
+   ],
+   "choose": [
+    "You need to train or fine-tune speech models in PyTorch.",
+    "Your task goes beyond transcription.",
+    "Readable, reproducible recipes matter."
+   ],
+   "skip": [
+    "You only need off-the-shelf transcription.",
+    "You want an optimised production runtime with no extra work.",
+    "Diarisation is the main task."
+   ],
+   "snapshot": {
+    "slug": "speechbrain-speechbrain",
+    "name": "speechbrain",
+    "full_name": "speechbrain/speechbrain",
+    "owner": "speechbrain",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/54749030?v=4",
+    "url": "https://github.com/speechbrain/speechbrain",
+    "description": "A PyTorch-based Speech Toolkit",
+    "category": "Toolkits & Frameworks",
+    "stars": 11979,
+    "forks": 1772,
+    "momentum": 73,
+    "rank": 49,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "topics": [
+     "asr",
+     "audio",
+     "audio-processing",
+     "deep-learning",
+     "huggingface",
+     "language-model",
+     "pytorch",
+     "speaker-diarization",
+     "speaker-recognition",
+     "speaker-verification",
+     "speech-enhancement",
+     "speech-processing",
+     "speech-recognition",
+     "speech-separation",
+     "speech-to-text",
+     "speech-toolkit",
+     "speechrecognition",
+     "spoken-language-understanding",
+     "transformers",
+     "voice-recognition"
+    ],
+    "pushed_at": "2026-11-25T16:24:02Z",
+    "created_at": "2020-04-28T17:48:45Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "nvidia-nemo-speech",
+   "name": "NeMo Speech",
+   "blurb": "NVIDIA's speech AI framework for training and deploying ASR and TTS at scale.",
+   "title": "NVIDIA NeMo Speech review: ASR and TTS at GPU scale",
+   "description": "NVIDIA NeMo Speech review: the speech framework split out of NeMo, Parakeet and Canary models, NGC containers, GPU needs, and lighter alternatives.",
+   "heading": "NeMo Speech is NVIDIA's industrial toolkit for speech models",
+   "lede": "NeMo Speech is the speech-focused part of NVIDIA's NeMo framework, now its own repository after a split. Version 3.0 is available as a release and an NGC container.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "It trains, fine-tunes and serves automatic speech recognition and text-to-speech models on NVIDIA GPUs, and hosts NVIDIA's open checkpoints such as the Parakeet and Canary recognition families, published on Hugging Face. It is Apache-2.0 licensed. Older links to the original NeMo repository may redirect here."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Teams with NVIDIA GPU infrastructure training custom recognition models, enterprises needing high-throughput transcription, and researchers working on large speech models.",
+      "It suits organisations that already use NVIDIA containers and tooling and want speech models that slot into the same stack.",
+      "Typical deployments include contact-centre transcription at scale, domain-tuned recognition for medical or legal vocabulary, and research on large speech and speech-language models."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "It assumes NVIDIA hardware and has a steep learning curve compared with [[speechbrain-speechbrain|SpeechBrain]]. For simple transcription, [[systran-faster-whisper|faster-whisper]] or [[ggml-org-whisper-cpp|whisper.cpp]] are easier. Its checkpoints can also be run through other runtimes; for example [[huggingface-speech-to-speech|Speech To Speech]] uses Parakeet by default."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Try the published checkpoints on your own audio before training anything, comparing word error rate and speed with Whisper variants. Use the NGC container matching your driver version to avoid dependency trouble. If you fine-tune, start with a small domain dataset and measure gains on held-out recordings."
+     ]
+    },
+    {
+     "heading": "Where it fits in a voice stack",
+     "body": [
+      "NeMo spans training and serving for recognition and speech output. In many stacks it supplies the model while serving happens through NVIDIA inference tooling or another runtime, which keeps the heavy framework out of latency-sensitive production paths. Its Parakeet and Canary checkpoints are also popular as drop-in recognisers in pipelines that never touch the training code."
+     ]
+    }
+   ],
+   "choose": [
+    "You have NVIDIA GPUs and need custom ASR or TTS.",
+    "High-throughput enterprise transcription is the goal.",
+    "You want NVIDIA's open speech checkpoints."
+   ],
+   "skip": [
+    "You have no NVIDIA hardware.",
+    "A simple transcription tool is enough.",
+    "Your team lacks time for a complex framework."
+   ],
+   "snapshot": {
+    "slug": "nvidia-nemo-speech",
+    "name": "Speech",
+    "full_name": "NVIDIA-NeMo/Speech",
+    "owner": "NVIDIA-NeMo",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/213689629?v=4",
+    "url": "https://github.com/NVIDIA-NeMo/Speech",
+    "description": "A scalable generative AI framework built for researchers and developers working on Large Language Models, Multimodal, and Speech AI (Automatic Speech Recognition and Text-to-Speech)",
+    "category": "Toolkits & Frameworks",
+    "stars": 18831,
+    "forks": 3707,
+    "momentum": 78,
+    "rank": 16,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "topics": [
+     "asr",
+     "deeplearning",
+     "generative-ai",
+     "machine-translation",
+     "neural-networks",
+     "speaker-diariazation",
+     "speaker-recognition",
+     "speech-synthesis",
+     "speech-translation",
+     "tts"
+    ],
+    "pushed_at": "2026-12-11T01:55:05Z",
+    "created_at": "2019-08-05T20:16:42Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "pipecat-ai-pipecat",
+   "name": "Pipecat",
+   "blurb": "An open-source Python framework for realtime voice and multimodal agents, maintained by Daily.",
+   "title": "Pipecat review: open-source voice agent framework",
+   "description": "Pipecat review: the open Python framework for realtime voice and multimodal agents, its pipeline model, transports and providers, versus LiveKit Agents.",
+   "heading": "Pipecat is a flexible open framework for production voice agents",
+   "lede": "Pipecat builds conversational agents as pipelines of frames flowing through processors: audio in, speech recognition, language model, text-to-speech, audio out. Daily maintains it with the community under a BSD-2-Clause licence.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "It orchestrates audio and video, AI services and transports so you can focus on agent behaviour. It supports many speech and model providers, WebRTC and WebSocket transports, telephony integrations, and multi-agent systems where specialists hand off, fan out or coordinate over a shared bus, locally or across machines."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Developers building phone agents, customer service bots, voice-enabled apps and multimodal assistants who want code-level control and freedom to choose providers.",
+      "The quickstart, started with pipecat init quickstart, gets a working agent running quickly, and the same code can scale to distributed deployments."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "[[livekit-agents|LiveKit Agents]] is the closest alternative and is tightly integrated with LiveKit's media server and dispatch. [[huggingface-speech-to-speech|Speech To Speech]] is simpler for a fully local agent. Hosted voice agent platforms trade control for speed of setup. Latency depends on every provider in the chain, so measure end to end."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Build the quickstart, then swap in the speech recognition, model and voice providers you intend to use, measuring time from user silence to first agent audio. Test interruptions, background noise and long calls. Decide on a transport and hosting model early, and add observability before taking real calls."
+     ]
+    },
+    {
+     "heading": "Where it fits in a voice stack",
+     "body": [
+      "Pipecat is the orchestration layer that connects transport, detection, recognition, reasoning and speech output, and manages interruptions between them. You still choose each provider, which is the point: the framework makes those choices swappable without rewriting the agent. Its frame-based design also makes it straightforward to add video, images or custom processors alongside audio."
+     ]
+    }
+   ],
+   "choose": [
+    "You want an open framework with many provider choices.",
+    "You need telephony, WebRTC or multimodal agents.",
+    "Code-level control of the pipeline matters."
+   ],
+   "skip": [
+    "A hosted no-code voice agent would do.",
+    "You are committed to LiveKit's infrastructure.",
+    "You need only offline transcription."
+   ],
+   "snapshot": {
+    "slug": "pipecat-ai-pipecat",
+    "name": "pipecat",
+    "full_name": "pipecat-ai/pipecat",
+    "owner": "pipecat-ai",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/169612734?v=4",
+    "url": "https://github.com/pipecat-ai/pipecat",
+    "description": "Open Source framework for voice agents, multimodal apps, and realtime AI. Maintained by Daily and the community.",
+    "category": "Toolkits & Frameworks",
+    "stars": 17716,
+    "forks": 3310,
+    "momentum": 78,
+    "rank": 18,
+    "language": "Python",
+    "license": "BSD-2-Clause",
+    "topics": [
+     "ai",
+     "chatbot-framework",
+     "chatbots",
+     "real-time",
+     "voice",
+     "voice-assistant"
+    ],
+    "pushed_at": "2026-12-10T22:59:17Z",
+    "created_at": "2023-12-27T12:59:00Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "livekit-agents",
+   "name": "LiveKit Agents",
+   "blurb": "A framework for realtime voice, video and multimodal agents running as LiveKit participants.",
+   "title": "LiveKit Agents review: realtime voice AI framework",
+   "description": "LiveKit Agents review: realtime voice and video agents that join LiveKit rooms, provider plugins, job dispatch, telephony, and how it compares with Pipecat.",
+   "heading": "LiveKit Agents turns your agent into a realtime call participant",
+   "lede": "LiveKit Agents runs programmable participants on servers that join realtime sessions to hear, see and speak. It is built by the team behind the open-source LiveKit WebRTC media server and is Apache-2.0 licensed.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "You mix and match speech recognition, language models, text-to-speech and realtime model APIs through plugins, while the framework handles turn-taking, interruptions and media transport. Built-in job scheduling and dispatch distribute agent sessions across workers. A JavaScript and TypeScript version is also available."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Teams building voice assistants, phone agents, tutoring or telehealth experiences who want scalable realtime infrastructure, either self-hosted LiveKit or LiveKit Cloud.",
+      "Because agents join rooms like any other participant, adding an AI agent to an existing video or voice product is a natural extension."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "It works best with LiveKit as the media layer, which is an infrastructure commitment. [[pipecat-ai-pipecat|Pipecat]] is more transport-agnostic. [[huggingface-speech-to-speech|Speech To Speech]] suits fully local prototypes. Provider costs for speech and model calls add up per minute, so model the economics early."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Start with a voice pipeline example, then test with real network conditions on mobile. Measure response latency and interruption handling, and try both a cascaded pipeline and a realtime model to compare cost and quality. Plan how you will run the LiveKit server, or what LiveKit Cloud will cost at your volume."
+     ]
+    },
+    {
+     "heading": "Where it fits in a voice stack",
+     "body": [
+      "LiveKit Agents covers orchestration and media transport together: the LiveKit server moves audio and video, and the agent framework turns speech into model calls and responses. Recognition, language and speech providers plug in as interchangeable components. Telephony arrives through LiveKit's SIP integration, so the same agent can serve web, mobile and phone callers."
+     ]
+    }
+   ],
+   "choose": [
+    "You want scalable realtime voice or video agents.",
+    "LiveKit is or could be your media infrastructure.",
+    "Job dispatch across workers matters."
+   ],
+   "skip": [
+    "You want a transport-agnostic framework.",
+    "Fully offline operation is required.",
+    "You only need batch transcription."
+   ],
+   "snapshot": {
+    "slug": "livekit-agents",
+    "name": "agents",
+    "full_name": "livekit/agents",
+    "owner": "livekit",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/69438833?v=4",
+    "url": "https://github.com/livekit/agents",
+    "description": "A framework for building realtime voice AI agents 🤖🎙️📹",
+    "category": "Toolkits & Frameworks",
+    "stars": 15553,
+    "forks": 4283,
+    "momentum": 77,
+    "rank": 22,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "topics": [
+     "agents",
+     "ai",
+     "openai",
+     "real-time",
+     "video",
+     "voice"
+    ],
+    "pushed_at": "2026-12-10T22:06:57Z",
+    "created_at": "2023-10-19T23:00:55Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "m-bain-whisperx",
+   "name": "WhisperX",
+   "blurb": "Whisper transcription with accurate word-level timestamps and speaker diarisation.",
+   "title": "WhisperX review: word timestamps and speaker labels",
+   "description": "WhisperX review: fast Whisper transcription with forced-alignment word timestamps and pyannote speaker diarisation, setup caveats and alternatives.",
+   "heading": "WhisperX adds the timing and speaker labels Whisper lacks",
+   "lede": "WhisperX builds on [[systran-faster-whisper|faster-whisper]] to give Whisper transcripts accurate word-level timestamps through forced alignment, plus optional speaker diarisation. It is BSD-2-Clause licensed.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "Voice activity detection lets it batch audio for faster transcription and fewer hallucinations, a phoneme model aligns each word to the audio, and [[pyannote-pyannote-audio|pyannote.audio]] assigns speaker labels. The output suits subtitles, searchable transcripts and meeting notes."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Developers producing subtitles, podcast and interview transcripts, research corpora, or meeting analytics where you need to know who said what and exactly when.",
+      "It is common in media and research workflows where word timing feeds editing tools or analysis.",
+      "Typical outputs are subtitle files with tightly synced words, interview transcripts labelled by speaker, and timestamped corpora for linguistics or market research. Video editors also use the word timings to cut footage directly from a transcript."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "Diarisation requires accepting pyannote model terms on Hugging Face and a token, and quality drops with overlapping speech. Alignment models exist for a limited set of languages. For native apps, [[ggml-org-whisper-cpp|whisper.cpp]] is lighter; for live meetings, platform APIs that provide separate speaker streams can be more accurate than diarising mixed audio."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Run it on recordings with the number of speakers and overlap you expect, and compare diarisation against a hand-labelled sample. Check alignment support for each language you need. Pin faster-whisper, pyannote and Torch versions together, since mismatches are the main source of errors."
+     ]
+    },
+    {
+     "heading": "Where it fits in a voice stack",
+     "body": [
+      "WhisperX bundles three stages that usually follow detection: transcription, word alignment and diarisation. Its output feeds subtitle files, transcript editors, search indexes or summarisation, where accurate timing and speaker turns make the downstream work far more useful. It processes recorded files rather than live streams, so plan batch jobs accordingly."
+     ]
+    }
+   ],
+   "choose": [
+    "You need word-level timestamps.",
+    "You need speaker labels on recorded audio.",
+    "You already use faster-whisper."
+   ],
+   "skip": [
+    "Live streaming transcription is required.",
+    "Your language lacks an alignment model.",
+    "You cannot accept the pyannote model terms."
+   ],
+   "snapshot": {
+    "slug": "m-bain-whisperx",
+    "name": "whisperX",
+    "full_name": "m-bain/whisperX",
+    "owner": "m-bain",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/36994049?v=4",
+    "url": "https://github.com/m-bain/whisperX",
+    "description": "WhisperX:  Automatic Speech Recognition with Word-level Timestamps (& Diarization)",
+    "category": "Enhancement & Analysis",
+    "stars": 26654,
+    "forks": 2734,
+    "momentum": 76,
+    "rank": 28,
+    "language": "Python",
+    "license": "BSD-2-Clause",
+    "topics": [
+     "asr",
+     "speech",
+     "speech-recognition",
+     "speech-to-text",
+     "whisper"
+    ],
+    "pushed_at": "2026-11-21T12:32:21Z",
+    "created_at": "2022-12-09T02:34:23Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "fishaudio-fish-speech",
+   "name": "Fish Speech",
+   "blurb": "An open text-to-speech system with strong multilingual voice cloning under a community licence.",
+   "title": "Fish Speech review: open multilingual voice cloning TTS",
+   "description": "Fish Speech review: the open TTS system with multilingual zero-shot cloning, how the Fish Audio community licence limits use, hardware needs and alternatives.",
+   "heading": "Fish Speech is a top open TTS option, with licence strings attached",
+   "lede": "Fish Speech is an open text-to-speech system from Fish Audio that clones voices from short references across many languages. The code and weights use the Fish Audio Community License, and the S2-Pro weights use a separate research licence.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "It generates expressive, multilingual speech and zero-shot voice clones, with documentation in several languages and a hosted commercial service from the same company."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Creators, researchers and developers who want near-commercial quality open TTS for evaluation or permitted uses, especially across Chinese, English, Japanese, Korean and other languages.",
+      "It is a strong baseline when comparing open cloning models, because it is widely used and actively updated.",
+      "Typical projects include character voices for games and animation prototypes, narration in several languages from one voice, and research comparisons of open cloning quality."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "The community licence is not an OSI open-source licence and the README warns it will act against violations, so legal review is needed for commercial products. [[index-tts-index-tts|IndexTTS]] offers comparable cloning with pronunciation control; [[metavoiceio-metavoice-src|MetaVoice-1B]] is Apache-2.0 but older; [[remsky-kokoro-fastapi|Kokoro]] is lighter without cloning. Cloning requires consent from the voice owner."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Read both licences before anything else. Then clone consenting voices and generate your real scripts, rating naturalness, similarity and stability on long text. Measure GPU memory and latency. If licence terms block your use, compare the hosted service's pricing with permissively licensed alternatives."
+     ]
+    },
+    {
+     "heading": "Where it fits in a voice stack",
+     "body": [
+      "It sits at the output end of narration, dubbing, character voice and agent pipelines. For interactive agents, measure latency carefully on your hardware; for offline content, its quality usually matters more than speed, and lines can be regenerated until they sound right. Pair it with a recogniser and translation stage upstream for full dubbing workflows."
+     ]
+    }
+   ],
+   "choose": [
+    "You need strong multilingual cloning for permitted uses.",
+    "You want an actively maintained open model.",
+    "GPU inference is available."
+   ],
+   "skip": [
+    "Your commercial use is not allowed by the licence.",
+    "You need an OSI-approved licence.",
+    "You cannot verify consent for cloned voices."
+   ],
+   "snapshot": {
+    "slug": "fishaudio-fish-speech",
+    "name": "fish-speech",
+    "full_name": "fishaudio/fish-speech",
+    "owner": "fishaudio",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/122017386?v=4",
+    "url": "https://github.com/fishaudio/fish-speech",
+    "description": "SOTA Open Source TTS",
+    "category": "Text-to-Speech",
+    "stars": 34109,
+    "forks": 2983,
+    "momentum": 80,
+    "rank": 10,
+    "language": "Python",
+    "license": "NOASSERTION",
+    "topics": [
+     "llama",
+     "transformer",
+     "tts",
+     "valle",
+     "vits",
+     "vqgan",
+     "vqvae"
+    ],
+    "pushed_at": "2026-12-07T20:06:15Z",
+    "created_at": "2023-10-10T03:16:51Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "rhasspy-piper",
+   "name": "Piper",
+   "blurb": "A fast local neural text-to-speech engine; development has moved to OHF-Voice/piper1-gpl.",
+   "title": "Piper TTS review: fast local voices for devices",
+   "description": "Piper review: fast, local neural text-to-speech for Raspberry Pi and Home Assistant, why this repo is archived, the GPL successor, voices and alternatives.",
+   "heading": "Piper is the go-to fast local voice; get it from the new home",
+   "lede": "Piper is a fast neural text-to-speech system that runs locally, even on a Raspberry Pi. This original rhasspy repository is archived, and development has moved to OHF-Voice/piper1-gpl under the Open Home Foundation.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "It synthesises natural-sounding speech with small voice models in many languages, exported to ONNX for efficient CPU inference. It is widely used for local voice assistants, including Home Assistant's voice pipeline. The original code is MIT licensed; the maintained successor is GPL-licensed, which matters for distribution."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Home automation enthusiasts, embedded developers and privacy-conscious apps needing quick, offline speech on low-power hardware.",
+      "Its speed makes it a good fit for short responses where waiting a second for a larger model would feel sluggish.",
+      "Typical deployments include Home Assistant voice satellites, offline announcements on kiosks and public displays, and screen-reader style speech in privacy-focused apps."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "Voices are less expressive than large models such as [[index-tts-index-tts|IndexTTS]] or [[fishaudio-fish-speech|Fish Speech]], and Piper does not clone voices zero-shot. [[remsky-kokoro-fastapi|Kokoro-FastAPI]] offers a more natural default voice at a larger size. [[k2-fsa-sherpa-onnx|sherpa-onnx]] can also run Piper-style models across many platforms and languages."
+     ]
+    },
+    {
+     "heading": "Before you adopt it",
+     "body": [
+      "Install from the maintained OHF-Voice repository rather than this archived one, and check whether the GPL licence fits how you distribute your product. Listen to several voices in your language and test numbers, dates and abbreviations. Measure latency on your slowest target device."
+     ]
+    },
+    {
+     "heading": "Where it fits in a voice stack",
+     "body": [
+      "Piper is the speech output stage in many local assistants, receiving text from an intent handler or language model and speaking it almost instantly on modest hardware. Its low latency is the reason it is so common in home automation and kiosks. Voices can also be trained on your own recordings if you need a custom sound."
+     ]
+    }
+   ],
+   "choose": [
+    "You need fast offline TTS on low-power hardware.",
+    "You run Home Assistant or a local assistant.",
+    "Small model size matters more than expressiveness."
+   ],
+   "skip": [
+    "You need expressive or cloned voices.",
+    "GPL terms do not fit your distribution.",
+    "You expect updates in this archived repository."
+   ],
+   "snapshot": {
+    "slug": "rhasspy-piper",
+    "name": "piper",
+    "full_name": "rhasspy/piper",
+    "owner": "rhasspy",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/59055969?v=4",
+    "url": "https://github.com/rhasspy/piper",
+    "description": "A fast, local neural text to speech system",
+    "category": "Text-to-Speech",
+    "stars": 11346,
+    "forks": 1131,
+    "momentum": 44,
+    "rank": 178,
+    "language": "C++",
+    "license": "MIT",
+    "topics": [
+     "speech-synthesis",
+     "text-to-speech",
+     "tts"
+    ],
+    "pushed_at": "2025-08-26T15:01:29Z",
+    "created_at": "2023-01-10T22:25:40Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "k2-fsa-sherpa-onnx",
+   "name": "sherpa-onnx",
+   "blurb": "Offline speech recognition, synthesis, diarisation and VAD on almost any device, from next-gen Kaldi.",
+   "title": "sherpa-onnx review: offline speech AI on any device",
+   "description": "sherpa-onnx review: next-gen Kaldi's offline toolkit for speech recognition, TTS, diarisation and VAD on mobile, embedded and NPUs in 12 languages.",
+   "heading": "sherpa-onnx is the Swiss Army knife for on-device speech",
+   "lede": "sherpa-onnx, from the next-generation Kaldi team, runs speech models through ONNX Runtime with no internet connection, across an unusually wide range of platforms and programming languages.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "It covers streaming and offline speech recognition, text-to-speech, speaker diarisation, speaker identification and verification, voice activity detection, keyword spotting, language identification, punctuation and source separation. It runs on Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, several NPUs and x86 servers, with bindings for 12 programming languages. Apache-2.0."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Mobile and embedded developers who need reliable offline speech features, and teams shipping the same speech capability across many platforms.",
+      "Streaming recognition makes it a good fit for live captions and voice commands on devices, where Whisper's fixed windows are awkward.",
+      "Typical deployments include offline voice input in Android and iOS apps, keyword spotting on microcontroller-class boards, and live captions on edge devices with NPUs."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "Breadth means choosing among many models; accuracy depends on which one you pick. For straightforward Whisper transcription on desktop, [[ggml-org-whisper-cpp|whisper.cpp]] is simpler. For training new models, use the companion icefall project or [[nvidia-nemo-speech|NeMo Speech]]. [[kaldi-asr-kaldi|Kaldi]] users will find this the natural modern successor for deployment."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Pick the task and platform, try two or three pretrained models from the documentation on your own audio, and measure accuracy, latency and memory on the real device. Check binary size for mobile apps. Confirm the licence of each model you ship, which can differ from the toolkit's licence."
+     ]
+    },
+    {
+     "heading": "Where it fits in a voice stack",
+     "body": [
+      "It can cover nearly the whole on-device stack at once: detection, recognition, keyword spotting, diarisation and speech output, all offline. Using one runtime for every stage simplifies packaging, especially on mobile and embedded targets where each extra dependency costs size and maintenance."
+     ]
+    }
+   ],
+   "choose": [
+    "You need offline speech features on mobile or embedded hardware.",
+    "You target several platforms or languages.",
+    "Streaming recognition matters."
+   ],
+   "skip": [
+    "You only need desktop Whisper transcription.",
+    "You want to train models, not deploy them.",
+    "You prefer hosted APIs."
+   ],
+   "snapshot": {
+    "slug": "k2-fsa-sherpa-onnx",
+    "name": "sherpa-onnx",
+    "full_name": "k2-fsa/sherpa-onnx",
+    "owner": "k2-fsa",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/71431748?v=4",
+    "url": "https://github.com/k2-fsa/sherpa-onnx",
+    "description": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages",
+    "category": "Toolkits & Frameworks",
+    "stars": 16567,
+    "forks": 1997,
+    "momentum": 77,
+    "rank": 21,
+    "language": "C++",
+    "license": "Apache-2.0",
+    "topics": [
+     "aarch64",
+     "android",
+     "arm32",
+     "asr",
+     "cpp",
+     "csharp",
+     "dotnet",
+     "ios",
+     "lazarus",
+     "linux",
+     "macos",
+     "mfc",
+     "object-pascal",
+     "onnx",
+     "raspberry-pi",
+     "risc-v",
+     "speech-to-text",
+     "text-to-speech",
+     "vits",
+     "windows"
+    ],
+    "pushed_at": "2026-12-10T09:53:38Z",
+    "created_at": "2022-09-01T05:47:33Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "pyannote-pyannote-audio",
+   "name": "pyannote.audio",
+   "blurb": "The standard open-source toolkit for speaker diarisation, with pretrained pipelines.",
+   "title": "pyannote.audio review: open speaker diarisation",
+   "description": "pyannote.audio review: the PyTorch toolkit and pretrained pipelines for speaker diarisation, how gated models work, accuracy caveats, alternatives.",
+   "heading": "pyannote.audio answers who spoke when",
+   "lede": "pyannote.audio is the most widely used open-source toolkit for speaker diarisation, splitting a recording into segments labelled by speaker. It is built on PyTorch and MIT licensed.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "It provides pretrained pipelines and models for speech activity detection, speaker change detection, overlapped speech detection and speaker embeddings, which you can fine-tune on your own data. A commercial company from the same authors offers premium models and hosted processing."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Developers building meeting transcription, interview analysis, call-centre analytics and media indexing, usually alongside a speech recogniser.",
+      "It is the diarisation engine inside [[m-bain-whisperx|WhisperX]], so many teams use it indirectly.",
+      "Typical uses include labelling speakers in podcasts and interviews, separating agent and customer turns in call recordings that arrive as mixed mono audio, and preparing research corpora."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "Pretrained pipelines on Hugging Face require accepting user conditions and an access token. Accuracy falls with heavy overlap, many speakers or far-field audio, and processing is slow on CPU. [[k2-fsa-sherpa-onnx|sherpa-onnx]] offers lighter on-device diarisation, and [[nvidia-nemo-speech|NeMo Speech]] includes diarisation models for NVIDIA GPUs. If the meeting platform can provide separate speaker streams, that beats diarising mixed audio."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Label a few representative recordings by hand and measure diarisation error rate with the pretrained pipeline, then try setting the known number of speakers. Fine-tune if your domain differs, for example call audio. Measure processing time per hour of audio on your hardware and plan GPU capacity accordingly."
+     ]
+    },
+    {
+     "heading": "Where it fits in a voice stack",
+     "body": [
+      "Diarisation usually runs alongside or after transcription, then the speaker turns are merged with the transcript by timestamp. That merge is where errors show up, so check both the diarisation and the alignment of words to speakers when you evaluate quality."
+     ]
+    }
+   ],
+   "choose": [
+    "You need speaker labels on recorded audio.",
+    "You want open models you can fine-tune.",
+    "GPU processing is available."
+   ],
+   "skip": [
+    "Speakers are already on separate channels.",
+    "You need real-time diarisation on small devices.",
+    "You cannot accept the model access terms."
+   ],
+   "snapshot": {
+    "slug": "pyannote-pyannote-audio",
+    "name": "pyannote-audio",
+    "full_name": "pyannote/pyannote-audio",
+    "owner": "pyannote",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/7559051?v=4",
+    "url": "https://github.com/pyannote/pyannote-audio",
+    "description": "Neural building blocks for speaker diarization: speech activity detection, speaker change detection, overlapped speech detection, speaker embedding",
+    "category": "Enhancement & Analysis",
+    "stars": 10890,
+    "forks": 1153,
+    "momentum": 74,
+    "rank": 42,
+    "language": "Jupyter Notebook",
+    "license": "MIT",
+    "topics": [
+     "overlapped-speech-detection",
+     "pretrained-models",
+     "pytorch",
+     "speaker-change-detection",
+     "speaker-diarization",
+     "speaker-embedding",
+     "speaker-recognition",
+     "speaker-verification",
+     "speech-activity-detection",
+     "speech-processing",
+     "voice-activity-detection"
+    ],
+    "pushed_at": "2026-12-03T14:26:35Z",
+    "created_at": "2016-03-07T17:26:15Z"
+   },
+   "reviewed_on": "2026-12-11"
+  }
+ ]
+}

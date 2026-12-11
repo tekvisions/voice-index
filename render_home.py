@@ -178,6 +178,8 @@ def render(root=ROOT):
         if not data['items']:
             raise ValueError('Missing or empty ranked data')
         data = apply_inclusion(data, root)
+    import curation
+    curation.apply(root)
     key, records = normalize(data, site)
     # Validate destinations before changing any output. Preserve canonical style
     # from each existing detail page rather than inventing redirects/mappings.
@@ -205,6 +207,7 @@ def render(root=ROOT):
     document = region(document, 'entries', ('<p class="catalog-guide-jump"><a href="#catalog-guidance">How to choose: scope, evidence and limitations</a> · <a href="#catalog-inclusion-review">Unranked references under review</a></p>' if guidance else '') + snapshot(pages[0], notes))
     document = region(document, 'pagination', navigation(site, 1, len(pages)))
     document = region(document, 'about', about)
+    document = curation.apply_home(document, root)
     document = region(document, 'schema', '<script type="application/ld+json" id="catalog-schema">' + json_script(ld) + '</script>')
     # Initial counters and edition labels must describe the same snapshot.
     for element, value in {'s-count': len(records), 's-cats': len(data.get('categories', [])),
@@ -239,6 +242,9 @@ def render(root=ROOT):
              '', method, '', '## Readable and structured resources', '', f'- [Catalog]({site})', f'- [Selection guide and evidence limits]({site}#catalog-guidance)',
              f'- [Methodology and snapshot date]({site}#catalog-methodology)', f'- [Current source snapshot (JSON)]({site}data.json)',
              f'- [Sitemap of published pages]({site}sitemap.xml)', '', '## Current catalog sample', '']
+    reviewed = curation.load(root)
+    if reviewed:
+        lines[lines.index('## Current catalog sample'):lines.index('## Current catalog sample')] = ['## Editor-reviewed projects', ''] + [f'- [{e["name"]}]({site}p/{e["slug"]}/) — {e["blurb"]}' for e in reviewed['pages']] + ['']
     lines += [f'- [{r["name"].replace(chr(10), " ")}]({r["url"]}) — {r["category"]}' for r in records[:40]]
     if data.get('review_references'):
         lines += ['', '## Unranked inclusion-review references', '', data['inclusion_review']['criteria'], data['inclusion_review']['scope'], data['inclusion_review']['score_basis']]

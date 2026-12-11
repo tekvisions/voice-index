@@ -4,6 +4,8 @@ on:
   schedule:
     - cron: "25 9 * * *"   # 09:25 UTC daily (staggered from sibling indexes)
   workflow_dispatch: {}
+  push:
+    branches: [main]
 
 permissions:
   contents: write
@@ -56,6 +58,7 @@ jobs:
           python -m unittest discover -s tests -p test_reviewed_aliases.py
           python -m unittest discover -s tests -p test_site_quality.py
           python -m unittest discover -s tests -p test_indexnow_backoff.py
+          python -m unittest discover -s tests -p test_editorial_curation.py
           python public_assets.py --seal
 
       - name: Commit if changed
@@ -73,5 +76,5 @@ jobs:
         if: ${{ env.VERCEL_TOKEN != '' }}
         run: python deploy.py
       - name: Ping IndexNow
-        if: ${{ env.VERCEL_TOKEN != '' }}
+        if: ${{ env.VERCEL_TOKEN != '' && github.event_name == 'schedule' }}
         run: python indexnow_ping.py

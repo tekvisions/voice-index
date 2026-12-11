@@ -21,7 +21,14 @@ class ReviewedInclusionTests(unittest.TestCase):
             self.assertIn('Unranked reference — inclusion under review', detail)
             self.assertNotIn('index rank', detail)
             self.assertNotIn('applicationCategory', detail)
-            self.assertIn('https://' + rules['host'] + '/' + path, (ROOT / 'sitemap.xml').read_text())
+            url = 'https://' + rules['host'] + '/' + path
+            if url not in (ROOT / 'sitemap.xml').read_text():
+                # Reviewed editorial policy (url.lifecycle noindex_policy, approved 2026-12-11): the URL stays
+                # published, linked and deployed with its evidence, but is noindex,follow and unlisted.
+                import curation, public_assets
+                self.assertTrue(json.loads((ROOT / 'url.lifecycle').read_text()).get('noindex_policy'))
+                self.assertTrue(curation.is_noindex_follow(detail), url)
+                self.assertIn(path + 'index.html', public_assets.planned_files(ROOT))
             self.assertIn(entry['evidence'][0]['url'], detail)
             self.assertIn(entry['reason'].replace('&', '&amp;'), detail)
 
