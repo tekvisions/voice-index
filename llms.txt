@@ -2,7 +2,7 @@
 
 > The Voice AI Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-11T02:45:06.204318+00:00
+Snapshot collected: 2026-12-11T14:31:30.733179+00:00
 Current catalog records: 289
 
 ## Sources and interpretation
@@ -62,10 +62,12 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [fishaudio/fish-speech](https://voice.kymatalabs.com/p/fishaudio-fish-speech/) — Text-to-Speech
 - [Zackriya-Solutions/meetily](https://voice.kymatalabs.com/p/zackriya-solutions-meetily/) — Enhancement & Analysis
 - [bilibili/GPT-SoVITS](https://voice.kymatalabs.com/p/bilibili-gpt-sovits/) — Voice Cloning & Conversion
+- [QwenAudio/CosyVoice](https://voice.kymatalabs.com/p/qwenaudio-cosyvoice/) — Text-to-Speech
 - [wquguru/cicada](https://voice.kymatalabs.com/p/wquguru-cicada/) — Speech-to-Text
 - [DrewThomasson/ebook2audiobook](https://voice.kymatalabs.com/p/drewthomasson-ebook2audiobook/) — Voice Cloning & Conversion
 - [jianchang512/pyvideotrans](https://voice.kymatalabs.com/p/jianchang512-pyvideotrans/) — Speech-to-Text
 - [NVIDIA-NeMo/Speech](https://voice.kymatalabs.com/p/nvidia-nemo-speech/) — Toolkits & Frameworks
+- [k2-fsa/OmniVoice](https://voice.kymatalabs.com/p/k2-fsa-omnivoice/) — Voice Cloning & Conversion
 - [leon-ai/leon](https://voice.kymatalabs.com/p/leon-ai-leon/) — Voice Agents & Realtime
 - [pipecat-ai/pipecat](https://voice.kymatalabs.com/p/pipecat-ai-pipecat/) — Toolkits & Frameworks
 - [JosssphZhou/poki](https://voice.kymatalabs.com/p/josssphzhou-poki/) — Voice Agents & Realtime
@@ -81,15 +83,13 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [abus-aikorea/voice-pro](https://voice.kymatalabs.com/p/abus-aikorea-voice-pro/) — Voice Cloning & Conversion
 - [OpenWhispr/openwhispr](https://voice.kymatalabs.com/p/openwhispr-openwhispr/) — Speech-to-Text
 - [rany2/edge-tts](https://voice.kymatalabs.com/p/rany2-edge-tts/) — Speech-to-Text
-- [TEN-framework/ten-framework](https://voice.kymatalabs.com/p/ten-framework-ten-framework/) — Toolkits & Frameworks
 - [Aaryan1524/Visualize](https://voice.kymatalabs.com/p/aaryan1524-visualize/) — Voice Agents & Realtime
-- [k2-fsa/OmniVoice](https://voice.kymatalabs.com/p/k2-fsa-omnivoice/) — Voice Cloning & Conversion
 - [QuentinFuxa/WhisperLiveKit](https://voice.kymatalabs.com/p/quentinfuxa-whisperlivekit/) — Voice Agents & Realtime
 - [nexmoe/VidBee](https://voice.kymatalabs.com/p/nexmoe-vidbee/) — Enhancement & Analysis
+- [TEN-framework/ten-framework](https://voice.kymatalabs.com/p/ten-framework-ten-framework/) — Toolkits & Frameworks
 - [anomalyco/hex](https://voice.kymatalabs.com/p/anomalyco-hex/) — Speech-to-Text
 - [espnet/espnet](https://voice.kymatalabs.com/p/espnet-espnet/) — Toolkits & Frameworks
 - [QwenAudio/SenseVoice](https://voice.kymatalabs.com/p/qwenaudio-sensevoice/) — Enhancement & Analysis
-- [voicepaw/so-vits-svc-fork](https://voice.kymatalabs.com/p/voicepaw-so-vits-svc-fork/) — Voice Cloning & Conversion
 
 ## Unranked inclusion-review references
 
