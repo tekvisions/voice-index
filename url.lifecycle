@@ -827,6 +827,29 @@
         }
       ],
       "evidence_sha256": "1f5adea8cb482865fb592a5955f55f0f3ae84338a878313cdbc600618c27e961"
+    },
+    {
+      "slug": "seacen-meetcap",
+      "entity": "seacen/meetcap",
+      "canonical_url": "https://voice.kymatalabs.com/p/seacen-meetcap/",
+      "repository": "https://github.com/seacen/meetcap",
+      "summary": "Publisher description of seacen/meetcap: Powerful, free, context-aware AI native meeting assistant that transcribes in real-time and locally on your computer, writes the minutes, and lets your AI agent drive it. The saved 2026-12-12 catalog classified it under Voice Agents & Realtime.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Voice Agents & Realtime work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-12T02:37:53.919919+00:00",
+      "reviewed_on": "2026-12-13",
+      "last_successful_source_commit": "92fee7ded6b815fb22080c6d9f4bb92d92f885f9",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-13 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/seacen/meetcap/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "61745afbe67039dc8cb60260a9742c88cd6a2a38a106d28089680b1174306903",
+          "blob_sha": "79d82b9fb50eaedc99e5e8e48c9b4bd43b565184"
+        }
+      ],
+      "evidence_sha256": "61745afbe67039dc8cb60260a9742c88cd6a2a38a106d28089680b1174306903"
     }
   ],
   "retirements": [],
