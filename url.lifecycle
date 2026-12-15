@@ -850,6 +850,29 @@
         }
       ],
       "evidence_sha256": "61745afbe67039dc8cb60260a9742c88cd6a2a38a106d28089680b1174306903"
+    },
+    {
+      "slug": "dramaclaw-dramaclaw",
+      "entity": "dramaclaw/dramaclaw",
+      "canonical_url": "https://voice.kymatalabs.com/p/dramaclaw-dramaclaw/",
+      "repository": "https://github.com/dramaclaw/dramaclaw",
+      "summary": "The saved 2026-12-14 catalog classified dramaclaw/dramaclaw under Voice Agents & Realtime; the publisher description is not in English, so see the README for scope.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Voice Agents & Realtime work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-14T01:08:17.577659+00:00",
+      "reviewed_on": "2026-12-15",
+      "last_successful_source_commit": "4cf2a48e60da24ea9b44648345e7fc6b8960c106",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-15 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/dramaclaw/dramaclaw/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "7238e60de04f777a40d725d9d95a5b21cd85290dadb8bca6aa1033f4e56f7520",
+          "blob_sha": "168dc39cd94d5441d04249f580acaf20ab8a4f52"
+        }
+      ],
+      "evidence_sha256": "7238e60de04f777a40d725d9d95a5b21cd85290dadb8bca6aa1033f4e56f7520"
     }
   ],
   "retirements": [],
