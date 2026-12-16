@@ -942,6 +942,29 @@
         }
       ],
       "evidence_sha256": "c218b791face994b5ee7b0f796c1d9c206f18e958134308ab0d34efbb289ca51"
+    },
+    {
+      "slug": "ethanplusai-jarvis",
+      "entity": "ethanplusai/jarvis",
+      "canonical_url": "https://voice.kymatalabs.com/p/ethanplusai-jarvis/",
+      "repository": "https://github.com/ethanplusai/jarvis",
+      "summary": "Publisher description of ethanplusai/jarvis: JARVIS, a voice assistant for Claude Code. Talk to your Mac and he brainstorms a project with you, builds it, and tells you out loud when a Claude Code session needs you. macOS, on your Claude subscription, no API key. The saved 2026-12-16 catalog classified it under Voice Agents & Realtime.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Voice Agents & Realtime work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-16T04:25:33.686848+00:00",
+      "reviewed_on": "2026-12-16",
+      "last_successful_source_commit": "78de2766a8c9073740dd00f48d1d639dbf9567a0",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-16 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/ethanplusai/jarvis/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "f167facd3ed495d69405f13faa8039ca4b1a05a001ee7f515277066c960c1017",
+          "blob_sha": "394c6d5efb99230dccf1e60db045ace063e4cc0e"
+        }
+      ],
+      "evidence_sha256": "f167facd3ed495d69405f13faa8039ca4b1a05a001ee7f515277066c960c1017"
     }
   ],
   "retirements": [],

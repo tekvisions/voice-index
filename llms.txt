@@ -2,8 +2,8 @@
 
 > The Voice AI Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-16T04:25:33.686848+00:00
-Current catalog records: 290
+Snapshot collected: 2026-12-16T19:31:56.513585+00:00
+Current catalog records: 289
 
 ## Sources and interpretation
 
@@ -50,17 +50,18 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 
 ## Current catalog sample
 
-- [debpalash/VoiceStudio](https://voice.kymatalabs.com/p/debpalash-voicestudio/) — Voice Cloning & Conversion
 - [walidboulanouar/freefall](https://voice.kymatalabs.com/p/walidboulanouar-freefall/) — Voice Agents & Realtime
+- [debpalash/VoiceStudio](https://voice.kymatalabs.com/p/debpalash-voicestudio/) — Voice Cloning & Conversion
 - [OpenMontageInc/OpenMontage](https://voice.kymatalabs.com/p/openmontageinc-openmontage/) — Voice Agents & Realtime
 - [jamiepine/voicebox](https://voice.kymatalabs.com/p/jamiepine-voicebox/) — Speech-to-Text
-- [simplexai-labs/linger](https://voice.kymatalabs.com/p/simplexai-labs-linger/) — Voice Agents & Realtime
 - [ggml-org/whisper.cpp](https://voice.kymatalabs.com/p/ggml-org-whisper-cpp/) — Speech-to-Text
 - [VUILabsAI/Luna-Translator](https://voice.kymatalabs.com/p/vuilabsai-luna-translator/) — Voice Agents & Realtime
+- [simplexai-labs/linger](https://voice.kymatalabs.com/p/simplexai-labs-linger/) — Voice Agents & Realtime
 - [cjpais/Handy](https://voice.kymatalabs.com/p/cjpais-handy/) — Speech-to-Text
 - [agentscope-ai/agentscope](https://voice.kymatalabs.com/p/agentscope-ai-agentscope/) — Voice Agents & Realtime
 - [lemomo-ai/lemo-opuscar](https://voice.kymatalabs.com/p/lemomo-ai-lemo-opuscar/) — Voice Agents & Realtime
 - [FrigadeHQ/yogurt](https://voice.kymatalabs.com/p/frigadehq-yogurt/) — Speech-to-Text
+- [saadkamal/opensky](https://voice.kymatalabs.com/p/saadkamal-opensky/) — Voice Agents & Realtime
 - [fishaudio/fish-speech](https://voice.kymatalabs.com/p/fishaudio-fish-speech/) — Text-to-Speech
 - [Zackriya-Solutions/meetily](https://voice.kymatalabs.com/p/zackriya-solutions-meetily/) — Enhancement & Analysis
 - [wquguru/cicada](https://voice.kymatalabs.com/p/wquguru-cicada/) — Speech-to-Text
@@ -74,7 +75,6 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [pipecat-ai/pipecat](https://voice.kymatalabs.com/p/pipecat-ai-pipecat/) — Toolkits & Frameworks
 - [leon-ai/leon](https://voice.kymatalabs.com/p/leon-ai-leon/) — Voice Agents & Realtime
 - [tarpetos/mimvox](https://voice.kymatalabs.com/p/tarpetos-mimvox/) — Voice Cloning & Conversion
-- [saadkamal/opensky](https://voice.kymatalabs.com/p/saadkamal-opensky/) — Voice Agents & Realtime
 - [k2-fsa/sherpa-onnx](https://voice.kymatalabs.com/p/k2-fsa-sherpa-onnx/) — Toolkits & Frameworks
 - [livekit/agents](https://voice.kymatalabs.com/p/livekit-agents/) — Toolkits & Frameworks
 - [alphacep/vosk-api](https://voice.kymatalabs.com/p/alphacep-vosk-api/) — Toolkits & Frameworks
@@ -84,7 +84,7 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [SYSTRAN/faster-whisper](https://voice.kymatalabs.com/p/systran-faster-whisper/) — Speech-to-Text
 - [huggingface/speech-to-speech](https://voice.kymatalabs.com/p/huggingface-speech-to-speech/) — Voice Agents & Realtime
 - [OpenWhispr/openwhispr](https://voice.kymatalabs.com/p/openwhispr-openwhispr/) — Speech-to-Text
-- [QuentinFuxa/WhisperLiveKit](https://voice.kymatalabs.com/p/quentinfuxa-whisperlivekit/) — Voice Agents & Realtime
+- [nexmoe/VidBee](https://voice.kymatalabs.com/p/nexmoe-vidbee/) — Enhancement & Analysis
 - [TEN-framework/ten-framework](https://voice.kymatalabs.com/p/ten-framework-ten-framework/) — Toolkits & Frameworks
 - [OpenBMB/VoxCPM](https://voice.kymatalabs.com/p/openbmb-voxcpm/) — Text-to-Speech
 - [m-bain/whisperX](https://voice.kymatalabs.com/p/m-bain-whisperx/) — Enhancement & Analysis
