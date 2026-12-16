@@ -873,6 +873,75 @@
         }
       ],
       "evidence_sha256": "7238e60de04f777a40d725d9d95a5b21cd85290dadb8bca6aa1033f4e56f7520"
+    },
+    {
+      "slug": "daggerhashimoto-openclaw-nerve",
+      "entity": "daggerhashimoto/openclaw-nerve",
+      "canonical_url": "https://voice.kymatalabs.com/p/daggerhashimoto-openclaw-nerve/",
+      "repository": "https://github.com/daggerhashimoto/openclaw-nerve",
+      "summary": "Publisher description of daggerhashimoto/openclaw-nerve: Real-time web cockpit for OpenClaw: voice conversations, agent automated kanban board, workspace/file control, sub-agent sessions, inline charts, and usage visibility. The saved 2026-12-15 catalog classified it under Voice Cloning & Conversion.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Voice Cloning & Conversion work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-15T06:50:53.325522+00:00",
+      "reviewed_on": "2026-12-16",
+      "last_successful_source_commit": "5d4082112e6d32929593390a0fc41892556ab1ae",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-16 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/daggerhashimoto/openclaw-nerve/blob/master/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "cc286ee20d2d1c4abb9b13d9bd5edadf942c5fd2b2cf6070e619647b369f6d93",
+          "blob_sha": "6a25c12a3db8cbf8e95981e61f29a75556070d17"
+        }
+      ],
+      "evidence_sha256": "cc286ee20d2d1c4abb9b13d9bd5edadf942c5fd2b2cf6070e619647b369f6d93"
+    },
+    {
+      "slug": "ggeop-python-ai-assistant",
+      "entity": "ggeop/Python-ai-assistant",
+      "canonical_url": "https://voice.kymatalabs.com/p/ggeop-python-ai-assistant/",
+      "repository": "https://github.com/ggeop/Python-ai-assistant",
+      "summary": "Publisher description of ggeop/Python-ai-assistant: Python AI assistant 🧠. The saved 2026-12-15 catalog classified it under Speech-to-Text.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Speech-to-Text work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-15T06:50:53.325522+00:00",
+      "reviewed_on": "2026-12-16",
+      "last_successful_source_commit": "5d4082112e6d32929593390a0fc41892556ab1ae",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-16 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/ggeop/Python-ai-assistant/blob/develop/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "9c96096ac2c1d3e7691d49e623e50f2e6430ee78e040e265b17df59ce641e380",
+          "blob_sha": "e5349d078b93ead71657c28dfd905d3205fa8cee"
+        }
+      ],
+      "evidence_sha256": "9c96096ac2c1d3e7691d49e623e50f2e6430ee78e040e265b17df59ce641e380"
+    },
+    {
+      "slug": "xvirobotics-metabot",
+      "entity": "xvirobotics/metabot",
+      "canonical_url": "https://voice.kymatalabs.com/p/xvirobotics-metabot/",
+      "repository": "https://github.com/xvirobotics/metabot",
+      "summary": "The saved 2026-12-15 catalog classified xvirobotics/metabot under Toolkits & Frameworks; the publisher description is not in English, so see the README for scope.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Toolkits & Frameworks work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-15T06:50:53.325522+00:00",
+      "reviewed_on": "2026-12-16",
+      "last_successful_source_commit": "5d4082112e6d32929593390a0fc41892556ab1ae",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-16 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/xvirobotics/metabot/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "c218b791face994b5ee7b0f796c1d9c206f18e958134308ab0d34efbb289ca51",
+          "blob_sha": "a6e66b068ebf57479e3a95ef94b9008b4a22742a"
+        }
+      ],
+      "evidence_sha256": "c218b791face994b5ee7b0f796c1d9c206f18e958134308ab0d34efbb289ca51"
     }
   ],
   "retirements": [],
