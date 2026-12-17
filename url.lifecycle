@@ -965,6 +965,52 @@
         }
       ],
       "evidence_sha256": "f167facd3ed495d69405f13faa8039ca4b1a05a001ee7f515277066c960c1017"
+    },
+    {
+      "slug": "delta-ml-delta",
+      "entity": "Delta-ML/delta",
+      "canonical_url": "https://voice.kymatalabs.com/p/delta-ml-delta/",
+      "repository": "https://github.com/Delta-ML/delta",
+      "summary": "Publisher description of Delta-ML/delta: DELTA is a deep learning based natural language and speech processing platform. LF AI & DATA Projects: https://lfaidata.foundation/projects/delta/. The saved 2026-12-16 catalog classified it under Enhancement & Analysis.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Enhancement & Analysis work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements. The publisher has archived the repository, so it is read-only and no longer maintained there.",
+      "last_catalog_snapshot": "2026-12-16T19:31:56.513585+00:00",
+      "reviewed_on": "2026-12-17",
+      "last_successful_source_commit": "fb77912bc59049330f438d26fce47b798a15b10a",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-17 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/Delta-ML/delta/blob/master/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "3892959fbfdfb26550b8e93db462784f1f7d55dfd28ec1976705cbfeed99b467",
+          "blob_sha": "cf7449e1d1c69de5b244e833d5c5490571d7fecb"
+        }
+      ],
+      "evidence_sha256": "3892959fbfdfb26550b8e93db462784f1f7d55dfd28ec1976705cbfeed99b467"
+    },
+    {
+      "slug": "dext0r-yandex-smart-home",
+      "entity": "dext0r/yandex_smart_home",
+      "canonical_url": "https://voice.kymatalabs.com/p/dext0r-yandex-smart-home/",
+      "repository": "https://github.com/dext0r/yandex_smart_home",
+      "summary": "Publisher description of dext0r/yandex_smart_home: Управление устройствами из Home Assistant через Алису (Умный дом Яндекса) или Марусю. The saved 2026-12-16 catalog classified it under Speech-to-Text.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Speech-to-Text work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-16T19:31:56.513585+00:00",
+      "reviewed_on": "2026-12-17",
+      "last_successful_source_commit": "fb77912bc59049330f438d26fce47b798a15b10a",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-17 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/dext0r/yandex_smart_home/blob/dev/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "c0f0db33fa9fcb49215366feeaad234aa8d3a0ff8668dcb7e1d32731f051730a",
+          "blob_sha": "c3f6009e6f37bdd8216c133d02171d80d11e08e2"
+        }
+      ],
+      "evidence_sha256": "c0f0db33fa9fcb49215366feeaad234aa8d3a0ff8668dcb7e1d32731f051730a"
     }
   ],
   "retirements": [],
