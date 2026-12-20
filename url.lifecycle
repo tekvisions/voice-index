@@ -1034,6 +1034,29 @@
         }
       ],
       "evidence_sha256": "43f3af962d908f78aa74ea095e67507c4acdb65575d8dfbd279d051ecb626da3"
+    },
+    {
+      "slug": "alan-ai-alan-sdk-cordova",
+      "entity": "alan-ai/alan-sdk-cordova",
+      "canonical_url": "https://voice.kymatalabs.com/p/alan-ai-alan-sdk-cordova/",
+      "repository": "https://github.com/alan-ai/alan-sdk-cordova",
+      "summary": "Publisher description of alan-ai/alan-sdk-cordova: The Self-Coding System for Your App, Alan AI SDK for Cordova. The saved 2026-12-19 catalog classified it under Toolkits & Frameworks.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Toolkits & Frameworks work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-19T15:04:18.617611+00:00",
+      "reviewed_on": "2026-12-20",
+      "last_successful_source_commit": "52803b363a1a08b832c35710bc71ba7419827fe1",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-20 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/alan-ai/alan-sdk-cordova/blob/master/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "25b90427c29b33a74ff943ec60ab9a6813dd78839a3d7d106dda910561fa7928",
+          "blob_sha": "13f51e397c3171fcd6fef205280dc349eec0a1c4"
+        }
+      ],
+      "evidence_sha256": "25b90427c29b33a74ff943ec60ab9a6813dd78839a3d7d106dda910561fa7928"
     }
   ],
   "retirements": [],
