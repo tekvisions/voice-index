@@ -1057,6 +1057,30 @@
         }
       ],
       "evidence_sha256": "25b90427c29b33a74ff943ec60ab9a6813dd78839a3d7d106dda910561fa7928"
+    },
+    {
+      "slug": "lynpoint-cyberverse",
+      "entity": "Lynpoint/CyberVerse",
+      "canonical_url": "https://voice.kymatalabs.com/p/lynpoint-cyberverse/",
+      "previous_repository": "https://github.com/Lynpoint/CyberVerse",
+      "repository": "https://github.com/dsd2077/CyberVerse",
+      "summary": "Publisher description of Lynpoint/CyberVerse: Self hosted, real-time digital human agent platform. Build voice-first AI agents with WebRTC, persona memory, tools, RAG, and optional digital-human video. The saved 2026-12-20 catalog classified it under Voice Agents & Realtime.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Voice Agents & Realtime work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements. GitHub now resolves Lynpoint/CyberVerse to dsd2077/CyberVerse. Confirm the current scope under that name.",
+      "last_catalog_snapshot": "2026-12-20T15:20:12.402402+00:00",
+      "reviewed_on": "2026-12-21",
+      "last_successful_source_commit": "7984d94d1ba932e8f1eed46c503c10090e9aeb0b",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-21 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/dsd2077/CyberVerse/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "f46caff507435a35f71d85f82e697a2caa0f9a5cc717267fe6108d5dae9d6e70",
+          "blob_sha": "b1d0f744c659250e85a12e89859e2baa0df9d3d8"
+        }
+      ],
+      "evidence_sha256": "f46caff507435a35f71d85f82e697a2caa0f9a5cc717267fe6108d5dae9d6e70"
     }
   ],
   "retirements": [],
