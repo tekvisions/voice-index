@@ -1081,6 +1081,30 @@
         }
       ],
       "evidence_sha256": "f46caff507435a35f71d85f82e697a2caa0f9a5cc717267fe6108d5dae9d6e70"
+    },
+    {
+      "slug": "babysor-mockingbird",
+      "entity": "babysor/MockingBird",
+      "canonical_url": "https://voice.kymatalabs.com/p/babysor-mockingbird/",
+      "previous_repository": "https://github.com/babysor/MockingBird",
+      "repository": "https://github.com/babysor/UniversalThroat",
+      "summary": "Publisher description of babysor/MockingBird: 🚀Clone a voice in 5 seconds to generate arbitrary speech in real-time. The saved 2026-12-23 catalog classified it under Voice Agents & Realtime.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Voice Agents & Realtime work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements. GitHub now resolves babysor/MockingBird to babysor/UniversalThroat. Confirm the current scope under that name.",
+      "last_catalog_snapshot": "2026-12-23T16:45:06.325553+00:00",
+      "reviewed_on": "2026-12-24",
+      "last_successful_source_commit": "635735058b766ce7341f3f0214a771ab20718329",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-24 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/babysor/UniversalThroat/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "5c99cef54cd3d690c7376f760fd37f453c423a17e2b5f8a4fd5794456883d443",
+          "blob_sha": "a7ec9c957a36750d0f4d8871b11ad41ed0253665"
+        }
+      ],
+      "evidence_sha256": "5c99cef54cd3d690c7376f760fd37f453c423a17e2b5f8a4fd5794456883d443"
     }
   ],
   "retirements": [],
