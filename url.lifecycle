@@ -1105,6 +1105,52 @@
         }
       ],
       "evidence_sha256": "5c99cef54cd3d690c7376f760fd37f453c423a17e2b5f8a4fd5794456883d443"
+    },
+    {
+      "slug": "ahmadhassan-bted-b",
+      "entity": "AhmadHassan-BTed/B",
+      "canonical_url": "https://voice.kymatalabs.com/p/ahmadhassan-bted-b/",
+      "repository": "https://github.com/AhmadHassan-BTed/B",
+      "summary": "Publisher description of AhmadHassan-BTed/B: An autonomous, context-aware AI desktop companion. Built with Python, featuring real-time screen vision, custom ONNX voice synthesis, active window tracking, and a dynamic floating UI with reactive facial expressions. The saved 2026-12-24 catalog classified it under Voice Agents & Realtime.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Voice Agents & Realtime work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-24T16:38:53.086813+00:00",
+      "reviewed_on": "2026-12-25",
+      "last_successful_source_commit": "8a514648176b126f93d1a2b544519a3e1c12489f",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-25 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/AhmadHassan-BTed/B/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "bed56eb7c9554f977c2b7868a1e165270af0156fe5a9ac7d396372f3675949c0",
+          "blob_sha": "a6ecaf4750bdb63adff59e52ab684ce78bcc8498"
+        }
+      ],
+      "evidence_sha256": "bed56eb7c9554f977c2b7868a1e165270af0156fe5a9ac7d396372f3675949c0"
+    },
+    {
+      "slug": "double22a-speech-dataset",
+      "entity": "double22a/speech_dataset",
+      "canonical_url": "https://voice.kymatalabs.com/p/double22a-speech-dataset/",
+      "repository": "https://github.com/double22a/speech_dataset",
+      "summary": "Publisher description of double22a/speech_dataset: The dataset of Speech Recognition. The saved 2026-12-24 catalog classified it under Enhancement & Analysis.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Enhancement & Analysis work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-24T16:38:53.086813+00:00",
+      "reviewed_on": "2026-12-25",
+      "last_successful_source_commit": "8a514648176b126f93d1a2b544519a3e1c12489f",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-25 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/double22a/speech_dataset/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "3b1acc0e78f624eee178568f4ad39ac56ee878ecb731746442e848660da6b4ab",
+          "blob_sha": "399620fe0be615c0c002adc04a02242619ba6a5a"
+        }
+      ],
+      "evidence_sha256": "3b1acc0e78f624eee178568f4ad39ac56ee878ecb731746442e848660da6b4ab"
     }
   ],
   "retirements": [],
