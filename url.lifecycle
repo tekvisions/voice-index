@@ -1197,6 +1197,52 @@
         }
       ],
       "evidence_sha256": "24e52dc53b250d130b4bafe9057add49e94212b852d2e9d936732161fe5c3daf"
+    },
+    {
+      "slug": "digitalphonetics-ims-toucan",
+      "entity": "DigitalPhonetics/IMS-Toucan",
+      "canonical_url": "https://voice.kymatalabs.com/p/digitalphonetics-ims-toucan/",
+      "repository": "https://github.com/DigitalPhonetics/IMS-Toucan",
+      "summary": "Publisher description of DigitalPhonetics/IMS-Toucan: Controllable and fast Text-to-Speech for over 7000 languages! The saved 2026-12-27 catalog classified it under Toolkits & Frameworks.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Toolkits & Frameworks work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-27T16:22:54.519955+00:00",
+      "reviewed_on": "2026-12-28",
+      "last_successful_source_commit": "f24940ce915d2a8facc39798079dcbe584592f22",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-28 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/DigitalPhonetics/IMS-Toucan/blob/MassiveScaleToucan/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "6b4f012da485fae1c4eb56c122de28df2efc8876afacc96438e53e111c0a574b",
+          "blob_sha": "b7e3ce8c8a5504759c5e84e2a37b1a3172fdaa07"
+        }
+      ],
+      "evidence_sha256": "6b4f012da485fae1c4eb56c122de28df2efc8876afacc96438e53e111c0a574b"
+    },
+    {
+      "slug": "nvidia-openseq2seq",
+      "entity": "NVIDIA/OpenSeq2Seq",
+      "canonical_url": "https://voice.kymatalabs.com/p/nvidia-openseq2seq/",
+      "repository": "https://github.com/NVIDIA/OpenSeq2Seq",
+      "summary": "Publisher description of NVIDIA/OpenSeq2Seq: Toolkit for efficient experimentation with Speech Recognition, Text2Speech and NLP. The saved 2026-12-27 catalog classified it under Toolkits & Frameworks.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Toolkits & Frameworks work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements. The publisher has archived the repository, so it is read-only and no longer maintained there.",
+      "last_catalog_snapshot": "2026-12-27T16:22:54.519955+00:00",
+      "reviewed_on": "2026-12-28",
+      "last_successful_source_commit": "f24940ce915d2a8facc39798079dcbe584592f22",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-28 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/NVIDIA/OpenSeq2Seq/blob/master/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "65c11108f87266556bf7527ce36da0d8f0b9ff04237d4f4fd3d5d8b7a2542b40",
+          "blob_sha": "ddd522b52a5177a3dab95738c79b30c02c67a2d8"
+        }
+      ],
+      "evidence_sha256": "65c11108f87266556bf7527ce36da0d8f0b9ff04237d4f4fd3d5d8b7a2542b40"
     }
   ],
   "retirements": [],
