@@ -1243,6 +1243,29 @@
         }
       ],
       "evidence_sha256": "65c11108f87266556bf7527ce36da0d8f0b9ff04237d4f4fd3d5d8b7a2542b40"
+    },
+    {
+      "slug": "beiyege-01-dsh-voice-ai-girlfriend",
+      "entity": "beiyege-01/dsh-voice-ai-girlfriend",
+      "canonical_url": "https://voice.kymatalabs.com/p/beiyege-01-dsh-voice-ai-girlfriend/",
+      "repository": "https://github.com/beiyege-01/dsh-voice-ai-girlfriend",
+      "summary": "The saved 2026-12-28 catalog classified beiyege-01/dsh-voice-ai-girlfriend under Speech-to-Text; the publisher description is not in English, so see the README for scope.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Speech-to-Text work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-28T20:11:23.188369+00:00",
+      "reviewed_on": "2026-12-29",
+      "last_successful_source_commit": "3de7099fcd8a415beec4ab56ad629c23e3fd64db",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-29 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/beiyege-01/dsh-voice-ai-girlfriend/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "544ac166261b20990ac81438fa3a638b978c6e28983b3d83b230ee5f4ae9a2df",
+          "blob_sha": "fa702ea33855a2ff8a3828aab503aef0d2011a40"
+        }
+      ],
+      "evidence_sha256": "544ac166261b20990ac81438fa3a638b978c6e28983b3d83b230ee5f4ae9a2df"
     }
   ],
   "retirements": [],
