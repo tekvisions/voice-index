@@ -2,8 +2,8 @@
 
 > The Voice AI Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-29T17:25:43.185199+00:00
-Current catalog records: 285
+Snapshot collected: 2026-12-30T17:10:01.045595+00:00
+Current catalog records: 286
 
 ## Sources and interpretation
 
@@ -54,26 +54,25 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [debpalash/VoiceStudio](https://voice.kymatalabs.com/p/debpalash-voicestudio/) — Voice Cloning & Conversion
 - [saadkamal/opensky](https://voice.kymatalabs.com/p/saadkamal-opensky/) — Voice Agents & Realtime
 - [OpenMontageInc/OpenMontage](https://voice.kymatalabs.com/p/openmontageinc-openmontage/) — Voice Agents & Realtime
+- [dkaraush/tinyasr](https://voice.kymatalabs.com/p/dkaraush-tinyasr/) — Speech-to-Text
 - [codeWithNitish01/OpenUltron](https://voice.kymatalabs.com/p/codewithnitish01-openultron/) — Voice Agents & Realtime
 - [jamiepine/voicebox](https://voice.kymatalabs.com/p/jamiepine-voicebox/) — Speech-to-Text
 - [RVC-Project/Retrieval-based-Voice-Conversion-WebUI](https://voice.kymatalabs.com/p/rvc-project-retrieval-based-voice-conversion-webui/) — Voice Cloning & Conversion
 - [agentscope-ai/agentscope](https://voice.kymatalabs.com/p/agentscope-ai-agentscope/) — Voice Agents & Realtime
 - [babysor/UniversalThroat](https://voice.kymatalabs.com/p/babysor-universalthroat/) — Voice Agents & Realtime
 - [simplexai-labs/linger](https://voice.kymatalabs.com/p/simplexai-labs-linger/) — Voice Agents & Realtime
-- [ggml-org/whisper.cpp](https://voice.kymatalabs.com/p/ggml-org-whisper-cpp/) — Speech-to-Text
 - [cjpais/Handy](https://voice.kymatalabs.com/p/cjpais-handy/) — Speech-to-Text
 - [Zackriya-Solutions/meetily](https://voice.kymatalabs.com/p/zackriya-solutions-meetily/) — Enhancement & Analysis
 - [VUILabsAI/Luna-Translator](https://voice.kymatalabs.com/p/vuilabsai-luna-translator/) — Voice Agents & Realtime
-- [dkaraush/tinyasr](https://voice.kymatalabs.com/p/dkaraush-tinyasr/) — Speech-to-Text
 - [FrigadeHQ/yogurt](https://voice.kymatalabs.com/p/frigadehq-yogurt/) — Speech-to-Text
-- [m-bain/whisperX](https://voice.kymatalabs.com/p/m-bain-whisperx/) — Enhancement & Analysis
+- [ggml-org/whisper.cpp](https://voice.kymatalabs.com/p/ggml-org-whisper-cpp/) — Speech-to-Text
 - [SYSTRAN/faster-whisper](https://voice.kymatalabs.com/p/systran-faster-whisper/) — Speech-to-Text
+- [m-bain/whisperX](https://voice.kymatalabs.com/p/m-bain-whisperx/) — Enhancement & Analysis
 - [DrewThomasson/ebook2audiobook](https://voice.kymatalabs.com/p/drewthomasson-ebook2audiobook/) — Voice Cloning & Conversion
 - [jianchang512/pyvideotrans](https://voice.kymatalabs.com/p/jianchang512-pyvideotrans/) — Speech-to-Text
 - [Huanshere/VideoLingo](https://voice.kymatalabs.com/p/huanshere-videolingo/) — Speech-to-Text
 - [NVIDIA-NeMo/Speech](https://voice.kymatalabs.com/p/nvidia-nemo-speech/) — Toolkits & Frameworks
 - [pipecat-ai/pipecat](https://voice.kymatalabs.com/p/pipecat-ai-pipecat/) — Toolkits & Frameworks
-- [fishaudio/fish-speech](https://voice.kymatalabs.com/p/fishaudio-fish-speech/) — Text-to-Speech
 - [lemomo-ai/lemo-opuscar](https://voice.kymatalabs.com/p/lemomo-ai-lemo-opuscar/) — Voice Agents & Realtime
 - [leon-ai/leon](https://voice.kymatalabs.com/p/leon-ai-leon/) — Voice Agents & Realtime
 - [k2-fsa/sherpa-onnx](https://voice.kymatalabs.com/p/k2-fsa-sherpa-onnx/) — Toolkits & Frameworks
@@ -83,6 +82,7 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [Aaryan1524/Visualize](https://voice.kymatalabs.com/p/aaryan1524-visualize/) — Voice Agents & Realtime
 - [tarpetos/mimvox](https://voice.kymatalabs.com/p/tarpetos-mimvox/) — Voice Cloning & Conversion
 - [starixs/StarDive](https://voice.kymatalabs.com/p/starixs-stardive/) — Voice Agents & Realtime
+- [fishaudio/fish-speech](https://voice.kymatalabs.com/p/fishaudio-fish-speech/) — Text-to-Speech
 - [QwenAudio/CosyVoice](https://voice.kymatalabs.com/p/qwenaudio-cosyvoice/) — Text-to-Speech
 - [k2-fsa/OmniVoice](https://voice.kymatalabs.com/p/k2-fsa-omnivoice/) — Voice Cloning & Conversion
 - [OpenWhispr/openwhispr](https://voice.kymatalabs.com/p/openwhispr-openwhispr/) — Speech-to-Text
