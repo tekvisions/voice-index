@@ -2,7 +2,7 @@
 
 > The Voice AI Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-30T17:10:01.045595+00:00
+Snapshot collected: 2026-12-31T17:23:02.484891+00:00
 Current catalog records: 286
 
 ## Sources and interpretation
@@ -64,8 +64,8 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [cjpais/Handy](https://voice.kymatalabs.com/p/cjpais-handy/) — Speech-to-Text
 - [Zackriya-Solutions/meetily](https://voice.kymatalabs.com/p/zackriya-solutions-meetily/) — Enhancement & Analysis
 - [VUILabsAI/Luna-Translator](https://voice.kymatalabs.com/p/vuilabsai-luna-translator/) — Voice Agents & Realtime
-- [FrigadeHQ/yogurt](https://voice.kymatalabs.com/p/frigadehq-yogurt/) — Speech-to-Text
 - [ggml-org/whisper.cpp](https://voice.kymatalabs.com/p/ggml-org-whisper-cpp/) — Speech-to-Text
+- [FrigadeHQ/yogurt](https://voice.kymatalabs.com/p/frigadehq-yogurt/) — Speech-to-Text
 - [SYSTRAN/faster-whisper](https://voice.kymatalabs.com/p/systran-faster-whisper/) — Speech-to-Text
 - [m-bain/whisperX](https://voice.kymatalabs.com/p/m-bain-whisperx/) — Enhancement & Analysis
 - [DrewThomasson/ebook2audiobook](https://voice.kymatalabs.com/p/drewthomasson-ebook2audiobook/) — Voice Cloning & Conversion
@@ -73,23 +73,23 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [Huanshere/VideoLingo](https://voice.kymatalabs.com/p/huanshere-videolingo/) — Speech-to-Text
 - [NVIDIA-NeMo/Speech](https://voice.kymatalabs.com/p/nvidia-nemo-speech/) — Toolkits & Frameworks
 - [pipecat-ai/pipecat](https://voice.kymatalabs.com/p/pipecat-ai-pipecat/) — Toolkits & Frameworks
+- [starixs/StarDive](https://voice.kymatalabs.com/p/starixs-stardive/) — Voice Agents & Realtime
 - [lemomo-ai/lemo-opuscar](https://voice.kymatalabs.com/p/lemomo-ai-lemo-opuscar/) — Voice Agents & Realtime
 - [leon-ai/leon](https://voice.kymatalabs.com/p/leon-ai-leon/) — Voice Agents & Realtime
 - [k2-fsa/sherpa-onnx](https://voice.kymatalabs.com/p/k2-fsa-sherpa-onnx/) — Toolkits & Frameworks
 - [livekit/agents](https://voice.kymatalabs.com/p/livekit-agents/) — Toolkits & Frameworks
 - [krillinai/OpenCreator](https://voice.kymatalabs.com/p/krillinai-opencreator/) — Voice Agents & Realtime
-- [wquguru/cicada](https://voice.kymatalabs.com/p/wquguru-cicada/) — Speech-to-Text
 - [Aaryan1524/Visualize](https://voice.kymatalabs.com/p/aaryan1524-visualize/) — Voice Agents & Realtime
 - [tarpetos/mimvox](https://voice.kymatalabs.com/p/tarpetos-mimvox/) — Voice Cloning & Conversion
-- [starixs/StarDive](https://voice.kymatalabs.com/p/starixs-stardive/) — Voice Agents & Realtime
 - [fishaudio/fish-speech](https://voice.kymatalabs.com/p/fishaudio-fish-speech/) — Text-to-Speech
-- [QwenAudio/CosyVoice](https://voice.kymatalabs.com/p/qwenaudio-cosyvoice/) — Text-to-Speech
 - [k2-fsa/OmniVoice](https://voice.kymatalabs.com/p/k2-fsa-omnivoice/) — Voice Cloning & Conversion
 - [OpenWhispr/openwhispr](https://voice.kymatalabs.com/p/openwhispr-openwhispr/) — Speech-to-Text
 - [huggingface/speech-to-speech](https://voice.kymatalabs.com/p/huggingface-speech-to-speech/) — Voice Agents & Realtime
 - [abus-aikorea/voice-pro](https://voice.kymatalabs.com/p/abus-aikorea-voice-pro/) — Voice Cloning & Conversion
 - [rany2/edge-tts](https://voice.kymatalabs.com/p/rany2-edge-tts/) — Speech-to-Text
 - [anomalyco/hex](https://voice.kymatalabs.com/p/anomalyco-hex/) — Speech-to-Text
+- [wquguru/cicada](https://voice.kymatalabs.com/p/wquguru-cicada/) — Speech-to-Text
+- [JosssphZhou/poki](https://voice.kymatalabs.com/p/josssphzhou-poki/) — Voice Agents & Realtime
 
 ## Unranked inclusion-review references
 

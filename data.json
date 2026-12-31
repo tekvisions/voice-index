@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T17:10:01.045595+00:00",
+ "generated_at": "2026-12-31T17:23:02.484891+00:00",
  "count": 286,
  "categories": [
   {
@@ -12,7 +12,7 @@
   },
   {
    "name": "Voice Cloning & Conversion",
-   "count": 51
+   "count": 50
   },
   {
    "name": "Toolkits & Frameworks",
@@ -24,7 +24,7 @@
   },
   {
    "name": "Enhancement & Analysis",
-   "count": 32
+   "count": 33
   }
  ],
  "items": [
@@ -35,12 +35,12 @@
    "url": "https://github.com/walidboulanouar/freefall",
    "owner": "walidboulanouar",
    "owner_avatar": "https://avatars.githubusercontent.com/u/72222865?v=4",
-   "stars": 47542,
-   "forks": 7765,
-   "open_issues": 1916,
+   "stars": 48183,
+   "forks": 7850,
+   "open_issues": 1928,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-30T16:36:48Z",
+   "pushed_at": "2026-12-30T17:25:09Z",
    "created_at": "2026-12-15T00:03:35Z",
    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "topics": [
@@ -74,12 +74,12 @@
    "url": "https://github.com/debpalash/VoiceStudio",
    "owner": "debpalash",
    "owner_avatar": "https://avatars.githubusercontent.com/u/4178343?v=4",
-   "stars": 138258,
-   "forks": 15507,
-   "open_issues": 15,
+   "stars": 138720,
+   "forks": 15563,
+   "open_issues": 19,
    "language": "Python",
    "license": "AGPL-3.0",
-   "pushed_at": "2026-12-30T17:06:57Z",
+   "pushed_at": "2026-12-31T05:48:45Z",
    "created_at": "2026-04-09T21:40:26Z",
    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
    "topics": [
@@ -114,12 +114,12 @@
    "url": "https://github.com/saadkamal/opensky",
    "owner": "saadkamal",
    "owner_avatar": "https://avatars.githubusercontent.com/u/4406511?v=4",
-   "stars": 9900,
-   "forks": 1494,
-   "open_issues": 139,
+   "stars": 10102,
+   "forks": 1527,
+   "open_issues": 140,
    "language": "JavaScript",
    "license": "MIT",
-   "pushed_at": "2026-12-30T06:57:30Z",
+   "pushed_at": "2026-12-31T00:48:45Z",
    "created_at": "2026-12-14T22:23:08Z",
    "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
    "topics": [
@@ -155,9 +155,9 @@
    "url": "https://github.com/OpenMontageInc/OpenMontage",
    "owner": "OpenMontageInc",
    "owner_avatar": "https://avatars.githubusercontent.com/u/332268629?v=4",
-   "stars": 92040,
-   "forks": 12600,
-   "open_issues": 472,
+   "stars": 92237,
+   "forks": 12637,
+   "open_issues": 480,
    "language": "Python",
    "license": "AGPL-3.0",
    "pushed_at": "2026-12-28T19:48:41Z",
@@ -195,9 +195,9 @@
    "url": "https://github.com/dkaraush/tinyasr",
    "owner": "dkaraush",
    "owner_avatar": "https://avatars.githubusercontent.com/u/10834227?v=4",
-   "stars": 10660,
-   "forks": 1046,
-   "open_issues": 73,
+   "stars": 14100,
+   "forks": 1491,
+   "open_issues": 101,
    "language": "HTML",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-29T14:22:20Z",
@@ -221,7 +221,7 @@
     "zipformer"
    ],
    "category": "Speech-to-Text",
-   "momentum": 82,
+   "momentum": 83,
    "rank": 5
   },
   {
@@ -231,9 +231,9 @@
    "url": "https://github.com/codeWithNitish01/OpenUltron",
    "owner": "codeWithNitish01",
    "owner_avatar": "https://avatars.githubusercontent.com/u/268613056?v=4",
-   "stars": 6327,
-   "forks": 1047,
-   "open_issues": 170,
+   "stars": 6505,
+   "forks": 1098,
+   "open_issues": 188,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-30T09:47:22Z",
@@ -272,9 +272,9 @@
    "url": "https://github.com/jamiepine/voicebox",
    "owner": "jamiepine",
    "owner_avatar": "https://avatars.githubusercontent.com/u/32987599?v=4",
-   "stars": 64131,
-   "forks": 8156,
-   "open_issues": 539,
+   "stars": 64199,
+   "forks": 8168,
+   "open_issues": 541,
    "language": "Python",
    "license": "MIT",
    "pushed_at": "2026-12-16T05:30:15Z",
@@ -301,8 +301,8 @@
    "url": "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
    "owner": "RVC-Project",
    "owner_avatar": "https://avatars.githubusercontent.com/u/131328897?v=4",
-   "stars": 39871,
-   "forks": 5413,
+   "stars": 39886,
+   "forks": 5412,
    "open_issues": 596,
    "language": "Python",
    "license": "MIT",
@@ -338,9 +338,9 @@
    "url": "https://github.com/agentscope-ai/agentscope",
    "owner": "agentscope-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/211762292?v=4",
-   "stars": 38169,
-   "forks": 4167,
-   "open_issues": 1014,
+   "stars": 38191,
+   "forks": 4171,
+   "open_issues": 1044,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-29T10:49:20Z",
@@ -371,12 +371,12 @@
    "url": "https://github.com/babysor/UniversalThroat",
    "owner": "babysor",
    "owner_avatar": "https://avatars.githubusercontent.com/u/7423248?v=4",
-   "stars": 36844,
+   "stars": 36845,
    "forks": 5122,
-   "open_issues": 10,
+   "open_issues": 11,
    "language": "Rust",
    "license": "MIT",
-   "pushed_at": "2026-12-30T15:03:39Z",
+   "pushed_at": "2026-12-31T15:49:29Z",
    "created_at": "2021-08-07T03:53:39Z",
    "description": "A voice you can play — real-time 3D physical vocal tract in Rust & WASM.",
    "topics": [
@@ -386,6 +386,7 @@
     "browser",
     "dsp",
     "fdtd",
+    "mcp-server",
     "offline",
     "openai-compatible",
     "physical-ai",
@@ -398,7 +399,6 @@
     "tts",
     "voice-cloning",
     "wasm",
-    "webassembly",
     "webgpu"
    ],
    "category": "Voice Agents & Realtime",
@@ -412,12 +412,12 @@
    "url": "https://github.com/simplexai-labs/linger",
    "owner": "simplexai-labs",
    "owner_avatar": "https://avatars.githubusercontent.com/u/257494383?v=4",
-   "stars": 7513,
-   "forks": 639,
-   "open_issues": 137,
+   "stars": 7573,
+   "forks": 640,
+   "open_issues": 160,
    "language": "TypeScript",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-30T17:07:46Z",
+   "pushed_at": "2026-12-31T16:33:01Z",
    "created_at": "2026-11-10T03:50:38Z",
    "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
    "topics": [
@@ -447,9 +447,9 @@
    "url": "https://github.com/cjpais/Handy",
    "owner": "cjpais",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1559480?v=4",
-   "stars": 44367,
-   "forks": 4338,
-   "open_issues": 225,
+   "stars": 44450,
+   "forks": 4355,
+   "open_issues": 229,
    "language": "Rust",
    "license": "MIT",
    "pushed_at": "2026-12-22T05:47:39Z",
@@ -472,8 +472,8 @@
    "url": "https://github.com/Zackriya-Solutions/meetily",
    "owner": "Zackriya-Solutions",
    "owner_avatar": "https://avatars.githubusercontent.com/u/82556810?v=4",
-   "stars": 33864,
-   "forks": 3744,
+   "stars": 33885,
+   "forks": 3748,
    "open_issues": 457,
    "language": "Rust",
    "license": "MIT",
@@ -513,12 +513,12 @@
    "url": "https://github.com/VUILabsAI/Luna-Translator",
    "owner": "VUILabsAI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/274213344?v=4",
-   "stars": 8574,
-   "forks": 178,
-   "open_issues": 31,
+   "stars": 8432,
+   "forks": 179,
+   "open_issues": 29,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-30T15:33:47Z",
+   "pushed_at": "2026-12-31T09:53:57Z",
    "created_at": "2026-10-28T09:55:27Z",
    "description": "LunaLingo: Live Translation (小月翻译, formerly Luna Translator / Luna 同传) — Real-time speech-to-speech simultaneous interpreting across Web, iOS, macOS & Android (Luna API, OpenAI Realtime, Gemini Live).",
    "topics": [
@@ -548,18 +548,45 @@
    "rank": 14
   },
   {
+   "name": "whisper.cpp",
+   "full_name": "ggml-org/whisper.cpp",
+   "slug": "ggml-org-whisper-cpp",
+   "url": "https://github.com/ggml-org/whisper.cpp",
+   "owner": "ggml-org",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/134263123?v=4",
+   "stars": 56625,
+   "forks": 6481,
+   "open_issues": 409,
+   "language": "C++",
+   "license": "MIT",
+   "pushed_at": "2026-12-11T11:43:49Z",
+   "created_at": "2022-09-25T18:26:37Z",
+   "description": "Port of OpenAI's Whisper model in C/C++",
+   "topics": [
+    "inference",
+    "openai",
+    "speech-recognition",
+    "speech-to-text",
+    "transformer",
+    "whisper"
+   ],
+   "category": "Speech-to-Text",
+   "momentum": 79,
+   "rank": 15
+  },
+  {
    "name": "yogurt",
    "full_name": "FrigadeHQ/yogurt",
    "slug": "frigadehq-yogurt",
    "url": "https://github.com/FrigadeHQ/yogurt",
    "owner": "FrigadeHQ",
    "owner_avatar": "https://avatars.githubusercontent.com/u/117952255?v=4",
-   "stars": 5507,
-   "forks": 536,
-   "open_issues": 132,
+   "stars": 5661,
+   "forks": 557,
+   "open_issues": 130,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-30T16:51:13Z",
+   "pushed_at": "2026-12-30T22:51:56Z",
    "created_at": "2026-11-10T20:01:01Z",
    "description": "Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.",
    "topics": [
@@ -585,33 +612,6 @@
     "windows"
    ],
    "category": "Speech-to-Text",
-   "momentum": 80,
-   "rank": 15
-  },
-  {
-   "name": "whisper.cpp",
-   "full_name": "ggml-org/whisper.cpp",
-   "slug": "ggml-org-whisper-cpp",
-   "url": "https://github.com/ggml-org/whisper.cpp",
-   "owner": "ggml-org",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/134263123?v=4",
-   "stars": 56589,
-   "forks": 6480,
-   "open_issues": 409,
-   "language": "C++",
-   "license": "MIT",
-   "pushed_at": "2026-12-11T11:43:49Z",
-   "created_at": "2022-09-25T18:26:37Z",
-   "description": "Port of OpenAI's Whisper model in C/C++",
-   "topics": [
-    "inference",
-    "openai",
-    "speech-recognition",
-    "speech-to-text",
-    "transformer",
-    "whisper"
-   ],
-   "category": "Speech-to-Text",
    "momentum": 79,
    "rank": 16
   },
@@ -622,8 +622,8 @@
    "url": "https://github.com/SYSTRAN/faster-whisper",
    "owner": "SYSTRAN",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1520500?v=4",
-   "stars": 27959,
-   "forks": 2498,
+   "stars": 27989,
+   "forks": 2506,
    "open_issues": 67,
    "language": "Python",
    "license": "MIT",
@@ -651,9 +651,9 @@
    "url": "https://github.com/m-bain/whisperX",
    "owner": "m-bain",
    "owner_avatar": "https://avatars.githubusercontent.com/u/36994049?v=4",
-   "stars": 27290,
-   "forks": 2869,
-   "open_issues": 273,
+   "stars": 27317,
+   "forks": 2873,
+   "open_issues": 276,
    "language": "Python",
    "license": "BSD-2-Clause",
    "pushed_at": "2026-12-24T18:56:49Z",
@@ -677,12 +677,12 @@
    "url": "https://github.com/DrewThomasson/ebook2audiobook",
    "owner": "DrewThomasson",
    "owner_avatar": "https://avatars.githubusercontent.com/u/126999465?v=4",
-   "stars": 20968,
-   "forks": 1790,
+   "stars": 20974,
+   "forks": 1789,
    "open_issues": 1,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-30T13:32:09Z",
+   "pushed_at": "2026-12-31T13:21:42Z",
    "created_at": "2024-01-22T23:49:55Z",
    "description": "Generate audiobooks from e-books, 50+ TTS engines with voice cloning and 1696 languages!",
    "topics": [
@@ -714,12 +714,12 @@
    "url": "https://github.com/jianchang512/pyvideotrans",
    "owner": "jianchang512",
    "owner_avatar": "https://avatars.githubusercontent.com/u/3378335?v=4",
-   "stars": 20273,
-   "forks": 2581,
-   "open_issues": 19,
+   "stars": 20290,
+   "forks": 2585,
+   "open_issues": 13,
    "language": "Python",
    "license": "GPL-3.0",
-   "pushed_at": "2026-12-30T15:09:08Z",
+   "pushed_at": "2026-12-31T13:51:26Z",
    "created_at": "2023-10-02T16:13:19Z",
    "description": "Translate the video from one language to another and embed dubbing & subtitles.",
    "topics": [
@@ -741,12 +741,12 @@
    "url": "https://github.com/Huanshere/VideoLingo",
    "owner": "Huanshere",
    "owner_avatar": "https://avatars.githubusercontent.com/u/147359634?v=4",
-   "stars": 19886,
-   "forks": 2208,
+   "stars": 19897,
+   "forks": 2209,
    "open_issues": 12,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-30T03:42:23Z",
+   "pushed_at": "2026-12-31T02:23:22Z",
    "created_at": "2024-08-09T11:19:52Z",
    "description": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
    "topics": [
@@ -767,12 +767,12 @@
    "url": "https://github.com/NVIDIA-NeMo/Speech",
    "owner": "NVIDIA-NeMo",
    "owner_avatar": "https://avatars.githubusercontent.com/u/213689629?v=4",
-   "stars": 18887,
-   "forks": 3733,
-   "open_issues": 461,
+   "stars": 18895,
+   "forks": 3736,
+   "open_issues": 457,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-30T16:00:56Z",
+   "pushed_at": "2026-12-31T15:29:02Z",
    "created_at": "2019-08-05T20:16:42Z",
    "description": "A scalable generative AI framework built for researchers and developers working on Large Language Models, Multimodal, and Speech AI (Automatic Speech Recognition and Text-to-Speech)",
    "topics": [
@@ -798,12 +798,12 @@
    "url": "https://github.com/pipecat-ai/pipecat",
    "owner": "pipecat-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/169612734?v=4",
-   "stars": 18304,
-   "forks": 3561,
-   "open_issues": 868,
+   "stars": 18329,
+   "forks": 3576,
+   "open_issues": 893,
    "language": "Python",
    "license": "BSD-2-Clause",
-   "pushed_at": "2026-12-30T16:17:17Z",
+   "pushed_at": "2026-12-31T06:01:08Z",
    "created_at": "2023-12-27T12:59:00Z",
    "description": "Open Source framework for voice agents, multimodal apps, and realtime AI. Maintained by Daily and the community.",
    "topics": [
@@ -819,15 +819,50 @@
    "rank": 23
   },
   {
+   "name": "StarDive",
+   "full_name": "starixs/StarDive",
+   "slug": "starixs-stardive",
+   "url": "https://github.com/starixs/StarDive",
+   "owner": "starixs",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/304096507?v=4",
+   "stars": 1577,
+   "forks": 199,
+   "open_issues": 271,
+   "language": "Python",
+   "license": "NOASSERTION",
+   "pushed_at": "2026-12-31T16:31:57Z",
+   "created_at": "2026-12-16T02:20:42Z",
+   "description": "Open-source OpenAI Skydive & Freefall alternative for macOS & Windows.",
+   "topics": [
+    "computer-use",
+    "desktop-agent",
+    "doubao",
+    "freefall",
+    "freefall-alternative",
+    "macos",
+    "mcp",
+    "ollama",
+    "openai-skydive",
+    "qwen",
+    "skydive",
+    "skydive-alternative",
+    "voice-assistant",
+    "windows"
+   ],
+   "category": "Voice Agents & Realtime",
+   "momentum": 78,
+   "rank": 24
+  },
+  {
    "name": "lemo-opuscar",
    "full_name": "lemomo-ai/lemo-opuscar",
    "slug": "lemomo-ai-lemo-opuscar",
    "url": "https://github.com/lemomo-ai/lemo-opuscar",
    "owner": "lemomo-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/97503247?v=4",
-   "stars": 34659,
-   "forks": 4604,
-   "open_issues": 6,
+   "stars": 34883,
+   "forks": 4631,
+   "open_issues": 0,
    "language": "JavaScript",
    "license": "NOASSERTION",
    "pushed_at": "2026-11-26T09:48:06Z",
@@ -857,7 +892,7 @@
    ],
    "category": "Voice Agents & Realtime",
    "momentum": 77,
-   "rank": 24
+   "rank": 25
   },
   {
    "name": "leon",
@@ -866,12 +901,12 @@
    "url": "https://github.com/leon-ai/leon",
    "owner": "leon-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/35167224?v=4",
-   "stars": 17802,
-   "forks": 1510,
-   "open_issues": 126,
+   "stars": 17805,
+   "forks": 1509,
+   "open_issues": 125,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-30T16:28:20Z",
+   "pushed_at": "2026-12-31T13:25:50Z",
    "created_at": "2019-02-10T12:25:12Z",
    "description": "🧠 Leon is your open-source personal assistant.",
    "topics": [
@@ -898,7 +933,7 @@
    ],
    "category": "Voice Agents & Realtime",
    "momentum": 77,
-   "rank": 25
+   "rank": 26
   },
   {
    "name": "sherpa-onnx",
@@ -907,12 +942,12 @@
    "url": "https://github.com/k2-fsa/sherpa-onnx",
    "owner": "k2-fsa",
    "owner_avatar": "https://avatars.githubusercontent.com/u/71431748?v=4",
-   "stars": 17032,
-   "forks": 2105,
-   "open_issues": 746,
+   "stars": 17062,
+   "forks": 2120,
+   "open_issues": 738,
    "language": "C++",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-30T10:16:51Z",
+   "pushed_at": "2026-12-31T15:45:59Z",
    "created_at": "2022-09-01T05:47:33Z",
    "description": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages",
    "topics": [
@@ -939,7 +974,7 @@
    ],
    "category": "Toolkits & Frameworks",
    "momentum": 77,
-   "rank": 26
+   "rank": 27
   },
   {
    "name": "agents",
@@ -948,12 +983,12 @@
    "url": "https://github.com/livekit/agents",
    "owner": "livekit",
    "owner_avatar": "https://avatars.githubusercontent.com/u/69438833?v=4",
-   "stars": 16134,
-   "forks": 4497,
-   "open_issues": 1488,
+   "stars": 16144,
+   "forks": 4503,
+   "open_issues": 1494,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-30T16:47:49Z",
+   "pushed_at": "2026-12-31T17:19:06Z",
    "created_at": "2023-10-19T23:00:55Z",
    "description": "A framework for building realtime voice AI agents 🤖🎙️📹",
    "topics": [
@@ -966,7 +1001,7 @@
    ],
    "category": "Toolkits & Frameworks",
    "momentum": 77,
-   "rank": 27
+   "rank": 28
   },
   {
    "name": "OpenCreator",
@@ -975,12 +1010,12 @@
    "url": "https://github.com/krillinai/OpenCreator",
    "owner": "krillinai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/2386538?v=4",
-   "stars": 15241,
-   "forks": 1758,
+   "stars": 15249,
+   "forks": 1760,
    "open_issues": 57,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-30T14:14:20Z",
+   "pushed_at": "2026-12-31T03:39:32Z",
    "created_at": "2024-12-17T01:59:22Z",
    "description": "Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.",
    "topics": [
@@ -999,40 +1034,6 @@
    ],
    "category": "Voice Agents & Realtime",
    "momentum": 77,
-   "rank": 28
-  },
-  {
-   "name": "cicada",
-   "full_name": "wquguru/cicada",
-   "slug": "wquguru-cicada",
-   "url": "https://github.com/wquguru/cicada",
-   "owner": "wquguru",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/209866177?v=4",
-   "stars": 4995,
-   "forks": 817,
-   "open_issues": 74,
-   "language": "Swift",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-21T16:00:08Z",
-   "created_at": "2026-11-01T05:41:23Z",
-   "description": "知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android.",
-   "topics": [
-    "android",
-    "linux",
-    "live-captions",
-    "macos",
-    "meeting-notes",
-    "menubar-app",
-    "simultaneous-interpretation",
-    "speech-recognition",
-    "subtitles",
-    "swift",
-    "swiftui",
-    "translation",
-    "windows"
-   ],
-   "category": "Speech-to-Text",
-   "momentum": 77,
    "rank": 29
   },
   {
@@ -1042,12 +1043,12 @@
    "url": "https://github.com/Aaryan1524/Visualize",
    "owner": "Aaryan1524",
    "owner_avatar": "https://avatars.githubusercontent.com/u/204948893?v=4",
-   "stars": 3388,
-   "forks": 372,
-   "open_issues": 33,
+   "stars": 3442,
+   "forks": 376,
+   "open_issues": 36,
    "language": "HTML",
    "license": "MIT",
-   "pushed_at": "2026-12-28T20:44:02Z",
+   "pushed_at": "2026-12-31T05:15:57Z",
    "created_at": "2026-11-11T00:46:03Z",
    "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
    "topics": [
@@ -1080,12 +1081,12 @@
    "url": "https://github.com/tarpetos/mimvox",
    "owner": "tarpetos",
    "owner_avatar": "https://avatars.githubusercontent.com/u/74049403?v=4",
-   "stars": 2846,
-   "forks": 310,
-   "open_issues": 18,
+   "stars": 2874,
+   "forks": 311,
+   "open_issues": 17,
    "language": "Rust",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-30T16:44:21Z",
+   "pushed_at": "2026-12-31T01:09:00Z",
    "created_at": "2026-11-12T15:21:16Z",
    "description": "Clone your own voice on your own computer: speak any text in 70 languages and dub videos into another language in your voice. Fully local.",
    "topics": [
@@ -1111,49 +1112,14 @@
    "rank": 31
   },
   {
-   "name": "StarDive",
-   "full_name": "starixs/StarDive",
-   "slug": "starixs-stardive",
-   "url": "https://github.com/starixs/StarDive",
-   "owner": "starixs",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/304096507?v=4",
-   "stars": 1508,
-   "forks": 192,
-   "open_issues": 276,
-   "language": "Python",
-   "license": "NOASSERTION",
-   "pushed_at": "2026-12-30T16:42:29Z",
-   "created_at": "2026-12-16T02:20:42Z",
-   "description": "Open-source OpenAI Skydive & Freefall alternative for macOS & Windows.",
-   "topics": [
-    "computer-use",
-    "desktop-agent",
-    "doubao",
-    "freefall",
-    "freefall-alternative",
-    "macos",
-    "mcp",
-    "ollama",
-    "openai-skydive",
-    "qwen",
-    "skydive",
-    "skydive-alternative",
-    "voice-assistant",
-    "windows"
-   ],
-   "category": "Voice Agents & Realtime",
-   "momentum": 77,
-   "rank": 32
-  },
-  {
    "name": "fish-speech",
    "full_name": "fishaudio/fish-speech",
    "slug": "fishaudio-fish-speech",
    "url": "https://github.com/fishaudio/fish-speech",
    "owner": "fishaudio",
    "owner_avatar": "https://avatars.githubusercontent.com/u/122017386?v=4",
-   "stars": 34427,
-   "forks": 3015,
+   "stars": 34445,
+   "forks": 3020,
    "open_issues": 33,
    "language": "Python",
    "license": "NOASSERTION",
@@ -1171,47 +1137,7 @@
    ],
    "category": "Text-to-Speech",
    "momentum": 76,
-   "rank": 33
-  },
-  {
-   "name": "CosyVoice",
-   "full_name": "QwenAudio/CosyVoice",
-   "slug": "qwenaudio-cosyvoice",
-   "url": "https://github.com/QwenAudio/CosyVoice",
-   "owner": "QwenAudio",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/167062371?v=4",
-   "stars": 25081,
-   "forks": 2908,
-   "open_issues": 593,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-11T07:28:19Z",
-   "created_at": "2024-07-03T02:59:22Z",
-   "description": "Multi-lingual large voice generation model, providing inference, training and deployment full-stack ability.",
-   "topics": [
-    "audio-generation",
-    "cantonese",
-    "chatbot",
-    "chatgpt",
-    "chinese",
-    "cosyvoice",
-    "cross-lingual",
-    "english",
-    "fine-grained",
-    "fine-tuning",
-    "gpt-4o",
-    "japanese",
-    "korean",
-    "multi-lingual",
-    "natural-language-generation",
-    "python",
-    "text-to-speech",
-    "tts",
-    "voice-cloning"
-   ],
-   "category": "Text-to-Speech",
-   "momentum": 76,
-   "rank": 34
+   "rank": 32
   },
   {
    "name": "OmniVoice",
@@ -1220,8 +1146,8 @@
    "url": "https://github.com/k2-fsa/OmniVoice",
    "owner": "k2-fsa",
    "owner_avatar": "https://avatars.githubusercontent.com/u/71431748?v=4",
-   "stars": 18933,
-   "forks": 2793,
+   "stars": 18951,
+   "forks": 2794,
    "open_issues": 84,
    "language": "Python",
    "license": "Apache-2.0",
@@ -1231,7 +1157,7 @@
    "topics": [],
    "category": "Voice Cloning & Conversion",
    "momentum": 76,
-   "rank": 35
+   "rank": 33
   },
   {
    "name": "openwhispr",
@@ -1240,12 +1166,12 @@
    "url": "https://github.com/OpenWhispr/openwhispr",
    "owner": "OpenWhispr",
    "owner_avatar": "https://avatars.githubusercontent.com/u/254803777?v=4",
-   "stars": 14431,
-   "forks": 1923,
-   "open_issues": 312,
+   "stars": 14501,
+   "forks": 1935,
+   "open_issues": 323,
    "language": "JavaScript",
    "license": "MIT",
-   "pushed_at": "2026-12-30T00:48:57Z",
+   "pushed_at": "2026-12-31T12:25:08Z",
    "created_at": "2025-06-19T00:58:14Z",
    "description": "Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform.",
    "topics": [
@@ -1267,7 +1193,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 76,
-   "rank": 36
+   "rank": 34
   },
   {
    "name": "speech-to-speech",
@@ -1276,9 +1202,9 @@
    "url": "https://github.com/huggingface/speech-to-speech",
    "owner": "huggingface",
    "owner_avatar": "https://avatars.githubusercontent.com/u/25720743?v=4",
-   "stars": 14030,
-   "forks": 1728,
-   "open_issues": 124,
+   "stars": 14323,
+   "forks": 1780,
+   "open_issues": 130,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-26T22:36:05Z",
@@ -1297,7 +1223,7 @@
    ],
    "category": "Voice Agents & Realtime",
    "momentum": 76,
-   "rank": 37
+   "rank": 35
   },
   {
    "name": "voice-pro",
@@ -1306,7 +1232,7 @@
    "url": "https://github.com/abus-aikorea/voice-pro",
    "owner": "abus-aikorea",
    "owner_avatar": "https://avatars.githubusercontent.com/u/161691694?v=4",
-   "stars": 13581,
+   "stars": 13582,
    "forks": 1931,
    "open_issues": 47,
    "language": "Python",
@@ -1337,7 +1263,7 @@
    ],
    "category": "Voice Cloning & Conversion",
    "momentum": 76,
-   "rank": 38
+   "rank": 36
   },
   {
    "name": "edge-tts",
@@ -1346,9 +1272,9 @@
    "url": "https://github.com/rany2/edge-tts",
    "owner": "rany2",
    "owner_avatar": "https://avatars.githubusercontent.com/u/71077389?v=4",
-   "stars": 13029,
-   "forks": 1302,
-   "open_issues": 9,
+   "stars": 13047,
+   "forks": 1305,
+   "open_issues": 17,
    "language": "Python",
    "license": "NOASSERTION",
    "pushed_at": "2026-12-29T20:34:13Z",
@@ -1367,7 +1293,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 76,
-   "rank": 39
+   "rank": 37
   },
   {
    "name": "hex",
@@ -1376,12 +1302,12 @@
    "url": "https://github.com/anomalyco/hex",
    "owner": "anomalyco",
    "owner_avatar": "https://avatars.githubusercontent.com/u/66570915?v=4",
-   "stars": 12570,
-   "forks": 1005,
-   "open_issues": 951,
+   "stars": 12713,
+   "forks": 1024,
+   "open_issues": 974,
    "language": "Rust",
    "license": "MIT",
-   "pushed_at": "2026-12-30T16:56:48Z",
+   "pushed_at": "2026-12-31T16:45:56Z",
    "created_at": "2026-07-17T23:48:56Z",
    "description": "Local voice dictation for mac, windows and linux",
    "topics": [
@@ -1403,7 +1329,41 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 76,
-   "rank": 40
+   "rank": 38
+  },
+  {
+   "name": "cicada",
+   "full_name": "wquguru/cicada",
+   "slug": "wquguru-cicada",
+   "url": "https://github.com/wquguru/cicada",
+   "owner": "wquguru",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/209866177?v=4",
+   "stars": 5015,
+   "forks": 817,
+   "open_issues": 76,
+   "language": "Swift",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-21T16:00:08Z",
+   "created_at": "2026-11-01T05:41:23Z",
+   "description": "知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android.",
+   "topics": [
+    "android",
+    "linux",
+    "live-captions",
+    "macos",
+    "meeting-notes",
+    "menubar-app",
+    "simultaneous-interpretation",
+    "speech-recognition",
+    "subtitles",
+    "swift",
+    "swiftui",
+    "translation",
+    "windows"
+   ],
+   "category": "Speech-to-Text",
+   "momentum": 76,
+   "rank": 39
   },
   {
    "name": "poki",
@@ -1412,12 +1372,12 @@
    "url": "https://github.com/JosssphZhou/poki",
    "owner": "JosssphZhou",
    "owner_avatar": "https://avatars.githubusercontent.com/u/260232027?v=4",
-   "stars": 2966,
-   "forks": 415,
-   "open_issues": 316,
+   "stars": 2978,
+   "forks": 421,
+   "open_issues": 317,
    "language": "Swift",
    "license": "AGPL-3.0",
-   "pushed_at": "2026-12-28T00:49:35Z",
+   "pushed_at": "2026-12-31T13:50:54Z",
    "created_at": "2026-11-05T15:04:31Z",
    "description": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
    "topics": [
@@ -1441,7 +1401,7 @@
    ],
    "category": "Voice Agents & Realtime",
    "momentum": 76,
-   "rank": 41
+   "rank": 40
   },
   {
    "name": "GPT-SoVITS",
@@ -1450,9 +1410,9 @@
    "url": "https://github.com/bilibili/GPT-SoVITS",
    "owner": "bilibili",
    "owner_avatar": "https://avatars.githubusercontent.com/u/12002442?v=4",
-   "stars": 65767,
-   "forks": 6966,
-   "open_issues": 934,
+   "stars": 66056,
+   "forks": 6993,
+   "open_issues": 936,
    "language": "Python",
    "license": "MIT",
    "pushed_at": "2026-11-11T16:26:18Z",
@@ -1468,6 +1428,46 @@
    ],
    "category": "Voice Cloning & Conversion",
    "momentum": 75,
+   "rank": 41
+  },
+  {
+   "name": "CosyVoice",
+   "full_name": "QwenAudio/CosyVoice",
+   "slug": "qwenaudio-cosyvoice",
+   "url": "https://github.com/QwenAudio/CosyVoice",
+   "owner": "QwenAudio",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/167062371?v=4",
+   "stars": 25090,
+   "forks": 2908,
+   "open_issues": 593,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-11T07:28:19Z",
+   "created_at": "2024-07-03T02:59:22Z",
+   "description": "Multi-lingual large voice generation model, providing inference, training and deployment full-stack ability.",
+   "topics": [
+    "audio-generation",
+    "cantonese",
+    "chatbot",
+    "chatgpt",
+    "chinese",
+    "cosyvoice",
+    "cross-lingual",
+    "english",
+    "fine-grained",
+    "fine-tuning",
+    "gpt-4o",
+    "japanese",
+    "korean",
+    "multi-lingual",
+    "natural-language-generation",
+    "python",
+    "text-to-speech",
+    "tts",
+    "voice-cloning"
+   ],
+   "category": "Text-to-Speech",
+   "momentum": 75,
    "rank": 42
   },
   {
@@ -1477,12 +1477,12 @@
    "url": "https://github.com/QuentinFuxa/WhisperLiveKit",
    "owner": "QuentinFuxa",
    "owner_avatar": "https://avatars.githubusercontent.com/u/38427957?v=4",
-   "stars": 11508,
-   "forks": 1197,
-   "open_issues": 10,
+   "stars": 11511,
+   "forks": 1200,
+   "open_issues": 28,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-30T12:46:35Z",
+   "pushed_at": "2026-12-31T17:14:13Z",
    "created_at": "2024-12-19T10:49:09Z",
    "description": "Real-time, local speech-to-text with streaming ASR, speaker diarization, translation, and OpenAI/Deepgram-compatible APIs.",
    "topics": [
@@ -1510,12 +1510,12 @@
    "url": "https://github.com/TEN-framework/ten-framework",
    "owner": "TEN-framework",
    "owner_avatar": "https://avatars.githubusercontent.com/u/113095513?v=4",
-   "stars": 11298,
-   "forks": 1395,
-   "open_issues": 288,
+   "stars": 11301,
+   "forks": 1397,
+   "open_issues": 290,
    "language": "Python",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-30T11:06:27Z",
+   "pushed_at": "2026-12-31T06:14:46Z",
    "created_at": "2024-06-19T14:26:15Z",
    "description": "Open-source framework for conversational voice AI agents",
    "topics": [
@@ -1536,12 +1536,12 @@
    "url": "https://github.com/getopenscreen/openscreen",
    "owner": "getopenscreen",
    "owner_avatar": "https://avatars.githubusercontent.com/u/296471653?v=4",
-   "stars": 10280,
-   "forks": 760,
-   "open_issues": 29,
+   "stars": 10319,
+   "forks": 763,
+   "open_issues": 33,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-30T14:44:09Z",
+   "pushed_at": "2026-12-31T17:13:46Z",
    "created_at": "2026-03-14T10:16:22Z",
    "description": "Record your screen, ship a demo. Free and open-source, GPU-accelerated, no watermarks, no subscriptions. Windows, macOS, Linux. Actively maintained.",
    "topics": [
@@ -1569,55 +1569,18 @@
    "rank": 45
   },
   {
-   "name": "espnet",
-   "full_name": "espnet/espnet",
-   "slug": "espnet-espnet",
-   "url": "https://github.com/espnet/espnet",
-   "owner": "espnet",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/34493687?v=4",
-   "stars": 10039,
-   "forks": 2482,
-   "open_issues": 131,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-30T16:57:28Z",
-   "created_at": "2017-12-13T00:45:11Z",
-   "description": "End-to-End Speech Processing Toolkit",
-   "topics": [
-    "chainer",
-    "deep-learning",
-    "end-to-end",
-    "kaldi",
-    "machine-translation",
-    "pytorch",
-    "singing-voice-synthesis",
-    "speaker-diarization",
-    "speech-enhancement",
-    "speech-recognition",
-    "speech-separation",
-    "speech-synthesis",
-    "speech-translation",
-    "spoken-language-understanding",
-    "text-to-speech",
-    "voice-conversion"
-   ],
-   "category": "Toolkits & Frameworks",
-   "momentum": 75,
-   "rank": 46
-  },
-  {
    "name": "SenseVoice",
    "full_name": "QwenAudio/SenseVoice",
    "slug": "qwenaudio-sensevoice",
    "url": "https://github.com/QwenAudio/SenseVoice",
    "owner": "QwenAudio",
    "owner_avatar": "https://avatars.githubusercontent.com/u/167062371?v=4",
-   "stars": 10038,
+   "stars": 10048,
    "forks": 882,
    "open_issues": 8,
    "language": "C",
    "license": "MIT",
-   "pushed_at": "2026-12-30T14:06:33Z",
+   "pushed_at": "2026-12-31T16:13:40Z",
    "created_at": "2024-07-03T02:56:46Z",
    "description": "Open-source SenseVoiceSmall model for Mandarin, Cantonese, English, Japanese, and Korean ASR, language ID, emotion recognition, and audio event detection.",
    "topics": [
@@ -1644,6 +1607,43 @@
    ],
    "category": "Enhancement & Analysis",
    "momentum": 75,
+   "rank": 46
+  },
+  {
+   "name": "espnet",
+   "full_name": "espnet/espnet",
+   "slug": "espnet-espnet",
+   "url": "https://github.com/espnet/espnet",
+   "owner": "espnet",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/34493687?v=4",
+   "stars": 10038,
+   "forks": 2484,
+   "open_issues": 123,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-31T16:03:48Z",
+   "created_at": "2017-12-13T00:45:11Z",
+   "description": "End-to-End Speech Processing Toolkit",
+   "topics": [
+    "chainer",
+    "deep-learning",
+    "end-to-end",
+    "kaldi",
+    "machine-translation",
+    "pytorch",
+    "singing-voice-synthesis",
+    "speaker-diarization",
+    "speech-enhancement",
+    "speech-recognition",
+    "speech-separation",
+    "speech-synthesis",
+    "speech-translation",
+    "spoken-language-understanding",
+    "text-to-speech",
+    "voice-conversion"
+   ],
+   "category": "Toolkits & Frameworks",
+   "momentum": 75,
    "rank": 47
   },
   {
@@ -1653,8 +1653,8 @@
    "url": "https://github.com/alphacep/vosk-api",
    "owner": "alphacep",
    "owner_avatar": "https://avatars.githubusercontent.com/u/26358566?v=4",
-   "stars": 15343,
-   "forks": 1775,
+   "stars": 15344,
+   "forks": 1774,
    "open_issues": 608,
    "language": "Jupyter Notebook",
    "license": "Apache-2.0",
@@ -1694,8 +1694,8 @@
    "url": "https://github.com/nexmoe/VidBee",
    "owner": "nexmoe",
    "owner_avatar": "https://avatars.githubusercontent.com/u/16796652?v=4",
-   "stars": 11377,
-   "forks": 888,
+   "stars": 11382,
+   "forks": 887,
    "open_issues": 67,
    "language": "TypeScript",
    "license": "MIT",
@@ -1735,9 +1735,9 @@
    "url": "https://github.com/KoljaB/RealtimeSTT",
    "owner": "KoljaB",
    "owner_avatar": "https://avatars.githubusercontent.com/u/7604638?v=4",
-   "stars": 10304,
-   "forks": 875,
-   "open_issues": 151,
+   "stars": 10306,
+   "forks": 877,
+   "open_issues": 155,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-27T14:33:08Z",
@@ -1760,11 +1760,11 @@
    "owner": "voicepaw",
    "owner_avatar": "https://avatars.githubusercontent.com/u/131225614?v=4",
    "stars": 9319,
-   "forks": 1211,
-   "open_issues": 169,
+   "forks": 1212,
+   "open_issues": 171,
    "language": "Python",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-30T17:06:02Z",
+   "pushed_at": "2026-12-31T16:55:30Z",
    "created_at": "2023-03-15T14:15:50Z",
    "description": "so-vits-svc fork with realtime support, improved interface and more features.",
    "topics": [
@@ -1795,12 +1795,12 @@
    "url": "https://github.com/Neywa-Labs/mlx-audio",
    "owner": "Neywa-Labs",
    "owner_avatar": "https://avatars.githubusercontent.com/u/228382334?v=4",
-   "stars": 8559,
-   "forks": 872,
-   "open_issues": 105,
+   "stars": 8566,
+   "forks": 874,
+   "open_issues": 98,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-30T16:53:05Z",
+   "pushed_at": "2026-12-31T17:11:02Z",
    "created_at": "2024-11-27T21:14:34Z",
    "description": "A text-to-speech (TTS), speech-to-text (STT) and speech-to-speech (STS) library built on Apple's MLX framework, providing efficient speech analysis on Apple Silicon.",
    "topics": [
@@ -1825,12 +1825,12 @@
    "url": "https://github.com/GetStream/Agents",
    "owner": "GetStream",
    "owner_avatar": "https://avatars.githubusercontent.com/u/8597527?v=4",
-   "stars": 8280,
-   "forks": 716,
-   "open_issues": 123,
+   "stars": 8295,
+   "forks": 719,
+   "open_issues": 120,
    "language": "Go",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-30T17:08:44Z",
+   "pushed_at": "2026-12-31T15:16:42Z",
    "created_at": "2025-08-11T18:02:04Z",
    "description": "Quickly build text, voice and video agents. Fast, Go based Agent backend with SDKs for every language. Sensible defaults for search, knowledge, skills, telephony, sandboxes, memory and persistence. Sovereign AI. Take control of your AI.",
    "topics": [
@@ -1858,12 +1858,12 @@
    "url": "https://github.com/logicfreegood705/tal-pha",
    "owner": "logicfreegood705",
    "owner_avatar": "https://avatars.githubusercontent.com/u/366886609?v=4",
-   "stars": 757,
+   "stars": 779,
    "forks": 0,
    "open_issues": 0,
    "language": "Rust",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-29T22:14:56Z",
+   "pushed_at": "2026-12-31T16:23:49Z",
    "created_at": "2026-12-14T00:15:24Z",
    "description": "Generates synthetic speech from text with voice cloning and multi-speaker support in the Windows app Tal Pha.",
    "topics": [
@@ -1899,9 +1899,9 @@
    "url": "https://github.com/OpenBMB/VoxCPM",
    "owner": "OpenBMB",
    "owner_avatar": "https://avatars.githubusercontent.com/u/89920203?v=4",
-   "stars": 46499,
-   "forks": 5267,
-   "open_issues": 209,
+   "stars": 47111,
+   "forks": 5315,
+   "open_issues": 211,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-11-09T07:36:59Z",
@@ -1935,7 +1935,7 @@
    "owner": "Uberi",
    "owner_avatar": "https://avatars.githubusercontent.com/u/437196?v=4",
    "stars": 9015,
-   "forks": 2426,
+   "forks": 2428,
    "open_issues": 321,
    "language": "Python",
    "license": "BSD-3-Clause",
@@ -1953,46 +1953,14 @@
    "rank": 56
   },
   {
-   "name": "Bert-VITS2",
-   "full_name": "fishaudio/Bert-VITS2",
-   "slug": "fishaudio-bert-vits2",
-   "url": "https://github.com/fishaudio/Bert-VITS2",
-   "owner": "fishaudio",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/122017386?v=4",
-   "stars": 8803,
-   "forks": 1313,
-   "open_issues": 2,
-   "language": "Python",
-   "license": "AGPL-3.0",
-   "pushed_at": "2026-12-21T19:48:39Z",
-   "created_at": "2023-07-29T10:45:35Z",
-   "description": "vits2 backbone with multilingual-bert",
-   "topics": [
-    "agent",
-    "bert",
-    "bert-vits",
-    "bert-vits2",
-    "fish",
-    "fish-speech",
-    "llm",
-    "tts",
-    "vits",
-    "vits2",
-    "vocoder"
-   ],
-   "category": "Voice Agents & Realtime",
-   "momentum": 73,
-   "rank": 57
-  },
-  {
    "name": "ODS",
    "full_name": "Osmantic/ODS",
    "slug": "osmantic-ods",
    "url": "https://github.com/Osmantic/ODS",
    "owner": "Osmantic",
    "owner_avatar": "https://avatars.githubusercontent.com/u/262014141?v=4",
-   "stars": 8350,
-   "forks": 1180,
+   "stars": 8357,
+   "forks": 1181,
    "open_issues": 905,
    "language": "Python",
    "license": "Apache-2.0",
@@ -2021,33 +1989,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 73,
-   "rank": 58
-  },
-  {
-   "name": "espeak-ng",
-   "full_name": "espeak-ng/espeak-ng",
-   "slug": "espeak-ng-espeak-ng",
-   "url": "https://github.com/espeak-ng/espeak-ng",
-   "owner": "espeak-ng",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/16214005?v=4",
-   "stars": 7150,
-   "forks": 1405,
-   "open_issues": 791,
-   "language": "C",
-   "license": "GPL-3.0",
-   "pushed_at": "2026-12-27T12:50:37Z",
-   "created_at": "2015-12-08T20:42:42Z",
-   "description": "eSpeak NG is an open source speech synthesizer that supports more than hundred languages and accents.",
-   "topics": [
-    "android",
-    "espeak",
-    "espeak-ng",
-    "speech-synthesis",
-    "text-to-speech"
-   ],
-   "category": "Text-to-Speech",
-   "momentum": 73,
-   "rank": 59
+   "rank": 57
   },
   {
    "name": "piper1-gpl",
@@ -2056,18 +1998,18 @@
    "url": "https://github.com/OHF-Voice/piper1-gpl",
    "owner": "OHF-Voice",
    "owner_avatar": "https://avatars.githubusercontent.com/u/168038120?v=4",
-   "stars": 6829,
-   "forks": 747,
-   "open_issues": 63,
+   "stars": 6854,
+   "forks": 752,
+   "open_issues": 67,
    "language": "C++",
    "license": "GPL-3.0",
-   "pushed_at": "2026-12-28T20:48:46Z",
+   "pushed_at": "2026-12-31T03:01:47Z",
    "created_at": "2025-03-28T21:47:10Z",
    "description": "Fast and local neural text-to-speech engine",
    "topics": [],
    "category": "Text-to-Speech",
    "momentum": 73,
-   "rank": 60
+   "rank": 58
   },
   {
    "name": "SmartSub",
@@ -2076,12 +2018,12 @@
    "url": "https://github.com/buxuku/SmartSub",
    "owner": "buxuku",
    "owner_avatar": "https://avatars.githubusercontent.com/u/7866330?v=4",
-   "stars": 6458,
-   "forks": 535,
+   "stars": 6478,
+   "forks": 537,
    "open_issues": 83,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-30T16:45:25Z",
+   "pushed_at": "2026-12-31T15:58:41Z",
    "created_at": "2024-05-21T09:33:49Z",
    "description": "视频转字幕、字幕翻译、AI 配音与声音克隆、字幕烧录——免费开源的一站式桌面工具。基于 Whisper / FunASR 等本地模型离线语音转文字，批量处理 + 全平台 GPU 加速，跨 Windows / macOS / Linux。Free, open-source desktop app to generate, translate, dub & burn video subtitles — local Whisper speech-to-text, AI dubbing & voice cloning, offline, GPU-accelerated.",
    "topics": [
@@ -2100,7 +2042,7 @@
    ],
    "category": "Toolkits & Frameworks",
    "momentum": 73,
-   "rank": 61
+   "rank": 59
   },
   {
    "name": "echo-dot-assist",
@@ -2109,12 +2051,12 @@
    "url": "https://github.com/Gamer92000/echo-dot-assist",
    "owner": "Gamer92000",
    "owner_avatar": "https://avatars.githubusercontent.com/u/42619277?v=4",
-   "stars": 4650,
-   "forks": 418,
-   "open_issues": 147,
+   "stars": 4788,
+   "forks": 428,
+   "open_issues": 149,
    "language": "C",
    "license": "MIT",
-   "pushed_at": "2026-12-30T17:05:40Z",
+   "pushed_at": "2026-12-31T16:03:17Z",
    "created_at": "2026-09-21T22:04:22Z",
    "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
    "topics": [
@@ -2128,7 +2070,7 @@
    ],
    "category": "Voice Agents & Realtime",
    "momentum": 73,
-   "rank": 62
+   "rank": 60
   },
   {
    "name": "MicMask",
@@ -2137,12 +2079,12 @@
    "url": "https://github.com/Taocrypt/MicMask",
    "owner": "Taocrypt",
    "owner_avatar": "https://avatars.githubusercontent.com/u/60217493?v=4",
-   "stars": 1122,
-   "forks": 90,
+   "stars": 1183,
+   "forks": 99,
    "open_issues": 4,
    "language": "Kotlin",
    "license": "GPL-3.0",
-   "pushed_at": "2026-12-30T07:46:21Z",
+   "pushed_at": "2026-12-31T14:38:05Z",
    "created_at": "2026-11-19T01:55:10Z",
    "description": "安卓端真正的原生实时 AI 变声：无需 Root、无需虚拟机，本地 RVC 推理，低延迟（约 300ms），开源免费 | Real-time on-device AI voice changer for Android",
    "topics": [
@@ -2161,7 +2103,7 @@
    ],
    "category": "Voice Cloning & Conversion",
    "momentum": 73,
-   "rank": 63
+   "rank": 61
   },
   {
    "name": "stardive",
@@ -2170,8 +2112,8 @@
    "url": "https://github.com/DanielOu1208/stardive",
    "owner": "DanielOu1208",
    "owner_avatar": "https://avatars.githubusercontent.com/u/100881404?v=4",
-   "stars": 976,
-   "forks": 157,
+   "stars": 987,
+   "forks": 158,
    "open_issues": 5,
    "language": "Swift",
    "license": "Apache-2.0",
@@ -2187,6 +2129,64 @@
    ],
    "category": "Voice Agents & Realtime",
    "momentum": 73,
+   "rank": 62
+  },
+  {
+   "name": "Bert-VITS2",
+   "full_name": "fishaudio/Bert-VITS2",
+   "slug": "fishaudio-bert-vits2",
+   "url": "https://github.com/fishaudio/Bert-VITS2",
+   "owner": "fishaudio",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/122017386?v=4",
+   "stars": 8802,
+   "forks": 1312,
+   "open_issues": 2,
+   "language": "Python",
+   "license": "AGPL-3.0",
+   "pushed_at": "2026-12-21T19:48:39Z",
+   "created_at": "2023-07-29T10:45:35Z",
+   "description": "vits2 backbone with multilingual-bert",
+   "topics": [
+    "agent",
+    "bert",
+    "bert-vits",
+    "bert-vits2",
+    "fish",
+    "fish-speech",
+    "llm",
+    "tts",
+    "vits",
+    "vits2",
+    "vocoder"
+   ],
+   "category": "Voice Agents & Realtime",
+   "momentum": 72,
+   "rank": 63
+  },
+  {
+   "name": "espeak-ng",
+   "full_name": "espeak-ng/espeak-ng",
+   "slug": "espeak-ng-espeak-ng",
+   "url": "https://github.com/espeak-ng/espeak-ng",
+   "owner": "espeak-ng",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/16214005?v=4",
+   "stars": 7155,
+   "forks": 1407,
+   "open_issues": 793,
+   "language": "C",
+   "license": "GPL-3.0",
+   "pushed_at": "2026-12-27T12:50:37Z",
+   "created_at": "2015-12-08T20:42:42Z",
+   "description": "eSpeak NG is an open source speech synthesizer that supports more than hundred languages and accents.",
+   "topics": [
+    "android",
+    "espeak",
+    "espeak-ng",
+    "speech-synthesis",
+    "text-to-speech"
+   ],
+   "category": "Text-to-Speech",
+   "momentum": 72,
    "rank": 64
   },
   {
@@ -2196,8 +2196,8 @@
    "url": "https://github.com/denizsafak/abogen",
    "owner": "denizsafak",
    "owner_avatar": "https://avatars.githubusercontent.com/u/39929354?v=4",
-   "stars": 6369,
-   "forks": 529,
+   "stars": 6373,
+   "forks": 532,
    "open_issues": 64,
    "language": "Python",
    "license": "MIT",
@@ -2237,9 +2237,9 @@
    "url": "https://github.com/PaddlePaddle/PaddleX",
    "owner": "PaddlePaddle",
    "owner_avatar": "https://avatars.githubusercontent.com/u/23534030?v=4",
-   "stars": 6325,
-   "forks": 1251,
-   "open_issues": 848,
+   "stars": 6324,
+   "forks": 1252,
+   "open_issues": 852,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-29T12:56:38Z",
@@ -2311,8 +2311,8 @@
    "url": "https://github.com/liuzhao1225/YouDub-Desktop",
    "owner": "liuzhao1225",
    "owner_avatar": "https://avatars.githubusercontent.com/u/15737086?v=4",
-   "stars": 6072,
-   "forks": 657,
+   "stars": 6076,
+   "forks": 658,
    "open_issues": 4,
    "language": "TypeScript",
    "license": "Apache-2.0",
@@ -2352,12 +2352,12 @@
    "url": "https://github.com/remsky/Kokoro-FastAPI",
    "owner": "remsky",
    "owner_avatar": "https://avatars.githubusercontent.com/u/25017870?v=4",
-   "stars": 5844,
+   "stars": 5846,
    "forks": 985,
-   "open_issues": 19,
+   "open_issues": 22,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-29T19:52:22Z",
+   "pushed_at": "2026-12-30T22:28:22Z",
    "created_at": "2024-12-30T11:53:42Z",
    "description": "Dockerized OpenAI-compatible wrapper for Kokoro-82M text-to-speech w/multiplatform CPU, AMD, NVIDIA GPU PyTorch; multi-speaker, clone-tuning, caption timestamps, SSML, websockets, optional readalong web UI",
    "topics": [
@@ -2393,12 +2393,12 @@
    "url": "https://github.com/wenet-e2e/wenet",
    "owner": "wenet-e2e",
    "owner_avatar": "https://avatars.githubusercontent.com/u/84374044?v=4",
-   "stars": 5266,
+   "stars": 5268,
    "forks": 1217,
-   "open_issues": 14,
+   "open_issues": 13,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-30T15:36:03Z",
+   "pushed_at": "2026-12-31T15:00:46Z",
    "created_at": "2020-11-17T03:57:23Z",
    "description": "Production First and Production Ready End-to-End Speech Recognition Toolkit",
    "topics": [
@@ -2417,104 +2417,14 @@
    "rank": 70
   },
   {
-   "name": "porcupine",
-   "full_name": "Picovoice/porcupine",
-   "slug": "picovoice-porcupine",
-   "url": "https://github.com/Picovoice/porcupine",
-   "owner": "Picovoice",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/37164515?v=4",
-   "stars": 5041,
-   "forks": 589,
-   "open_issues": 8,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-30T16:45:37Z",
-   "created_at": "2018-03-08T01:55:25Z",
-   "description": "On-device wake word detection powered by deep learning",
-   "topics": [
-    "handsfree",
-    "hotword",
-    "hotword-detection",
-    "hotword-detector",
-    "keyword-spotter",
-    "keyword-spotting",
-    "on-device",
-    "speech-recognition",
-    "trigger-word-detection",
-    "voice-activation",
-    "wake-word",
-    "wake-word-detection",
-    "wake-word-engine"
-   ],
-   "category": "Voice Agents & Realtime",
-   "momentum": 72,
-   "rank": 71
-  },
-  {
-   "name": "argmax-oss-swift",
-   "full_name": "argmaxinc/argmax-oss-swift",
-   "slug": "argmaxinc-argmax-oss-swift",
-   "url": "https://github.com/argmaxinc/argmax-oss-swift",
-   "owner": "argmaxinc",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/150409474?v=4",
-   "stars": 6509,
-   "forks": 648,
-   "open_issues": 163,
-   "language": "Swift",
-   "license": "MIT",
-   "pushed_at": "2026-12-18T03:32:47Z",
-   "created_at": "2024-01-26T07:11:52Z",
-   "description": "On-device Speech AI for Apple Silicon",
-   "topics": [
-    "inference",
-    "ios",
-    "macos",
-    "pyannote",
-    "qwen3-tts",
-    "speaker-diarization",
-    "speakerkit",
-    "speech-recognition",
-    "speech-to-text",
-    "swift",
-    "text-to-speech",
-    "transformers",
-    "ttskit",
-    "whisper",
-    "whisperkit"
-   ],
-   "category": "Enhancement & Analysis",
-   "momentum": 71,
-   "rank": 72
-  },
-  {
-   "name": "LuxTTS",
-   "full_name": "ysharma3501/LuxTTS",
-   "slug": "ysharma3501-luxtts",
-   "url": "https://github.com/ysharma3501/LuxTTS",
-   "owner": "ysharma3501",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/244096243?v=4",
-   "stars": 5919,
-   "forks": 719,
-   "open_issues": 31,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-20T22:06:49Z",
-   "created_at": "2026-01-23T20:12:03Z",
-   "description": "A high-quality rapid TTS voice cloning model that reaches speeds of 150x realtime.",
-   "topics": [],
-   "category": "Voice Cloning & Conversion",
-   "momentum": 71,
-   "rank": 73
-  },
-  {
    "name": "yichen-skills",
    "full_name": "mcncarl/yichen-skills",
    "slug": "mcncarl-yichen-skills",
    "url": "https://github.com/mcncarl/yichen-skills",
    "owner": "mcncarl",
    "owner_avatar": "https://avatars.githubusercontent.com/u/204130968?v=4",
-   "stars": 5628,
-   "forks": 3035,
+   "stars": 5632,
+   "forks": 3034,
    "open_issues": 5,
    "language": "Python",
    "license": "NOASSERTION",
@@ -2539,7 +2449,7 @@
    ],
    "category": "Voice Agents & Realtime",
    "momentum": 71,
-   "rank": 74
+   "rank": 71
   },
   {
    "name": "open-skydive",
@@ -2548,8 +2458,8 @@
    "url": "https://github.com/Anil-matcha/open-skydive",
    "owner": "Anil-matcha",
    "owner_avatar": "https://avatars.githubusercontent.com/u/4326215?v=4",
-   "stars": 5056,
-   "forks": 802,
+   "stars": 5082,
+   "forks": 804,
    "open_issues": 17,
    "language": "Python",
    "license": "MIT",
@@ -2580,7 +2490,41 @@
    ],
    "category": "Voice Agents & Realtime",
    "momentum": 71,
-   "rank": 75
+   "rank": 72
+  },
+  {
+   "name": "porcupine",
+   "full_name": "Picovoice/porcupine",
+   "slug": "picovoice-porcupine",
+   "url": "https://github.com/Picovoice/porcupine",
+   "owner": "Picovoice",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/37164515?v=4",
+   "stars": 5041,
+   "forks": 589,
+   "open_issues": 4,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-31T01:03:17Z",
+   "created_at": "2018-03-08T01:55:25Z",
+   "description": "On-device wake word detection powered by deep learning",
+   "topics": [
+    "handsfree",
+    "hotword",
+    "hotword-detection",
+    "hotword-detector",
+    "keyword-spotter",
+    "keyword-spotting",
+    "on-device",
+    "speech-recognition",
+    "trigger-word-detection",
+    "voice-activation",
+    "wake-word",
+    "wake-word-detection",
+    "wake-word-engine"
+   ],
+   "category": "Voice Agents & Realtime",
+   "momentum": 71,
+   "rank": 73
   },
   {
    "name": "LLPlayer",
@@ -2589,8 +2533,8 @@
    "url": "https://github.com/umlx5h/LLPlayer",
    "owner": "umlx5h",
    "owner_avatar": "https://avatars.githubusercontent.com/u/20206121?v=4",
-   "stars": 4931,
-   "forks": 323,
+   "stars": 4933,
+   "forks": 324,
    "open_issues": 61,
    "language": "C#",
    "license": "GPL-3.0",
@@ -2615,7 +2559,7 @@
    ],
    "category": "Voice Agents & Realtime",
    "momentum": 71,
-   "rank": 76
+   "rank": 74
   },
   {
    "name": "stt",
@@ -2624,12 +2568,12 @@
    "url": "https://github.com/jianchang512/stt",
    "owner": "jianchang512",
    "owner_avatar": "https://avatars.githubusercontent.com/u/3378335?v=4",
-   "stars": 4868,
+   "stars": 4869,
    "forks": 515,
    "open_issues": 94,
    "language": "Python",
    "license": "GPL-3.0",
-   "pushed_at": "2026-12-30T10:59:57Z",
+   "pushed_at": "2026-12-31T11:06:52Z",
    "created_at": "2023-12-28T16:02:55Z",
    "description": "Voice Recognition to Text Tool / 一个离线运行的本地音视频转字幕工具，输出json、srt字幕、纯文字格式",
    "topics": [
@@ -2640,7 +2584,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 71,
-   "rank": 77
+   "rank": 75
   },
   {
    "name": "OpenUtau",
@@ -2649,9 +2593,9 @@
    "url": "https://github.com/openutau/OpenUtau",
    "owner": "openutau",
    "owner_avatar": "https://avatars.githubusercontent.com/u/154799805?v=4",
-   "stars": 4820,
+   "stars": 4826,
    "forks": 657,
-   "open_issues": 154,
+   "open_issues": 155,
    "language": "C#",
    "license": "MIT",
    "pushed_at": "2026-12-30T12:17:37Z",
@@ -2670,7 +2614,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 71,
-   "rank": 78
+   "rank": 76
   },
   {
    "name": "openless",
@@ -2679,12 +2623,12 @@
    "url": "https://github.com/Open-Less/openless",
    "owner": "Open-Less",
    "owner_avatar": "https://avatars.githubusercontent.com/u/283287307?v=4",
-   "stars": 4379,
-   "forks": 432,
-   "open_issues": 123,
+   "stars": 4380,
+   "forks": 437,
+   "open_issues": 134,
    "language": "Rust",
    "license": "AGPL-3.0",
-   "pushed_at": "2026-12-30T10:57:59Z",
+   "pushed_at": "2026-12-31T15:31:31Z",
    "created_at": "2026-04-27T07:25:49Z",
    "description": "Hold a key, speak, release — AI-polished text appears at your cursor in any app. Open-source voice input for macOS & Windows. (按住快捷键说话，松开即得润色后的文字)",
    "topics": [
@@ -2707,7 +2651,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 71,
-   "rank": 79
+   "rank": 77
   },
   {
    "name": "Applio",
@@ -2716,12 +2660,12 @@
    "url": "https://github.com/IAHispano/Applio",
    "owner": "IAHispano",
    "owner_avatar": "https://avatars.githubusercontent.com/u/133545040?v=4",
-   "stars": 4264,
+   "stars": 4271,
    "forks": 678,
    "open_issues": 29,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-30T17:07:56Z",
+   "pushed_at": "2026-12-31T08:24:05Z",
    "created_at": "2023-08-07T22:42:16Z",
    "description": "A simple, high-quality voice conversion tool focused on ease of use and performance.",
    "topics": [
@@ -2742,7 +2686,7 @@
    ],
    "category": "Voice Cloning & Conversion",
    "momentum": 71,
-   "rank": 80
+   "rank": 78
   },
   {
    "name": "VoiceBag",
@@ -2751,7 +2695,7 @@
    "url": "https://github.com/Renakoni/VoiceBag",
    "owner": "Renakoni",
    "owner_avatar": "https://avatars.githubusercontent.com/u/129755144?v=4",
-   "stars": 1032,
+   "stars": 1040,
    "forks": 66,
    "open_issues": 3,
    "language": "Kotlin",
@@ -2782,7 +2726,7 @@
    ],
    "category": "Voice Cloning & Conversion",
    "momentum": 71,
-   "rank": 81
+   "rank": 79
   },
   {
    "name": "sophon-realtime",
@@ -2791,12 +2735,12 @@
    "url": "https://github.com/adventists-ai/sophon-realtime",
    "owner": "adventists-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/332885747?v=4",
-   "stars": 941,
+   "stars": 947,
    "forks": 89,
-   "open_issues": 28,
+   "open_issues": 29,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-30T15:31:29Z",
+   "pushed_at": "2026-12-31T05:59:35Z",
    "created_at": "2026-11-04T22:43:26Z",
    "description": "Open full-duplex voice models that hear your tone and speak with one. One GPU with vLLM-Omni, or fully offline on a Mac with MLX. Zero-shot voice cloning, OpenAI Realtime / GPT-Live compatible, free hosted API trial. Apache-2.0.",
    "topics": [
@@ -2822,7 +2766,7 @@
    ],
    "category": "Voice Cloning & Conversion",
    "momentum": 71,
-   "rank": 82
+   "rank": 80
   },
   {
    "name": "pyannote-audio",
@@ -2831,9 +2775,9 @@
    "url": "https://github.com/pyannote/pyannote-audio",
    "owner": "pyannote",
    "owner_avatar": "https://avatars.githubusercontent.com/u/7559051?v=4",
-   "stars": 10943,
+   "stars": 10944,
    "forks": 1162,
-   "open_issues": 60,
+   "open_issues": 61,
    "language": "Jupyter Notebook",
    "license": "MIT",
    "pushed_at": "2026-12-03T14:26:35Z",
@@ -2854,6 +2798,62 @@
    ],
    "category": "Enhancement & Analysis",
    "momentum": 70,
+   "rank": 81
+  },
+  {
+   "name": "argmax-oss-swift",
+   "full_name": "argmaxinc/argmax-oss-swift",
+   "slug": "argmaxinc-argmax-oss-swift",
+   "url": "https://github.com/argmaxinc/argmax-oss-swift",
+   "owner": "argmaxinc",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/150409474?v=4",
+   "stars": 6512,
+   "forks": 649,
+   "open_issues": 164,
+   "language": "Swift",
+   "license": "MIT",
+   "pushed_at": "2026-12-18T03:32:47Z",
+   "created_at": "2024-01-26T07:11:52Z",
+   "description": "On-device Speech AI for Apple Silicon",
+   "topics": [
+    "inference",
+    "ios",
+    "macos",
+    "pyannote",
+    "qwen3-tts",
+    "speaker-diarization",
+    "speakerkit",
+    "speech-recognition",
+    "speech-to-text",
+    "swift",
+    "text-to-speech",
+    "transformers",
+    "ttskit",
+    "whisper",
+    "whisperkit"
+   ],
+   "category": "Enhancement & Analysis",
+   "momentum": 70,
+   "rank": 82
+  },
+  {
+   "name": "LuxTTS",
+   "full_name": "ysharma3501/LuxTTS",
+   "slug": "ysharma3501-luxtts",
+   "url": "https://github.com/ysharma3501/LuxTTS",
+   "owner": "ysharma3501",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/244096243?v=4",
+   "stars": 5922,
+   "forks": 719,
+   "open_issues": 31,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-20T22:06:49Z",
+   "created_at": "2026-01-23T20:12:03Z",
+   "description": "A high-quality rapid TTS voice cloning model that reaches speeds of 150x realtime.",
+   "topics": [],
+   "category": "Voice Cloning & Conversion",
+   "momentum": 70,
    "rank": 83
   },
   {
@@ -2863,9 +2863,9 @@
    "url": "https://github.com/pnnbao97/VieNeu-TTS",
    "owner": "pnnbao97",
    "owner_avatar": "https://avatars.githubusercontent.com/u/179232022?v=4",
-   "stars": 4118,
-   "forks": 1195,
-   "open_issues": 9,
+   "stars": 4142,
+   "forks": 1199,
+   "open_issues": 10,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-27T01:37:16Z",
@@ -2892,12 +2892,12 @@
    "url": "https://github.com/jxlarrea/kiosk-satellite",
    "owner": "jxlarrea",
    "owner_avatar": "https://avatars.githubusercontent.com/u/309902?v=4",
-   "stars": 3653,
+   "stars": 3676,
    "forks": 120,
-   "open_issues": 3,
+   "open_issues": 1,
    "language": "Dart",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-30T12:40:39Z",
+   "pushed_at": "2026-12-31T16:56:39Z",
    "created_at": "2026-07-15T04:19:12Z",
    "description": "Turn any Android device into a beautiful, dedicated Home Assistant kiosk. Purpose-built for Home Assistant from the ground up.",
    "topics": [
@@ -2927,58 +2927,18 @@
    "rank": 85
   },
   {
-   "name": "FluidAudio",
-   "full_name": "FluidInference/FluidAudio",
-   "slug": "fluidinference-fluidaudio",
-   "url": "https://github.com/FluidInference/FluidAudio",
-   "owner": "FluidInference",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/216957621?v=4",
-   "stars": 3493,
-   "forks": 595,
-   "open_issues": 33,
-   "language": "Swift",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-29T01:31:27Z",
-   "created_at": "2025-06-21T21:09:30Z",
-   "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
-   "topics": [
-    "ane",
-    "asr",
-    "audio",
-    "automatic-speech-recognition",
-    "avfoundation",
-    "coreml",
-    "ios",
-    "macos",
-    "nvidia",
-    "parakeet",
-    "real-time",
-    "speaker-diarization",
-    "speaker-embedding",
-    "speaker-identification",
-    "speaker-recognition",
-    "speech-to-text",
-    "swift",
-    "vad",
-    "voice-activity-detection"
-   ],
-   "category": "Voice Agents & Realtime",
-   "momentum": 70,
-   "rank": 86
-  },
-  {
    "name": "qwen-audio-agent",
    "full_name": "QwenAudio/qwen-audio-agent",
    "slug": "qwenaudio-qwen-audio-agent",
    "url": "https://github.com/QwenAudio/qwen-audio-agent",
    "owner": "QwenAudio",
    "owner_avatar": "https://avatars.githubusercontent.com/u/167062371?v=4",
-   "stars": 3475,
-   "forks": 394,
-   "open_issues": 50,
+   "stars": 3490,
+   "forks": 397,
+   "open_issues": 53,
    "language": "JavaScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-30T13:20:11Z",
+   "pushed_at": "2026-12-31T08:11:12Z",
    "created_at": "2026-07-27T05:04:26Z",
    "description": "A realtime voice runtime that keeps Agents talking, working, and present.  Real-time Voice Runtime for AI Agents",
    "topics": [
@@ -2998,43 +2958,7 @@
    ],
    "category": "Voice Agents & Realtime",
    "momentum": 70,
-   "rank": 87
-  },
-  {
-   "name": "whisper-standalone-win",
-   "full_name": "Purfview/whisper-standalone-win",
-   "slug": "purfview-whisper-standalone-win",
-   "url": "https://github.com/Purfview/whisper-standalone-win",
-   "owner": "Purfview",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/69023953?v=4",
-   "stars": 3290,
-   "forks": 174,
-   "open_issues": 10,
-   "language": "",
-   "license": "",
-   "pushed_at": "2026-12-30T15:14:25Z",
-   "created_at": "2023-02-25T18:32:55Z",
-   "description": "Whisper & Faster-Whisper standalone executables for those who don't want to bother with Python.",
-   "topics": [
-    "asr",
-    "ctranslate2",
-    "diarization",
-    "faster-whisper",
-    "openai",
-    "speaker-diarization",
-    "speech-recognition",
-    "speech-to-text",
-    "subtitles",
-    "transcriber",
-    "uvr",
-    "vocal-extractor",
-    "whisper",
-    "whisper-faster",
-    "whisperx"
-   ],
-   "category": "Enhancement & Analysis",
-   "momentum": 70,
-   "rank": 88
+   "rank": 86
   },
   {
    "name": "yovoice",
@@ -3043,12 +2967,12 @@
    "url": "https://github.com/leemysw/yovoice",
    "owner": "leemysw",
    "owner_avatar": "https://avatars.githubusercontent.com/u/40636507?v=4",
-   "stars": 2677,
-   "forks": 231,
-   "open_issues": 4,
+   "stars": 2684,
+   "forks": 233,
+   "open_issues": 5,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-29T07:02:34Z",
+   "pushed_at": "2026-12-31T11:26:11Z",
    "created_at": "2026-09-15T15:18:35Z",
    "description": "Open-source local AI audio & music studio for macOS & Windows. TTS, voice cloning, songs with lyrics, and multi-track scores — 100% offline, zero API fees.",
    "topics": [
@@ -3071,7 +2995,7 @@
    ],
    "category": "Voice Cloning & Conversion",
    "momentum": 70,
-   "rank": 89
+   "rank": 87
   },
   {
    "name": "techo5",
@@ -3080,12 +3004,12 @@
    "url": "https://github.com/HuskerMinion/techo5",
    "owner": "HuskerMinion",
    "owner_avatar": "https://avatars.githubusercontent.com/u/28571744?v=4",
-   "stars": 2506,
-   "forks": 291,
-   "open_issues": 118,
+   "stars": 2554,
+   "forks": 305,
+   "open_issues": 132,
    "language": "Go",
    "license": "MIT",
-   "pushed_at": "2026-12-30T16:47:03Z",
+   "pushed_at": "2026-12-31T16:52:53Z",
    "created_at": "2026-09-14T23:30:01Z",
    "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
    "topics": [
@@ -3112,7 +3036,7 @@
    ],
    "category": "Voice Agents & Realtime",
    "momentum": 70,
-   "rank": 90
+   "rank": 88
   },
   {
    "name": "speechbrain",
@@ -3121,9 +3045,9 @@
    "url": "https://github.com/speechbrain/speechbrain",
    "owner": "speechbrain",
    "owner_avatar": "https://avatars.githubusercontent.com/u/54749030?v=4",
-   "stars": 12011,
-   "forks": 1803,
-   "open_issues": 251,
+   "stars": 12010,
+   "forks": 1805,
+   "open_issues": 253,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-11-25T16:24:02Z",
@@ -3153,7 +3077,7 @@
    ],
    "category": "Toolkits & Frameworks",
    "momentum": 69,
-   "rank": 91
+   "rank": 89
   },
   {
    "name": "silero-vad",
@@ -3162,9 +3086,9 @@
    "url": "https://github.com/snakers4/silero-vad",
    "owner": "snakers4",
    "owner_avatar": "https://avatars.githubusercontent.com/u/12515440?v=4",
-   "stars": 11060,
-   "forks": 953,
-   "open_issues": 32,
+   "stars": 11080,
+   "forks": 955,
+   "open_issues": 34,
    "language": "Python",
    "license": "MIT",
    "pushed_at": "2026-11-26T15:44:16Z",
@@ -3186,7 +3110,7 @@
    ],
    "category": "Enhancement & Analysis",
    "momentum": 69,
-   "rank": 92
+   "rank": 90
   },
   {
    "name": "youtube-transcript-api",
@@ -3195,9 +3119,9 @@
    "url": "https://github.com/jdepoix/youtube-transcript-api",
    "owner": "jdepoix",
    "owner_avatar": "https://avatars.githubusercontent.com/u/15710159?v=4",
-   "stars": 8786,
-   "forks": 895,
-   "open_issues": 51,
+   "stars": 8789,
+   "forks": 899,
+   "open_issues": 53,
    "language": "Python",
    "license": "MIT",
    "pushed_at": "2026-12-03T12:09:14Z",
@@ -3224,7 +3148,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 69,
-   "rank": 93
+   "rank": 91
   },
   {
    "name": "RealtimeTTS",
@@ -3234,8 +3158,8 @@
    "owner": "KoljaB",
    "owner_avatar": "https://avatars.githubusercontent.com/u/7604638?v=4",
    "stars": 4071,
-   "forks": 434,
-   "open_issues": 146,
+   "forks": 435,
+   "open_issues": 147,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-22T01:46:41Z",
@@ -3249,6 +3173,82 @@
    ],
    "category": "Voice Agents & Realtime",
    "momentum": 69,
+   "rank": 92
+  },
+  {
+   "name": "FluidAudio",
+   "full_name": "FluidInference/FluidAudio",
+   "slug": "fluidinference-fluidaudio",
+   "url": "https://github.com/FluidInference/FluidAudio",
+   "owner": "FluidInference",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/216957621?v=4",
+   "stars": 3497,
+   "forks": 597,
+   "open_issues": 36,
+   "language": "Swift",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-29T01:31:27Z",
+   "created_at": "2025-06-21T21:09:30Z",
+   "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
+   "topics": [
+    "ane",
+    "asr",
+    "audio",
+    "automatic-speech-recognition",
+    "avfoundation",
+    "coreml",
+    "ios",
+    "macos",
+    "nvidia",
+    "parakeet",
+    "real-time",
+    "speaker-diarization",
+    "speaker-embedding",
+    "speaker-identification",
+    "speaker-recognition",
+    "speech-to-text",
+    "swift",
+    "vad",
+    "voice-activity-detection"
+   ],
+   "category": "Voice Agents & Realtime",
+   "momentum": 69,
+   "rank": 93
+  },
+  {
+   "name": "whisper-standalone-win",
+   "full_name": "Purfview/whisper-standalone-win",
+   "slug": "purfview-whisper-standalone-win",
+   "url": "https://github.com/Purfview/whisper-standalone-win",
+   "owner": "Purfview",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/69023953?v=4",
+   "stars": 3291,
+   "forks": 174,
+   "open_issues": 10,
+   "language": "",
+   "license": "",
+   "pushed_at": "2026-12-30T15:14:25Z",
+   "created_at": "2023-02-25T18:32:55Z",
+   "description": "Whisper & Faster-Whisper standalone executables for those who don't want to bother with Python.",
+   "topics": [
+    "asr",
+    "ctranslate2",
+    "diarization",
+    "faster-whisper",
+    "openai",
+    "speaker-diarization",
+    "speech-recognition",
+    "speech-to-text",
+    "subtitles",
+    "transcriber",
+    "uvr",
+    "vocal-extractor",
+    "whisper",
+    "whisper-faster",
+    "whisperx"
+   ],
+   "category": "Enhancement & Analysis",
+   "momentum": 69,
    "rank": 94
   },
   {
@@ -3258,12 +3258,12 @@
    "url": "https://github.com/ddalcu/mlx-serve",
    "owner": "ddalcu",
    "owner_avatar": "https://avatars.githubusercontent.com/u/869085?v=4",
-   "stars": 3062,
-   "forks": 347,
-   "open_issues": 118,
+   "stars": 3069,
+   "forks": 349,
+   "open_issues": 125,
    "language": "Zig",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-30T13:52:15Z",
+   "pushed_at": "2026-12-31T16:47:29Z",
    "created_at": "2026-02-17T01:55:20Z",
    "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
    "topics": [
@@ -3301,10 +3301,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/21003710?v=4",
    "stars": 2986,
    "forks": 820,
-   "open_issues": 354,
+   "open_issues": 353,
    "language": "Python",
    "license": "BSD-2-Clause",
-   "pushed_at": "2026-12-30T11:35:18Z",
+   "pushed_at": "2026-12-31T11:35:18Z",
    "created_at": "2017-05-05T00:38:05Z",
    "description": "Data manipulation and transformation for audio signal processing, powered by PyTorch",
    "topics": [
@@ -3352,12 +3352,12 @@
    "url": "https://github.com/sgl-project/sglang-omni",
    "owner": "sgl-project",
    "owner_avatar": "https://avatars.githubusercontent.com/u/147780389?v=4",
-   "stars": 2539,
-   "forks": 1086,
-   "open_issues": 1885,
+   "stars": 2552,
+   "forks": 1096,
+   "open_issues": 1776,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-30T17:06:27Z",
+   "pushed_at": "2026-12-31T17:20:22Z",
    "created_at": "2026-01-07T06:58:29Z",
    "description": "High Performance Serving Runtime For Interactive Super Intelligence System",
    "topics": [
@@ -3381,6 +3381,42 @@
    "category": "Speech-to-Text",
    "momentum": 68,
    "rank": 98
+  },
+  {
+   "name": "jonex",
+   "full_name": "yuezhiai/jonex",
+   "slug": "yuezhiai-jonex",
+   "url": "https://github.com/yuezhiai/jonex",
+   "owner": "yuezhiai",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/325877560?v=4",
+   "stars": 2413,
+   "forks": 395,
+   "open_issues": 36,
+   "language": "Python",
+   "license": "NOASSERTION",
+   "pushed_at": "2026-12-31T13:46:52Z",
+   "created_at": "2026-07-19T07:07:42Z",
+   "description": "All-in-One Multimodal Parsing Engine + Ontology-Powered, LLM Wiki-Driven AI-Ready Knowledge Engine",
+   "topics": [
+    "agent",
+    "agent-context",
+    "agent-skills",
+    "ai-context",
+    "asr",
+    "enterprise-context",
+    "fde",
+    "graph-rag",
+    "knowlege-base",
+    "knowlege-graph",
+    "llm-wiki",
+    "okf",
+    "ontology",
+    "rag",
+    "video"
+   ],
+   "category": "Voice Agents & Realtime",
+   "momentum": 68,
+   "rank": 99
   },
   {
    "name": "video-watermark-remover",
@@ -3421,45 +3457,6 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 68,
-   "rank": 99
-  },
-  {
-   "name": "huiyi",
-   "full_name": "LingyiChen-AI/huiyi",
-   "slug": "lingyichen-ai-huiyi",
-   "url": "https://github.com/LingyiChen-AI/huiyi",
-   "owner": "LingyiChen-AI",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/44161003?v=4",
-   "stars": 480,
-   "forks": 74,
-   "open_issues": 2,
-   "language": "C#",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-30T11:38:55Z",
-   "created_at": "2026-11-04T08:39:45Z",
-   "description": "HuiYi (会译) — Free open-source offline AI meeting assistant for macOS, Windows & Android. Driver-free capture, live bilingual captions, speaker diarization, AI notes & Q&A, speak-back interpreting & free E2EE sync.",
-   "topics": [
-    "ai-meeting-assistant",
-    "android",
-    "avalonia",
-    "e2ee",
-    "live-translation",
-    "macos",
-    "meeting-notes",
-    "offline-ai",
-    "open-source",
-    "real-time-captions",
-    "self-hosted",
-    "sensevoice",
-    "sherpa-onnx",
-    "simultaneous-interpretation",
-    "speaker-diarization",
-    "speech-to-text",
-    "whisper",
-    "windows"
-   ],
-   "category": "Toolkits & Frameworks",
-   "momentum": 68,
    "rank": 100
   },
   {
@@ -3469,7 +3466,7 @@
    "url": "https://github.com/moonshine-ai/moonshine",
    "owner": "moonshine-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/98664891?v=4",
-   "stars": 11801,
+   "stars": 11807,
    "forks": 685,
    "open_issues": 41,
    "language": "C++",
@@ -3533,9 +3530,9 @@
    "url": "https://github.com/dsd2077/CyberVerse",
    "owner": "dsd2077",
    "owner_avatar": "https://avatars.githubusercontent.com/u/60881537?v=4",
-   "stars": 2195,
-   "forks": 431,
-   "open_issues": 13,
+   "stars": 2198,
+   "forks": 433,
+   "open_issues": 15,
    "language": "Python",
    "license": "GPL-3.0",
    "pushed_at": "2026-12-27T04:44:41Z",
@@ -3566,8 +3563,8 @@
    "url": "https://github.com/Aratako/Irodori-TTS",
    "owner": "Aratako",
    "owner_avatar": "https://avatars.githubusercontent.com/u/127325395?v=4",
-   "stars": 2110,
-   "forks": 224,
+   "stars": 2131,
+   "forks": 225,
    "open_issues": 26,
    "language": "Python",
    "license": "MIT",
@@ -3594,12 +3591,12 @@
    "url": "https://github.com/tuya/TuyaOpen",
    "owner": "tuya",
    "owner_avatar": "https://avatars.githubusercontent.com/u/73523937?v=4",
-   "stars": 2005,
+   "stars": 2011,
    "forks": 331,
-   "open_issues": 62,
+   "open_issues": 61,
    "language": "C",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-30T10:29:22Z",
+   "pushed_at": "2026-12-31T06:18:03Z",
    "created_at": "2023-12-25T03:45:10Z",
    "description": "Next-gen AI+IoT framework for T2/T3/T5AI/ESP32/and more – Fast IoT and AI Agent hardware integration",
    "topics": [
@@ -3630,12 +3627,12 @@
    "url": "https://github.com/gufo-org/gufo",
    "owner": "gufo-org",
    "owner_avatar": "https://avatars.githubusercontent.com/u/321568926?v=4",
-   "stars": 1894,
-   "forks": 341,
-   "open_issues": 51,
+   "stars": 1916,
+   "forks": 346,
+   "open_issues": 56,
    "language": "C++",
    "license": "MIT",
-   "pushed_at": "2026-12-30T16:55:50Z",
+   "pushed_at": "2026-12-31T13:38:42Z",
    "created_at": "2026-08-11T17:49:45Z",
    "description": "The open-source AI engine for AMD Ryzen AI: Strix Halo, Gorgon Halo, Strix Point and Gorgon Point, 32 to 192 GiB. Text, embedding, speech, image, video and music models in one binary, with OpenAI-compatible APIs, caching for coding agents and model extensions. Linux and Windows.",
    "topics": [
@@ -3654,18 +3651,45 @@
    "rank": 106
   },
   {
+   "name": "Genie-TTS",
+   "full_name": "High-Logic/Genie-TTS",
+   "slug": "high-logic-genie-tts",
+   "url": "https://github.com/High-Logic/Genie-TTS",
+   "owner": "High-Logic",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/69069943?v=4",
+   "stars": 1868,
+   "forks": 126,
+   "open_issues": 35,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-12-30T19:43:46Z",
+   "created_at": "2025-08-25T11:30:09Z",
+   "description": "GPT-SoVITS ONNX Inference Engine & Model Converter",
+   "topics": [
+    "gpt-sovits",
+    "text-to-speech",
+    "tts",
+    "vits",
+    "voice-clone",
+    "voice-cloning"
+   ],
+   "category": "Toolkits & Frameworks",
+   "momentum": 67,
+   "rank": 107
+  },
+  {
    "name": "EchoMuse",
    "full_name": "wilbowes/EchoMuse",
    "slug": "wilbowes-echomuse",
    "url": "https://github.com/wilbowes/EchoMuse",
    "owner": "wilbowes",
    "owner_avatar": "https://avatars.githubusercontent.com/u/31494036?v=4",
-   "stars": 1788,
-   "forks": 161,
-   "open_issues": 140,
+   "stars": 1799,
+   "forks": 163,
+   "open_issues": 142,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-30T11:42:37Z",
+   "pushed_at": "2026-12-31T06:12:10Z",
    "created_at": "2026-05-01T09:49:22Z",
    "description": "A local voice assistant for Home Assistant on old Amazon Echoes, with no Amazon software left on them: our own Linux userspace (emOS), our own audio pipeline, and a wake word that runs on the Echo, so nothing is sent until you say it.",
    "topics": [
@@ -3688,7 +3712,7 @@
    ],
    "category": "Voice Agents & Realtime",
    "momentum": 67,
-   "rank": 107
+   "rank": 108
   },
   {
    "name": "amical",
@@ -3697,9 +3721,9 @@
    "url": "https://github.com/amicalhq/amical",
    "owner": "amicalhq",
    "owner_avatar": "https://avatars.githubusercontent.com/u/89311697?v=4",
-   "stars": 1765,
+   "stars": 1766,
    "forks": 152,
-   "open_issues": 43,
+   "open_issues": 44,
    "language": "TypeScript",
    "license": "MIT",
    "pushed_at": "2026-12-30T10:53:10Z",
@@ -3729,114 +3753,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 67,
-   "rank": 108
-  },
-  {
-   "name": "dsnote",
-   "full_name": "mkiol/dsnote",
-   "slug": "mkiol-dsnote",
-   "url": "https://github.com/mkiol/dsnote",
-   "owner": "mkiol",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/1420902?v=4",
-   "stars": 1750,
-   "forks": 79,
-   "open_issues": 141,
-   "language": "C++",
-   "license": "MPL-2.0",
-   "pushed_at": "2026-12-29T18:38:18Z",
-   "created_at": "2021-10-07T16:54:26Z",
-   "description": "Speech Note Linux app. Note taking, reading and translating with offline Speech to Text, Text to Speech and Machine translation.",
-   "topics": [
-    "asr",
-    "flatpak-applications",
-    "linux-desktop",
-    "machine-translation",
-    "nmt",
-    "offline",
-    "sailfishos",
-    "speech-recognition",
-    "speech-synthesis",
-    "speech-to-text",
-    "stt",
-    "text-to-speech",
-    "translation",
-    "translator",
-    "tts"
-   ],
-   "category": "Speech-to-Text",
-   "momentum": 67,
    "rank": 109
-  },
-  {
-   "name": "MOSS-TTS-Nano",
-   "full_name": "OpenMOSS/MOSS-TTS-Nano",
-   "slug": "openmoss-moss-tts-nano",
-   "url": "https://github.com/OpenMOSS/MOSS-TTS-Nano",
-   "owner": "OpenMOSS",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/156300419?v=4",
-   "stars": 4836,
-   "forks": 591,
-   "open_issues": 34,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-11-28T05:48:08Z",
-   "created_at": "2026-04-10T16:25:07Z",
-   "description": "A 100M-parameter multilingual TTS model for real-time CPU inference, voice cloning, and 48 kHz stereo generation",
-   "topics": [
-    "audio-tokenizer",
-    "chinese",
-    "cpu-inference",
-    "english",
-    "multi-modality",
-    "multilingual",
-    "onnx",
-    "realtime",
-    "speech-synthesis",
-    "streaming-audio",
-    "text-to-speech",
-    "tts",
-    "voice-clone",
-    "voice-cloning"
-   ],
-   "category": "Voice Cloning & Conversion",
-   "momentum": 66,
-   "rank": 110
-  },
-  {
-   "name": "jonex",
-   "full_name": "yuezhiai/jonex",
-   "slug": "yuezhiai-jonex",
-   "url": "https://github.com/yuezhiai/jonex",
-   "owner": "yuezhiai",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/325877560?v=4",
-   "stars": 2388,
-   "forks": 394,
-   "open_issues": 36,
-   "language": "Python",
-   "license": "NOASSERTION",
-   "pushed_at": "2026-12-17T12:02:20Z",
-   "created_at": "2026-07-19T07:07:42Z",
-   "description": "All-in-One Multimodal Parsing Engine + Ontology-Powered, LLM Wiki-Driven AI-Ready Knowledge Engine",
-   "topics": [
-    "agent",
-    "agent-context",
-    "agent-skills",
-    "ai-context",
-    "asr",
-    "enterprise-context",
-    "fde",
-    "graph-rag",
-    "knowlege-base",
-    "knowlege-graph",
-    "llm-wiki",
-    "okf",
-    "ontology",
-    "rag",
-    "video"
-   ],
-   "category": "Voice Agents & Realtime",
-   "momentum": 66,
-   "rank": 111
   },
   {
    "name": "ha-integration",
@@ -3845,12 +3762,12 @@
    "url": "https://github.com/panel-assistant/ha-integration",
    "owner": "panel-assistant",
    "owner_avatar": "https://avatars.githubusercontent.com/u/326196537?v=4",
-   "stars": 1687,
-   "forks": 68,
+   "stars": 1762,
+   "forks": 75,
    "open_issues": 10,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-29T22:32:01Z",
+   "pushed_at": "2026-12-31T13:32:16Z",
    "created_at": "2026-09-02T08:10:56Z",
    "description": "Home Assistant integration that turns Android wall panels into fast dashboards with hands-free Assist voice control. It installs the panel app and keeps it up to date, and gives you each panel's screen, sensors, buttons, relays and LEDs as entities. Free, open source and local.",
    "topics": [
@@ -3874,6 +3791,81 @@
     "wall-panel"
    ],
    "category": "Speech-to-Text",
+   "momentum": 67,
+   "rank": 110
+  },
+  {
+   "name": "huiyi",
+   "full_name": "LingyiChen-AI/huiyi",
+   "slug": "lingyichen-ai-huiyi",
+   "url": "https://github.com/LingyiChen-AI/huiyi",
+   "owner": "LingyiChen-AI",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/44161003?v=4",
+   "stars": 484,
+   "forks": 76,
+   "open_issues": 1,
+   "language": "C#",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-31T11:02:24Z",
+   "created_at": "2026-11-04T08:39:45Z",
+   "description": "HuiYi (会译) — Free open-source offline AI meeting assistant for macOS, Windows & Android. Driver-free capture, live bilingual captions, speaker diarization, AI notes & Q&A, speak-back interpreting & free E2EE sync.",
+   "topics": [
+    "ai-meeting-assistant",
+    "android",
+    "avalonia",
+    "e2ee",
+    "live-translation",
+    "macos",
+    "meeting-notes",
+    "offline-ai",
+    "open-source",
+    "real-time-captions",
+    "self-hosted",
+    "sensevoice",
+    "sherpa-onnx",
+    "simultaneous-interpretation",
+    "speaker-diarization",
+    "speech-to-text",
+    "whisper",
+    "windows"
+   ],
+   "category": "Toolkits & Frameworks",
+   "momentum": 67,
+   "rank": 111
+  },
+  {
+   "name": "dsnote",
+   "full_name": "mkiol/dsnote",
+   "slug": "mkiol-dsnote",
+   "url": "https://github.com/mkiol/dsnote",
+   "owner": "mkiol",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/1420902?v=4",
+   "stars": 1752,
+   "forks": 79,
+   "open_issues": 142,
+   "language": "C++",
+   "license": "MPL-2.0",
+   "pushed_at": "2026-12-29T18:38:18Z",
+   "created_at": "2021-10-07T16:54:26Z",
+   "description": "Speech Note Linux app. Note taking, reading and translating with offline Speech to Text, Text to Speech and Machine translation.",
+   "topics": [
+    "asr",
+    "flatpak-applications",
+    "linux-desktop",
+    "machine-translation",
+    "nmt",
+    "offline",
+    "sailfishos",
+    "speech-recognition",
+    "speech-synthesis",
+    "speech-to-text",
+    "stt",
+    "text-to-speech",
+    "translation",
+    "translator",
+    "tts"
+   ],
+   "category": "Speech-to-Text",
    "momentum": 66,
    "rank": 112
   },
@@ -3886,10 +3878,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/167062371?v=4",
    "stars": 1655,
    "forks": 171,
-   "open_issues": 7,
+   "open_issues": 4,
    "language": "C",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-30T16:08:34Z",
+   "pushed_at": "2026-12-31T16:13:30Z",
    "created_at": "2025-12-15T01:46:48Z",
    "description": "Fun-ASR speech recognition models, with native Hugging Face Transformers support for Fun-ASR-Nano and separate FunASR, vLLM and llama.cpp deployment paths.",
    "topics": [
@@ -3925,9 +3917,9 @@
    "url": "https://github.com/DicioTeam/dicio-android",
    "owner": "DicioTeam",
    "owner_avatar": "https://avatars.githubusercontent.com/u/278598733?v=4",
-   "stars": 1619,
-   "forks": 235,
-   "open_issues": 164,
+   "stars": 1621,
+   "forks": 237,
+   "open_issues": 166,
    "language": "Kotlin",
    "license": "GPL-3.0",
    "pushed_at": "2026-12-28T18:26:37Z",
@@ -3956,9 +3948,9 @@
    "url": "https://github.com/openai/whisper",
    "owner": "openai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
-   "stars": 116986,
-   "forks": 14224,
-   "open_issues": 244,
+   "stars": 117127,
+   "forks": 14258,
+   "open_issues": 248,
    "language": "Python",
    "license": "MIT",
    "pushed_at": "2026-08-31T17:19:19Z",
@@ -3970,15 +3962,50 @@
    "rank": 115
   },
   {
+   "name": "MOSS-TTS-Nano",
+   "full_name": "OpenMOSS/MOSS-TTS-Nano",
+   "slug": "openmoss-moss-tts-nano",
+   "url": "https://github.com/OpenMOSS/MOSS-TTS-Nano",
+   "owner": "OpenMOSS",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/156300419?v=4",
+   "stars": 4836,
+   "forks": 591,
+   "open_issues": 34,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-11-28T05:48:08Z",
+   "created_at": "2026-04-10T16:25:07Z",
+   "description": "A 100M-parameter multilingual TTS model for real-time CPU inference, voice cloning, and 48 kHz stereo generation",
+   "topics": [
+    "audio-tokenizer",
+    "chinese",
+    "cpu-inference",
+    "english",
+    "multi-modality",
+    "multilingual",
+    "onnx",
+    "realtime",
+    "speech-synthesis",
+    "streaming-audio",
+    "text-to-speech",
+    "tts",
+    "voice-clone",
+    "voice-cloning"
+   ],
+   "category": "Voice Cloning & Conversion",
+   "momentum": 65,
+   "rank": 116
+  },
+  {
    "name": "heard",
    "full_name": "heardlabs/heard",
    "slug": "heardlabs-heard",
    "url": "https://github.com/heardlabs/heard",
    "owner": "heardlabs",
    "owner_avatar": "https://avatars.githubusercontent.com/u/279372782?v=4",
-   "stars": 2266,
+   "stars": 2246,
    "forks": 41,
-   "open_issues": 12,
+   "open_issues": 11,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-13T15:48:37Z",
@@ -4008,7 +4035,7 @@
    ],
    "category": "Voice Agents & Realtime",
    "momentum": 65,
-   "rank": 116
+   "rank": 117
   },
   {
    "name": "Transub-Player",
@@ -4017,8 +4044,8 @@
    "url": "https://github.com/dlsandy/Transub-Player",
    "owner": "dlsandy",
    "owner_avatar": "https://avatars.githubusercontent.com/u/10112124?v=4",
-   "stars": 2019,
-   "forks": 165,
+   "stars": 2026,
+   "forks": 166,
    "open_issues": 2,
    "language": "C#",
    "license": "",
@@ -4036,7 +4063,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 65,
-   "rank": 117
+   "rank": 118
   },
   {
    "name": "esp-sr",
@@ -4045,7 +4072,7 @@
    "url": "https://github.com/espressif/esp-sr",
    "owner": "espressif",
    "owner_avatar": "https://avatars.githubusercontent.com/u/9460735?v=4",
-   "stars": 1638,
+   "stars": 1640,
    "forks": 243,
    "open_issues": 69,
    "language": "C",
@@ -4056,7 +4083,46 @@
    "topics": [],
    "category": "Speech-to-Text",
    "momentum": 65,
-   "rank": 118
+   "rank": 119
+  },
+  {
+   "name": "fullstack-agent",
+   "full_name": "jaredrhod/fullstack-agent",
+   "slug": "jaredrhod-fullstack-agent",
+   "url": "https://github.com/jaredrhod/fullstack-agent",
+   "owner": "jaredrhod",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/271634304?v=4",
+   "stars": 1322,
+   "forks": 427,
+   "open_issues": 0,
+   "language": "Shell",
+   "license": "AGPL-3.0",
+   "pushed_at": "2026-12-31T02:31:34Z",
+   "created_at": "2026-08-17T04:00:03Z",
+   "description": "Give your AI a full stack: memory, voice, face, and hands. This is the \"I want an AI agent\" shortcut. It sets up the entire jaredrhod stack for you with an installation wizard. Select which pieces you want or do it all!",
+   "topics": [
+    "agent-memory",
+    "ai",
+    "ai-agents",
+    "ai-assistant",
+    "ai-memory",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "hand-tracking",
+    "jarvis",
+    "llm",
+    "local-first",
+    "obsidian",
+    "second-brain",
+    "speech-recognition",
+    "text-to-speech",
+    "visualizer",
+    "voice-assistant"
+   ],
+   "category": "Voice Agents & Realtime",
+   "momentum": 65,
+   "rank": 120
   },
   {
    "name": "speech-swift",
@@ -4065,9 +4131,9 @@
    "url": "https://github.com/soniqo/speech-swift",
    "owner": "soniqo",
    "owner_avatar": "https://avatars.githubusercontent.com/u/266238383?v=4",
-   "stars": 1318,
+   "stars": 1319,
    "forks": 201,
-   "open_issues": 7,
+   "open_issues": 8,
    "language": "Swift",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-30T13:43:05Z",
@@ -4093,7 +4159,7 @@
    ],
    "category": "Toolkits & Frameworks",
    "momentum": 65,
-   "rank": 119
+   "rank": 121
   },
   {
    "name": "AVA-AI-Voice-Agent-for-Asterisk",
@@ -4107,13 +4173,13 @@
    "open_issues": 29,
    "language": "Python",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-30T06:48:05Z",
+   "pushed_at": "2026-12-31T03:51:15Z",
    "created_at": "2025-09-05T23:07:40Z",
    "description": "An open-source AI Voice Agent that integrates with Asterisk/FreePBX using Audiosocket/RTP/Websocket technology         https://demo.agent6789.com",
    "topics": [],
    "category": "Voice Agents & Realtime",
    "momentum": 65,
-   "rank": 120
+   "rank": 122
   },
   {
    "name": "whisper-asr-webservice",
@@ -4122,7 +4188,7 @@
    "url": "https://github.com/ahmetoner/whisper-asr-webservice",
    "owner": "ahmetoner",
    "owner_avatar": "https://avatars.githubusercontent.com/u/3612657?v=4",
-   "stars": 3378,
+   "stars": 3379,
    "forks": 581,
    "open_issues": 39,
    "language": "Python",
@@ -4141,7 +4207,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 64,
-   "rank": 121
+   "rank": 123
   },
   {
    "name": "transcribe.cpp",
@@ -4150,9 +4216,9 @@
    "url": "https://github.com/handy-computer/transcribe.cpp",
    "owner": "handy-computer",
    "owner_avatar": "https://avatars.githubusercontent.com/u/254852949?v=4",
-   "stars": 2380,
-   "forks": 230,
-   "open_issues": 108,
+   "stars": 2382,
+   "forks": 231,
+   "open_issues": 110,
    "language": "C++",
    "license": "MIT",
    "pushed_at": "2026-12-07T14:12:47Z",
@@ -4166,7 +4232,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 64,
-   "rank": 122
+   "rank": 124
   },
   {
    "name": "ten-vad",
@@ -4175,7 +4241,7 @@
    "url": "https://github.com/TEN-framework/ten-vad",
    "owner": "TEN-framework",
    "owner_avatar": "https://avatars.githubusercontent.com/u/113095513?v=4",
-   "stars": 2346,
+   "stars": 2345,
    "forks": 187,
    "open_issues": 15,
    "language": "C",
@@ -4199,7 +4265,7 @@
    ],
    "category": "Voice Agents & Realtime",
    "momentum": 64,
-   "rank": 123
+   "rank": 125
   },
   {
    "name": "explainroo",
@@ -4208,7 +4274,7 @@
    "url": "https://github.com/vincentsch/explainroo",
    "owner": "vincentsch",
    "owner_avatar": "https://avatars.githubusercontent.com/u/3351844?v=4",
-   "stars": 1769,
+   "stars": 1775,
    "forks": 201,
    "open_issues": 12,
    "language": "JavaScript",
@@ -4233,29 +4299,7 @@
    ],
    "category": "Voice Agents & Realtime",
    "momentum": 64,
-   "rank": 124
-  },
-  {
-   "name": "agent-starter-react",
-   "full_name": "livekit-examples/agent-starter-react",
-   "slug": "livekit-examples-agent-starter-react",
-   "url": "https://github.com/livekit-examples/agent-starter-react",
-   "owner": "livekit-examples",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/123608324?v=4",
-   "stars": 981,
-   "forks": 467,
-   "open_issues": 32,
-   "language": "TypeScript",
-   "license": "MIT",
-   "pushed_at": "2026-12-27T20:49:25Z",
-   "created_at": "2024-09-11T14:06:32Z",
-   "description": "A complete voice AI frontend app for LiveKit Agents with Next.js",
-   "topics": [
-    "sandbox"
-   ],
-   "category": "Voice Agents & Realtime",
-   "momentum": 64,
-   "rank": 125
+   "rank": 126
   },
   {
    "name": "CloneTTS",
@@ -4264,12 +4308,12 @@
    "url": "https://github.com/sipeter/CloneTTS",
    "owner": "sipeter",
    "owner_avatar": "https://avatars.githubusercontent.com/u/8326141?v=4",
-   "stars": 980,
+   "stars": 983,
    "forks": 33,
    "open_issues": 0,
    "language": "",
    "license": "",
-   "pushed_at": "2026-12-28T11:28:59Z",
+   "pushed_at": "2026-12-31T11:28:31Z",
    "created_at": "2026-03-21T00:01:04Z",
    "description": "A lightweight, offline Android Text-to-Speech (TTS) engine enabling seamless system-wide voice cloning and high-fidelity text reading. / 运行在安卓本地的轻量级文字转语音 (TTS) 引擎，支持离线发音人提取、零门槛音色克隆与双擎系统级全局听书。",
    "topics": [
@@ -4282,7 +4326,29 @@
    ],
    "category": "Voice Cloning & Conversion",
    "momentum": 64,
-   "rank": 126
+   "rank": 127
+  },
+  {
+   "name": "agent-starter-react",
+   "full_name": "livekit-examples/agent-starter-react",
+   "slug": "livekit-examples-agent-starter-react",
+   "url": "https://github.com/livekit-examples/agent-starter-react",
+   "owner": "livekit-examples",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/123608324?v=4",
+   "stars": 981,
+   "forks": 468,
+   "open_issues": 32,
+   "language": "TypeScript",
+   "license": "MIT",
+   "pushed_at": "2026-12-31T14:38:55Z",
+   "created_at": "2024-09-11T14:06:32Z",
+   "description": "A complete voice AI frontend app for LiveKit Agents with Next.js",
+   "topics": [
+    "sandbox"
+   ],
+   "category": "Voice Agents & Realtime",
+   "momentum": 64,
+   "rank": 128
   },
   {
    "name": "index-tts",
@@ -4291,8 +4357,8 @@
    "url": "https://github.com/index-tts/index-tts",
    "owner": "index-tts",
    "owner_avatar": "https://avatars.githubusercontent.com/u/196291161?v=4",
-   "stars": 25749,
-   "forks": 2988,
+   "stars": 25776,
+   "forks": 2990,
    "open_issues": 429,
    "language": "Python",
    "license": "NOASSERTION",
@@ -4310,7 +4376,7 @@
    ],
    "category": "Text-to-Speech",
    "momentum": 63,
-   "rank": 127
+   "rank": 129
   },
   {
    "name": "flycut-caption",
@@ -4319,7 +4385,7 @@
    "url": "https://github.com/x007xyz/flycut-caption",
    "owner": "x007xyz",
    "owner_avatar": "https://avatars.githubusercontent.com/u/13807549?v=4",
-   "stars": 1790,
+   "stars": 1789,
    "forks": 237,
    "open_issues": 2,
    "language": "TypeScript",
@@ -4330,7 +4396,60 @@
    "topics": [],
    "category": "Speech-to-Text",
    "momentum": 63,
-   "rank": 128
+   "rank": 130
+  },
+  {
+   "name": "annyang",
+   "full_name": "TalAter/annyang",
+   "slug": "talater-annyang",
+   "url": "https://github.com/TalAter/annyang",
+   "owner": "TalAter",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/926653?v=4",
+   "stars": 6812,
+   "forks": 1042,
+   "open_issues": 8,
+   "language": "TypeScript",
+   "license": "MIT",
+   "pushed_at": "2026-10-29T08:30:37Z",
+   "created_at": "2013-08-23T10:59:34Z",
+   "description": "💬 Speech recognition for your site",
+   "topics": [
+    "speech",
+    "speech-recognition",
+    "speech-to-text",
+    "voice"
+   ],
+   "category": "Speech-to-Text",
+   "momentum": 62,
+   "rank": 131
+  },
+  {
+   "name": "DeepFilterNet",
+   "full_name": "Rikorose/DeepFilterNet",
+   "slug": "rikorose-deepfilternet",
+   "url": "https://github.com/Rikorose/DeepFilterNet",
+   "owner": "Rikorose",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/16517898?v=4",
+   "stars": 5326,
+   "forks": 600,
+   "open_issues": 62,
+   "language": "Python",
+   "license": "NOASSERTION",
+   "pushed_at": "2026-11-06T06:21:50Z",
+   "created_at": "2021-10-10T17:32:57Z",
+   "description": "Noise supression using deep filtering",
+   "topics": [
+    "audio",
+    "deep-learning",
+    "noise-suppression",
+    "pytorch",
+    "rust",
+    "speech",
+    "speech-enhancement"
+   ],
+   "category": "Enhancement & Analysis",
+   "momentum": 62,
+   "rank": 132
   },
   {
    "name": "wespeaker",
@@ -4370,102 +4489,8 @@
     "xvector"
    ],
    "category": "Toolkits & Frameworks",
-   "momentum": 63,
-   "rank": 129
-  },
-  {
-   "name": "annyang",
-   "full_name": "TalAter/annyang",
-   "slug": "talater-annyang",
-   "url": "https://github.com/TalAter/annyang",
-   "owner": "TalAter",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/926653?v=4",
-   "stars": 6812,
-   "forks": 1042,
-   "open_issues": 8,
-   "language": "TypeScript",
-   "license": "MIT",
-   "pushed_at": "2026-10-29T08:30:37Z",
-   "created_at": "2013-08-23T10:59:34Z",
-   "description": "💬 Speech recognition for your site",
-   "topics": [
-    "speech",
-    "speech-recognition",
-    "speech-to-text",
-    "voice"
-   ],
-   "category": "Speech-to-Text",
    "momentum": 62,
-   "rank": 130
-  },
-  {
-   "name": "DeepFilterNet",
-   "full_name": "Rikorose/DeepFilterNet",
-   "slug": "rikorose-deepfilternet",
-   "url": "https://github.com/Rikorose/DeepFilterNet",
-   "owner": "Rikorose",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/16517898?v=4",
-   "stars": 5319,
-   "forks": 593,
-   "open_issues": 61,
-   "language": "Python",
-   "license": "NOASSERTION",
-   "pushed_at": "2026-11-06T06:21:50Z",
-   "created_at": "2021-10-10T17:32:57Z",
-   "description": "Noise supression using deep filtering",
-   "topics": [
-    "audio",
-    "deep-learning",
-    "noise-suppression",
-    "pytorch",
-    "rust",
-    "speech",
-    "speech-enhancement"
-   ],
-   "category": "Enhancement & Analysis",
-   "momentum": 62,
-   "rank": 131
-  },
-  {
-   "name": "voicechanger",
-   "full_name": "MiddleSupplier/voicechanger",
-   "slug": "middlesupplier-voicechanger",
-   "url": "https://github.com/MiddleSupplier/voicechanger",
-   "owner": "MiddleSupplier",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/292545668?v=4",
-   "stars": 582,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "HTML",
-   "license": "",
-   "pushed_at": "2026-12-30T09:59:06Z",
-   "created_at": "2026-06-10T18:08:29Z",
-   "description": "Voicechanger 2026 pre-configured environment for seamless desktop utility deployment.",
-   "topics": [
-    "aivoicechanger",
-    "developer-tools",
-    "fake-voice-setup",
-    "guide-voicechanger",
-    "install-voicechanger",
-    "open-source",
-    "python",
-    "rvc-fabric",
-    "rvc-realtime-voice-changer-cuda",
-    "setup-voicechanger",
-    "software-engineering",
-    "voice-conversion",
-    "voice-converter",
-    "voice-filters",
-    "voicechanger-guide",
-    "voicechanger-install",
-    "voicechanger-setup",
-    "voiceconversion",
-    "voicemod-ai",
-    "voicetrolling"
-   ],
-   "category": "Voice Cloning & Conversion",
-   "momentum": 62,
-   "rank": 132
+   "rank": 133
   },
   {
    "name": "omarchy-meeting-recorder",
@@ -4495,7 +4520,7 @@
    ],
    "category": "Enhancement & Analysis",
    "momentum": 62,
-   "rank": 133
+   "rank": 134
   },
   {
    "name": "aeneas",
@@ -4536,7 +4561,37 @@
    ],
    "category": "Enhancement & Analysis",
    "momentum": 61,
-   "rank": 134
+   "rank": 135
+  },
+  {
+   "name": "SpectralCluster",
+   "full_name": "wq2012/SpectralCluster",
+   "slug": "wq2012-spectralcluster",
+   "url": "https://github.com/wq2012/SpectralCluster",
+   "owner": "wq2012",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/3002724?v=4",
+   "stars": 560,
+   "forks": 76,
+   "open_issues": 2,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-31T00:27:31Z",
+   "created_at": "2019-01-18T18:05:48Z",
+   "description": "Python re-implementation of the (constrained) spectral clustering algorithms used in Google's speaker diarization papers.",
+   "topics": [
+    "auto-tune",
+    "clustering",
+    "constrained-clustering",
+    "machine-learning",
+    "python",
+    "speaker-diarization",
+    "spectral-clustering",
+    "unsupervised-clustering",
+    "unsupervised-learning"
+   ],
+   "category": "Enhancement & Analysis",
+   "momentum": 61,
+   "rank": 136
   },
   {
    "name": "MOSS-TTSD",
@@ -4566,8 +4621,8 @@
     "voice-cloning"
    ],
    "category": "Voice Cloning & Conversion",
-   "momentum": 61,
-   "rank": 135
+   "momentum": 60,
+   "rank": 137
   },
   {
    "name": "Ming-3.0-tts",
@@ -4576,8 +4631,8 @@
    "url": "https://github.com/inclusionAI/Ming-3.0-tts",
    "owner": "inclusionAI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/199075982?v=4",
-   "stars": 773,
-   "forks": 93,
+   "stars": 781,
+   "forks": 94,
    "open_issues": 24,
    "language": "Python",
    "license": "MIT",
@@ -4586,48 +4641,8 @@
    "description": "Ming-3.0-tts is an open-source TTS model family with 0.5B dense and 7.9B-A1.3B MoE variants, supporting multilingual speech, voice cloning, voice design, and natural-language control.",
    "topics": [],
    "category": "Voice Cloning & Conversion",
-   "momentum": 61,
-   "rank": 136
-  },
-  {
-   "name": "MioSub",
-   "full_name": "corvo007/MioSub",
-   "slug": "corvo007-miosub",
-   "url": "https://github.com/corvo007/MioSub",
-   "owner": "corvo007",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/67192165?v=4",
-   "stars": 853,
-   "forks": 59,
-   "open_issues": 5,
-   "language": "TypeScript",
-   "license": "AGPL-3.0",
-   "pushed_at": "2026-12-09T03:44:57Z",
-   "created_at": "2025-11-22T16:42:33Z",
-   "description": "一站式全自动字幕生成软件，下载、转录、翻译、压制全流程覆盖，无需人工介入 / One-stop automated subtitle generator. Handles downloading, transcription, translation, and hardcoding—zero human intervention required.",
-   "topics": [
-    "alignment",
-    "ass-subtitles",
-    "captions",
-    "diarization",
-    "ffmpeg",
-    "forced-alignment",
-    "gemini-api",
-    "gemini-subtitle-pro",
-    "i18n",
-    "speaker-diarization",
-    "speech-to-text",
-    "srt-subtitles",
-    "substation-alpha",
-    "subtitle-generator",
-    "subtitle-translation",
-    "subtitles",
-    "subtitles-generator",
-    "transcription",
-    "whisper"
-   ],
-   "category": "Enhancement & Analysis",
    "momentum": 60,
-   "rank": 137
+   "rank": 138
   },
   {
    "name": "izwi",
@@ -4668,7 +4683,7 @@
    ],
    "category": "Voice Cloning & Conversion",
    "momentum": 60,
-   "rank": 138
+   "rank": 139
   },
   {
    "name": "speaker-id",
@@ -4682,7 +4697,7 @@
    "open_issues": 1,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-25T00:45:40Z",
+   "pushed_at": "2026-12-31T00:47:05Z",
    "created_at": "2018-10-05T15:16:17Z",
    "description": "This repository contains audio samples and supplementary materials accompanying publications by the \"Speaker, Voice and Language\" team at Google.",
    "topics": [
@@ -4694,7 +4709,7 @@
    ],
    "category": "Enhancement & Analysis",
    "momentum": 60,
-   "rank": 139
+   "rank": 140
   },
   {
    "name": "jav-sub",
@@ -4703,12 +4718,12 @@
    "url": "https://github.com/jaykwok/jav-sub",
    "owner": "jaykwok",
    "owner_avatar": "https://avatars.githubusercontent.com/u/63325531?v=4",
-   "stars": 446,
-   "forks": 30,
-   "open_issues": 9,
+   "stars": 463,
+   "forks": 31,
+   "open_issues": 16,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-30T15:26:27Z",
+   "pushed_at": "2026-12-31T09:36:46Z",
    "created_at": "2026-05-03T05:28:37Z",
    "description": "为 JAV 日语视频一键生成中文、日文或双语 SRT 字幕。基于 GGML 运行 MOSS-Transcribe-Diarize 语音识别与说话人时间轴，内置 Hy-MT3-7B 本地翻译并支持 OpenAI 兼容 API、CLI 自动化与在线升级，支持 Windows + NVIDIA (CUDA 13 / 10系 Vulkan) / AMD (Vulkan) / Intel Arc (Vulkan) 独立显卡。",
    "topics": [
@@ -4730,7 +4745,7 @@
    ],
    "category": "Enhancement & Analysis",
    "momentum": 60,
-   "rank": 140
+   "rank": 141
   },
   {
    "name": "parakeet-rs",
@@ -4744,7 +4759,7 @@
    "open_issues": 4,
    "language": "Rust",
    "license": "MIT",
-   "pushed_at": "2026-12-30T16:41:38Z",
+   "pushed_at": "2026-12-31T10:54:10Z",
    "created_at": "2025-10-15T14:39:10Z",
    "description": "very fast speech-to-text, diarization, streaming (even in CPU) with NVIDIA Parakeet in Rust",
    "topics": [
@@ -4762,7 +4777,7 @@
    ],
    "category": "Enhancement & Analysis",
    "momentum": 60,
-   "rank": 141
+   "rank": 142
   },
   {
    "name": "dub-studio",
@@ -4771,12 +4786,12 @@
    "url": "https://github.com/timoncool/dub-studio",
    "owner": "timoncool",
    "owner_avatar": "https://avatars.githubusercontent.com/u/26026304?v=4",
-   "stars": 379,
-   "forks": 65,
-   "open_issues": 24,
+   "stars": 382,
+   "forks": 66,
+   "open_issues": 23,
    "language": "Rust",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-30T10:41:35Z",
+   "pushed_at": "2026-12-31T10:49:36Z",
    "created_at": "2026-06-21T19:50:59Z",
    "description": "Free offline AI video dubbing studio for Windows — voice cloning, translation, subtitles & on-screen-text localization. 100% local, one native .exe, zero Python.",
    "topics": [
@@ -4803,7 +4818,7 @@
    ],
    "category": "Voice Cloning & Conversion",
    "momentum": 60,
-   "rank": 142
+   "rank": 143
   },
   {
    "name": "silero-models",
@@ -4844,7 +4859,47 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 59,
-   "rank": 143
+   "rank": 144
+  },
+  {
+   "name": "MioSub",
+   "full_name": "corvo007/MioSub",
+   "slug": "corvo007-miosub",
+   "url": "https://github.com/corvo007/MioSub",
+   "owner": "corvo007",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/67192165?v=4",
+   "stars": 854,
+   "forks": 59,
+   "open_issues": 5,
+   "language": "TypeScript",
+   "license": "AGPL-3.0",
+   "pushed_at": "2026-12-09T03:44:57Z",
+   "created_at": "2025-11-22T16:42:33Z",
+   "description": "一站式全自动字幕生成软件，下载、转录、翻译、压制全流程覆盖，无需人工介入 / One-stop automated subtitle generator. Handles downloading, transcription, translation, and hardcoding—zero human intervention required.",
+   "topics": [
+    "alignment",
+    "ass-subtitles",
+    "captions",
+    "diarization",
+    "ffmpeg",
+    "forced-alignment",
+    "gemini-api",
+    "gemini-subtitle-pro",
+    "i18n",
+    "speaker-diarization",
+    "speech-to-text",
+    "srt-subtitles",
+    "substation-alpha",
+    "subtitle-generator",
+    "subtitle-translation",
+    "subtitles",
+    "subtitles-generator",
+    "transcription",
+    "whisper"
+   ],
+   "category": "Enhancement & Analysis",
+   "momentum": 59,
+   "rank": 145
   },
   {
    "name": "dla",
@@ -4872,27 +4927,37 @@
    ],
    "category": "Text-to-Speech",
    "momentum": 59,
-   "rank": 144
+   "rank": 146
   },
   {
-   "name": "Whisper",
-   "full_name": "Const-me/Whisper",
-   "slug": "const-me-whisper",
-   "url": "https://github.com/Const-me/Whisper",
-   "owner": "Const-me",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/925112?v=4",
-   "stars": 10719,
-   "forks": 980,
-   "open_issues": 173,
-   "language": "C++",
-   "license": "MPL-2.0",
-   "pushed_at": "2026-09-22T15:47:38Z",
-   "created_at": "2023-01-07T17:25:57Z",
-   "description": "High-performance GPGPU inference of OpenAI's Whisper automatic speech recognition (ASR) model",
-   "topics": [],
-   "category": "Speech-to-Text",
-   "momentum": 58,
-   "rank": 145
+   "name": "Speech-to-Text-Russian",
+   "full_name": "SergeyShk/Speech-to-Text-Russian",
+   "slug": "sergeyshk-speech-to-text-russian",
+   "url": "https://github.com/SergeyShk/Speech-to-Text-Russian",
+   "owner": "SergeyShk",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/10076495?v=4",
+   "stars": 356,
+   "forks": 57,
+   "open_issues": 1,
+   "language": "Jupyter Notebook",
+   "license": "MIT",
+   "pushed_at": "2026-12-31T00:47:09Z",
+   "created_at": "2019-09-14T05:22:44Z",
+   "description": "Распознавание русской речи: библиотека Python, CLI stt-ru, веб-интерфейс с REST API и Docker-образ на модели GigaAM-v3.",
+   "topics": [
+    "asr",
+    "gigaam",
+    "onnx",
+    "russian-specific",
+    "speaker-diarization",
+    "speech-recognition",
+    "speech-to-text",
+    "subtitles",
+    "transcription"
+   ],
+   "category": "Enhancement & Analysis",
+   "momentum": 59,
+   "rank": 147
   },
   {
    "name": "lingvo",
@@ -4930,7 +4995,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 58,
-   "rank": 146
+   "rank": 148
   },
   {
    "name": "sherpa-ncnn",
@@ -4939,7 +5004,7 @@
    "url": "https://github.com/k2-fsa/sherpa-ncnn",
    "owner": "k2-fsa",
    "owner_avatar": "https://avatars.githubusercontent.com/u/71431748?v=4",
-   "stars": 1811,
+   "stars": 1810,
    "forks": 222,
    "open_issues": 75,
    "language": "C++",
@@ -4961,7 +5026,7 @@
    ],
    "category": "Toolkits & Frameworks",
    "momentum": 58,
-   "rank": 147
+   "rank": 149
   },
   {
    "name": "amica",
@@ -4971,7 +5036,7 @@
    "owner": "semperai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/127083887?v=4",
    "stars": 1643,
-   "forks": 286,
+   "forks": 287,
    "open_issues": 24,
    "language": "TypeScript",
    "license": "MIT",
@@ -4988,7 +5053,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 58,
-   "rank": 148
+   "rank": 150
   },
   {
    "name": "unified-audio",
@@ -5017,7 +5082,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 58,
-   "rank": 149
+   "rank": 151
   },
   {
    "name": "humla",
@@ -5028,7 +5093,7 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/6598620?v=4",
    "stars": 384,
    "forks": 54,
-   "open_issues": 13,
+   "open_issues": 14,
    "language": "Rust",
    "license": "MIT",
    "pushed_at": "2026-12-23T19:13:10Z",
@@ -5058,7 +5123,27 @@
    ],
    "category": "Enhancement & Analysis",
    "momentum": 58,
-   "rank": 150
+   "rank": 152
+  },
+  {
+   "name": "Whisper",
+   "full_name": "Const-me/Whisper",
+   "slug": "const-me-whisper",
+   "url": "https://github.com/Const-me/Whisper",
+   "owner": "Const-me",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/925112?v=4",
+   "stars": 10720,
+   "forks": 980,
+   "open_issues": 173,
+   "language": "C++",
+   "license": "MPL-2.0",
+   "pushed_at": "2026-09-22T15:47:38Z",
+   "created_at": "2023-01-07T17:25:57Z",
+   "description": "High-performance GPGPU inference of OpenAI's Whisper automatic speech recognition (ASR) model",
+   "topics": [],
+   "category": "Speech-to-Text",
+   "momentum": 57,
+   "rank": 153
   },
   {
    "name": "pocketsphinx",
@@ -5082,7 +5167,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 57,
-   "rank": 151
+   "rank": 154
   },
   {
    "name": "obs-localvocal",
@@ -5091,7 +5176,7 @@
    "url": "https://github.com/royshil/obs-localvocal",
    "owner": "royshil",
    "owner_avatar": "https://avatars.githubusercontent.com/u/441170?v=4",
-   "stars": 1708,
+   "stars": 1709,
    "forks": 136,
    "open_issues": 64,
    "language": "C++",
@@ -5120,7 +5205,7 @@
    ],
    "category": "Voice Agents & Realtime",
    "momentum": 57,
-   "rank": 152
+   "rank": 155
   },
   {
    "name": "supertonic",
@@ -5130,7 +5215,7 @@
    "owner": "supertone-oss-archive",
    "owner_avatar": "https://avatars.githubusercontent.com/u/326811453?v=4",
    "stars": 13752,
-   "forks": 1613,
+   "forks": 1615,
    "open_issues": 131,
    "language": "Swift",
    "license": "MIT",
@@ -5161,7 +5246,7 @@
    ],
    "category": "Text-to-Speech",
    "momentum": 56,
-   "rank": 153
+   "rank": 156
   },
   {
    "name": "MOSS-Transcribe-Diarize",
@@ -5170,9 +5255,9 @@
    "url": "https://github.com/OpenMOSS/MOSS-Transcribe-Diarize",
    "owner": "OpenMOSS",
    "owner_avatar": "https://avatars.githubusercontent.com/u/156300419?v=4",
-   "stars": 2388,
-   "forks": 146,
-   "open_issues": 37,
+   "stars": 2389,
+   "forks": 147,
+   "open_issues": 38,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-10-21T15:58:22Z",
@@ -5189,64 +5274,7 @@
    ],
    "category": "Enhancement & Analysis",
    "momentum": 56,
-   "rank": 154
-  },
-  {
-   "name": "Genie-TTS",
-   "full_name": "High-Logic/Genie-TTS",
-   "slug": "high-logic-genie-tts",
-   "url": "https://github.com/High-Logic/Genie-TTS",
-   "owner": "High-Logic",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/69069943?v=4",
-   "stars": 1867,
-   "forks": 126,
-   "open_issues": 36,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-11-01T09:58:16Z",
-   "created_at": "2025-08-25T11:30:09Z",
-   "description": "GPT-SoVITS ONNX Inference Engine & Model Converter",
-   "topics": [
-    "gpt-sovits",
-    "text-to-speech",
-    "tts",
-    "vits",
-    "voice-clone",
-    "voice-cloning"
-   ],
-   "category": "Toolkits & Frameworks",
-   "momentum": 56,
-   "rank": 155
-  },
-  {
-   "name": "Speech-to-Text-Russian",
-   "full_name": "SergeyShk/Speech-to-Text-Russian",
-   "slug": "sergeyshk-speech-to-text-russian",
-   "url": "https://github.com/SergeyShk/Speech-to-Text-Russian",
-   "owner": "SergeyShk",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/10076495?v=4",
-   "stars": 356,
-   "forks": 57,
-   "open_issues": 6,
-   "language": "Jupyter Notebook",
-   "license": "MIT",
-   "pushed_at": "2026-12-07T00:04:22Z",
-   "created_at": "2019-09-14T05:22:44Z",
-   "description": "Распознавание русской речи: библиотека Python, CLI stt-ru, веб-интерфейс с REST API и Docker-образ на модели GigaAM-v3.",
-   "topics": [
-    "asr",
-    "gigaam",
-    "onnx",
-    "russian-specific",
-    "speaker-diarization",
-    "speech-recognition",
-    "speech-to-text",
-    "subtitles",
-    "transcription"
-   ],
-   "category": "Enhancement & Analysis",
-   "momentum": 55,
-   "rank": 156
+   "rank": 157
   },
   {
    "name": "Patter",
@@ -5255,7 +5283,7 @@
    "url": "https://github.com/PatterAI/Patter",
    "owner": "PatterAI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/274219050?v=4",
-   "stars": 1105,
+   "stars": 1106,
    "forks": 134,
    "open_issues": 17,
    "language": "Python",
@@ -5287,7 +5315,7 @@
    ],
    "category": "Toolkits & Frameworks",
    "momentum": 54,
-   "rank": 157
+   "rank": 158
   },
   {
    "name": "EmotiVoice",
@@ -5297,7 +5325,7 @@
    "owner": "netease-youdao",
    "owner_avatar": "https://avatars.githubusercontent.com/u/3909232?v=4",
    "stars": 8550,
-   "forks": 759,
+   "forks": 760,
    "open_issues": 137,
    "language": "Python",
    "license": "Apache-2.0",
@@ -5321,7 +5349,7 @@
    ],
    "category": "Enhancement & Analysis",
    "momentum": 53,
-   "rank": 158
+   "rank": 159
   },
   {
    "name": "SwitchAI",
@@ -5330,9 +5358,9 @@
    "url": "https://github.com/WSTxda/SwitchAI",
    "owner": "WSTxda",
    "owner_avatar": "https://avatars.githubusercontent.com/u/37253994?v=4",
-   "stars": 1502,
-   "forks": 74,
-   "open_issues": 10,
+   "stars": 1503,
+   "forks": 75,
+   "open_issues": 12,
    "language": "Kotlin",
    "license": "GPL-3.0",
    "pushed_at": "2026-10-17T02:46:16Z",
@@ -5360,7 +5388,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 53,
-   "rank": 159
+   "rank": 160
   },
   {
    "name": "whisper-timestamped",
@@ -5401,7 +5429,7 @@
    ],
    "category": "Enhancement & Analysis",
    "momentum": 52,
-   "rank": 160
+   "rank": 161
   },
   {
    "name": "Real-Time-Voice-Cloning",
@@ -5410,8 +5438,8 @@
    "url": "https://github.com/CorentinJ/Real-Time-Voice-Cloning",
    "owner": "CorentinJ",
    "owner_avatar": "https://avatars.githubusercontent.com/u/12038136?v=4",
-   "stars": 60305,
-   "forks": 9332,
+   "stars": 60310,
+   "forks": 9331,
    "open_issues": 181,
    "language": "Python",
    "license": "NOASSERTION",
@@ -5428,7 +5456,7 @@
    ],
    "category": "Voice Agents & Realtime",
    "momentum": 51,
-   "rank": 161
+   "rank": 162
   },
   {
    "name": "PaddleSpeech",
@@ -5469,32 +5497,6 @@
    ],
    "category": "Toolkits & Frameworks",
    "momentum": 51,
-   "rank": 162
-  },
-  {
-   "name": "wav2letter",
-   "full_name": "flashlight/wav2letter",
-   "slug": "flashlight-wav2letter",
-   "url": "https://github.com/flashlight/wav2letter",
-   "owner": "flashlight",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/67613832?v=4",
-   "stars": 6441,
-   "forks": 982,
-   "open_issues": 107,
-   "language": "C++",
-   "license": "NOASSERTION",
-   "pushed_at": "2026-08-28T12:17:43Z",
-   "created_at": "2017-11-20T17:39:41Z",
-   "description": "Facebook AI Research's Automatic Speech Recognition Toolkit",
-   "topics": [
-    "cpp",
-    "deep-learning",
-    "end-to-end",
-    "speech-recognition",
-    "wav2letter"
-   ],
-   "category": "Toolkits & Frameworks",
-   "momentum": 51,
    "rank": 163
   },
   {
@@ -5504,8 +5506,8 @@
    "url": "https://github.com/coqui-ai/TTS",
    "owner": "coqui-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/75583352?v=4",
-   "stars": 46375,
-   "forks": 6168,
+   "stars": 46382,
+   "forks": 6169,
    "open_issues": 4,
    "language": "Python",
    "license": "MPL-2.0",
@@ -5538,6 +5540,95 @@
    "rank": 164
   },
   {
+   "name": "wav2letter",
+   "full_name": "flashlight/wav2letter",
+   "slug": "flashlight-wav2letter",
+   "url": "https://github.com/flashlight/wav2letter",
+   "owner": "flashlight",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/67613832?v=4",
+   "stars": 6440,
+   "forks": 982,
+   "open_issues": 107,
+   "language": "C++",
+   "license": "NOASSERTION",
+   "pushed_at": "2026-08-28T12:17:43Z",
+   "created_at": "2017-11-20T17:39:41Z",
+   "description": "Facebook AI Research's Automatic Speech Recognition Toolkit",
+   "topics": [
+    "cpp",
+    "deep-learning",
+    "end-to-end",
+    "speech-recognition",
+    "wav2letter"
+   ],
+   "category": "Toolkits & Frameworks",
+   "momentum": 50,
+   "rank": 165
+  },
+  {
+   "name": "ChatTTS",
+   "full_name": "2noise/ChatTTS",
+   "slug": "2noise-chattts",
+   "url": "https://github.com/2noise/ChatTTS",
+   "owner": "2noise",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/164844019?v=4",
+   "stars": 40229,
+   "forks": 4253,
+   "open_issues": 62,
+   "language": "Python",
+   "license": "AGPL-3.0",
+   "pushed_at": "2026-04-10T16:33:48Z",
+   "created_at": "2024-05-27T18:26:49Z",
+   "description": "A generative speech model for daily dialogue.",
+   "topics": [
+    "agent",
+    "chat",
+    "chatgpt",
+    "chattts",
+    "chinese",
+    "chinese-language",
+    "english",
+    "english-language",
+    "gpt",
+    "llm",
+    "llm-agent",
+    "natural-language-inference",
+    "python",
+    "text-to-speech",
+    "torch",
+    "torchaudio",
+    "tts"
+   ],
+   "category": "Voice Agents & Realtime",
+   "momentum": 49,
+   "rank": 166
+  },
+  {
+   "name": "OpenVoice",
+   "full_name": "myshell-ai/OpenVoice",
+   "slug": "myshell-ai-openvoice",
+   "url": "https://github.com/myshell-ai/OpenVoice",
+   "owner": "myshell-ai",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/127754094?v=4",
+   "stars": 38513,
+   "forks": 4327,
+   "open_issues": 324,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2025-04-19T16:00:00Z",
+   "created_at": "2023-11-29T12:17:01Z",
+   "description": "Instant voice cloning by MIT and MyShell. Audio foundation model.",
+   "topics": [
+    "text-to-speech",
+    "tts",
+    "voice-clone",
+    "zero-shot-tts"
+   ],
+   "category": "Voice Cloning & Conversion",
+   "momentum": 49,
+   "rank": 167
+  },
+  {
    "name": "VoiceMem",
    "full_name": "xzf-thu/VoiceMem",
    "slug": "xzf-thu-voicemem",
@@ -5568,101 +5659,99 @@
     "voice-assistant"
    ],
    "category": "Voice Agents & Realtime",
-   "momentum": 50,
-   "rank": 165
-  },
-  {
-   "name": "SpectralCluster",
-   "full_name": "wq2012/SpectralCluster",
-   "slug": "wq2012-spectralcluster",
-   "url": "https://github.com/wq2012/SpectralCluster",
-   "owner": "wq2012",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/3002724?v=4",
-   "stars": 560,
-   "forks": 76,
-   "open_issues": 2,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-10-28T21:16:18Z",
-   "created_at": "2019-01-18T18:05:48Z",
-   "description": "Python re-implementation of the (constrained) spectral clustering algorithms used in Google's speaker diarization papers.",
-   "topics": [
-    "auto-tune",
-    "clustering",
-    "constrained-clustering",
-    "machine-learning",
-    "python",
-    "speaker-diarization",
-    "spectral-clustering",
-    "unsupervised-clustering",
-    "unsupervised-learning"
-   ],
-   "category": "Enhancement & Analysis",
-   "momentum": 50,
-   "rank": 166
-  },
-  {
-   "name": "ChatTTS",
-   "full_name": "2noise/ChatTTS",
-   "slug": "2noise-chattts",
-   "url": "https://github.com/2noise/ChatTTS",
-   "owner": "2noise",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/164844019?v=4",
-   "stars": 40231,
-   "forks": 4254,
-   "open_issues": 62,
-   "language": "Python",
-   "license": "AGPL-3.0",
-   "pushed_at": "2026-04-10T16:33:48Z",
-   "created_at": "2024-05-27T18:26:49Z",
-   "description": "A generative speech model for daily dialogue.",
-   "topics": [
-    "agent",
-    "chat",
-    "chatgpt",
-    "chattts",
-    "chinese",
-    "chinese-language",
-    "english",
-    "english-language",
-    "gpt",
-    "llm",
-    "llm-agent",
-    "natural-language-inference",
-    "python",
-    "text-to-speech",
-    "torch",
-    "torchaudio",
-    "tts"
-   ],
-   "category": "Voice Agents & Realtime",
-   "momentum": 49,
-   "rank": 167
-  },
-  {
-   "name": "OpenVoice",
-   "full_name": "myshell-ai/OpenVoice",
-   "slug": "myshell-ai-openvoice",
-   "url": "https://github.com/myshell-ai/OpenVoice",
-   "owner": "myshell-ai",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/127754094?v=4",
-   "stars": 38518,
-   "forks": 4327,
-   "open_issues": 324,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2025-04-19T16:00:00Z",
-   "created_at": "2023-11-29T12:17:01Z",
-   "description": "Instant voice cloning by MIT and MyShell. Audio foundation model.",
-   "topics": [
-    "text-to-speech",
-    "tts",
-    "voice-clone",
-    "zero-shot-tts"
-   ],
-   "category": "Voice Cloning & Conversion",
    "momentum": 49,
    "rank": 168
+  },
+  {
+   "name": "Pixelle-Video",
+   "full_name": "ATH-MaaS/Pixelle-Video",
+   "slug": "ath-maas-pixelle-video",
+   "url": "https://github.com/ATH-MaaS/Pixelle-Video",
+   "owner": "ATH-MaaS",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/172576026?v=4",
+   "stars": 31204,
+   "forks": 4493,
+   "open_issues": 177,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-06-14T12:40:58Z",
+   "created_at": "2025-11-07T06:34:27Z",
+   "description": "🚀 AI 全自动短视频引擎 | AI Fully Automated Short Video Engine",
+   "topics": [
+    "aigc",
+    "comfyui",
+    "image-generation",
+    "tts",
+    "video-generation"
+   ],
+   "category": "Text-to-Speech",
+   "momentum": 48,
+   "rank": 169
+  },
+  {
+   "name": "so-vits-svc",
+   "full_name": "svc-develop-team/so-vits-svc",
+   "slug": "svc-develop-team-so-vits-svc",
+   "url": "https://github.com/svc-develop-team/so-vits-svc",
+   "owner": "svc-develop-team",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/127122328?v=4",
+   "stars": 27975,
+   "forks": 4973,
+   "open_issues": 27,
+   "language": "Python",
+   "license": "AGPL-3.0",
+   "pushed_at": "2023-11-11T13:11:31Z",
+   "created_at": "2023-03-10T09:31:09Z",
+   "description": "SoftVC VITS Singing Voice Conversion",
+   "topics": [
+    "ai",
+    "audio-analysis",
+    "deep-learning",
+    "flow",
+    "generative-adversarial-network",
+    "pytorch",
+    "singing-voice-conversion",
+    "so-vits-svc",
+    "sovits",
+    "speech",
+    "variational-inference",
+    "vc",
+    "vits",
+    "voice",
+    "voice-changer",
+    "voice-conversion",
+    "voiceconversion"
+   ],
+   "category": "Voice Cloning & Conversion",
+   "momentum": 48,
+   "rank": 170
+  },
+  {
+   "name": "whisper-diarization",
+   "full_name": "MahmoudAshraf97/whisper-diarization",
+   "slug": "mahmoudashraf97-whisper-diarization",
+   "url": "https://github.com/MahmoudAshraf97/whisper-diarization",
+   "owner": "MahmoudAshraf97",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/32404268?v=4",
+   "stars": 5675,
+   "forks": 501,
+   "open_issues": 42,
+   "language": "Jupyter Notebook",
+   "license": "BSD-2-Clause",
+   "pushed_at": "2026-08-15T09:11:27Z",
+   "created_at": "2023-01-25T23:18:09Z",
+   "description": "Automatic Speech Recognition with Speaker Diarization based on OpenAI Whisper",
+   "topics": [
+    "asr",
+    "speaker-diarization",
+    "speech",
+    "speech-recognition",
+    "speech-to-text",
+    "whisper"
+   ],
+   "category": "Enhancement & Analysis",
+   "momentum": 48,
+   "rank": 171
   },
   {
    "name": "vui",
@@ -5672,7 +5761,7 @@
    "owner": "fluxions-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/178551655?v=4",
    "stars": 796,
-   "forks": 83,
+   "forks": 84,
    "open_issues": 0,
    "language": "Python",
    "license": "NOASSERTION",
@@ -5702,97 +5791,6 @@
     "whisper"
    ],
    "category": "Voice Cloning & Conversion",
-   "momentum": 49,
-   "rank": 169
-  },
-  {
-   "name": "Pixelle-Video",
-   "full_name": "ATH-MaaS/Pixelle-Video",
-   "slug": "ath-maas-pixelle-video",
-   "url": "https://github.com/ATH-MaaS/Pixelle-Video",
-   "owner": "ATH-MaaS",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/172576026?v=4",
-   "stars": 31179,
-   "forks": 4491,
-   "open_issues": 176,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-06-14T12:40:58Z",
-   "created_at": "2025-11-07T06:34:27Z",
-   "description": "🚀 AI 全自动短视频引擎 | AI Fully Automated Short Video Engine",
-   "topics": [
-    "aigc",
-    "comfyui",
-    "image-generation",
-    "tts",
-    "video-generation"
-   ],
-   "category": "Text-to-Speech",
-   "momentum": 48,
-   "rank": 170
-  },
-  {
-   "name": "so-vits-svc",
-   "full_name": "svc-develop-team/so-vits-svc",
-   "slug": "svc-develop-team-so-vits-svc",
-   "url": "https://github.com/svc-develop-team/so-vits-svc",
-   "owner": "svc-develop-team",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/127122328?v=4",
-   "stars": 27980,
-   "forks": 4974,
-   "open_issues": 27,
-   "language": "Python",
-   "license": "AGPL-3.0",
-   "pushed_at": "2023-11-11T13:11:31Z",
-   "created_at": "2023-03-10T09:31:09Z",
-   "description": "SoftVC VITS Singing Voice Conversion",
-   "topics": [
-    "ai",
-    "audio-analysis",
-    "deep-learning",
-    "flow",
-    "generative-adversarial-network",
-    "pytorch",
-    "singing-voice-conversion",
-    "so-vits-svc",
-    "sovits",
-    "speech",
-    "variational-inference",
-    "vc",
-    "vits",
-    "voice",
-    "voice-changer",
-    "voice-conversion",
-    "voiceconversion"
-   ],
-   "category": "Voice Cloning & Conversion",
-   "momentum": 48,
-   "rank": 171
-  },
-  {
-   "name": "whisper-diarization",
-   "full_name": "MahmoudAshraf97/whisper-diarization",
-   "slug": "mahmoudashraf97-whisper-diarization",
-   "url": "https://github.com/MahmoudAshraf97/whisper-diarization",
-   "owner": "MahmoudAshraf97",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/32404268?v=4",
-   "stars": 5675,
-   "forks": 501,
-   "open_issues": 42,
-   "language": "Jupyter Notebook",
-   "license": "BSD-2-Clause",
-   "pushed_at": "2026-08-15T09:11:27Z",
-   "created_at": "2023-01-25T23:18:09Z",
-   "description": "Automatic Speech Recognition with Speaker Diarization based on OpenAI Whisper",
-   "topics": [
-    "asr",
-    "speaker-diarization",
-    "speech",
-    "speech-recognition",
-    "speech-to-text",
-    "whisper"
-   ],
-   "category": "Enhancement & Analysis",
    "momentum": 48,
    "rank": 172
   },
@@ -5828,6 +5826,30 @@
    "rank": 173
   },
   {
+   "name": "dia",
+   "full_name": "nari-labs/dia",
+   "slug": "nari-labs-dia",
+   "url": "https://github.com/nari-labs/dia",
+   "owner": "nari-labs",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/208232306?v=4",
+   "stars": 19449,
+   "forks": 1698,
+   "open_issues": 96,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2025-11-19T21:11:55Z",
+   "created_at": "2025-04-19T07:15:57Z",
+   "description": "A TTS model capable of generating ultra-realistic dialogue in one pass.",
+   "topics": [
+    "ai",
+    "open-weight",
+    "text-to-speech"
+   ],
+   "category": "Text-to-Speech",
+   "momentum": 46,
+   "rank": 174
+  },
+  {
    "name": "faster-whisper-GUI",
    "full_name": "CheshireCC/faster-whisper-GUI",
    "slug": "cheshirecc-faster-whisper-gui",
@@ -5853,30 +5875,6 @@
     "whisperx"
    ],
    "category": "Enhancement & Analysis",
-   "momentum": 47,
-   "rank": 174
-  },
-  {
-   "name": "dia",
-   "full_name": "nari-labs/dia",
-   "slug": "nari-labs-dia",
-   "url": "https://github.com/nari-labs/dia",
-   "owner": "nari-labs",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/208232306?v=4",
-   "stars": 19448,
-   "forks": 1696,
-   "open_issues": 95,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2025-11-19T21:11:55Z",
-   "created_at": "2025-04-19T07:15:57Z",
-   "description": "A TTS model capable of generating ultra-realistic dialogue in one pass.",
-   "topics": [
-    "ai",
-    "open-weight",
-    "text-to-speech"
-   ],
-   "category": "Text-to-Speech",
    "momentum": 46,
    "rank": 175
   },
@@ -5887,7 +5885,7 @@
    "url": "https://github.com/FireRedTeam/FireRedTTS3",
    "owner": "FireRedTeam",
    "owner_avatar": "https://avatars.githubusercontent.com/u/178460259?v=4",
-   "stars": 1682,
+   "stars": 1683,
    "forks": 31,
    "open_issues": 13,
    "language": "Python",
@@ -5907,9 +5905,9 @@
    "url": "https://github.com/QwenLM/Qwen3-TTS",
    "owner": "QwenLM",
    "owner_avatar": "https://avatars.githubusercontent.com/u/141221163?v=4",
-   "stars": 15604,
-   "forks": 1996,
-   "open_issues": 70,
+   "stars": 15638,
+   "forks": 2006,
+   "open_issues": 72,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-03-17T06:38:41Z",
@@ -5927,7 +5925,7 @@
    "url": "https://github.com/kaldi-asr/kaldi",
    "owner": "kaldi-asr",
    "owner_avatar": "https://avatars.githubusercontent.com/u/11650082?v=4",
-   "stars": 15521,
+   "stars": 15520,
    "forks": 5328,
    "open_issues": 262,
    "language": "Shell",
@@ -5998,8 +5996,8 @@
    "url": "https://github.com/yanshengjia/ml-road",
    "owner": "yanshengjia",
    "owner_avatar": "https://avatars.githubusercontent.com/u/8682800?v=4",
-   "stars": 5009,
-   "forks": 1723,
+   "stars": 5010,
+   "forks": 1724,
    "open_issues": 7,
    "language": "Python",
    "license": "MIT",
@@ -6027,8 +6025,8 @@
    "url": "https://github.com/harry0703/AudioNotes",
    "owner": "harry0703",
    "owner_avatar": "https://avatars.githubusercontent.com/u/4928832?v=4",
-   "stars": 2600,
-   "forks": 380,
+   "stars": 2599,
+   "forks": 381,
    "open_issues": 11,
    "language": "Python",
    "license": "MIT",
@@ -6077,52 +6075,13 @@
    "rank": 182
   },
   {
-   "name": "fullstack-agent",
-   "full_name": "jaredrhod/fullstack-agent",
-   "slug": "jaredrhod-fullstack-agent",
-   "url": "https://github.com/jaredrhod/fullstack-agent",
-   "owner": "jaredrhod",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/271634304?v=4",
-   "stars": 1321,
-   "forks": 425,
-   "open_issues": 12,
-   "language": "Batchfile",
-   "license": "AGPL-3.0",
-   "pushed_at": "2026-08-30T13:48:31Z",
-   "created_at": "2026-08-17T04:00:03Z",
-   "description": "Give your AI a full stack: memory, voice, face, and hands. This is the \"I want an AI agent\" shortcut. It sets up the entire jaredrhod stack for you with an installation wizard. Select which pieces you want or do it all!",
-   "topics": [
-    "agent-memory",
-    "ai",
-    "ai-agents",
-    "ai-assistant",
-    "ai-memory",
-    "anthropic",
-    "claude",
-    "claude-code",
-    "hand-tracking",
-    "jarvis",
-    "llm",
-    "local-first",
-    "obsidian",
-    "second-brain",
-    "speech-recognition",
-    "text-to-speech",
-    "visualizer",
-    "voice-assistant"
-   ],
-   "category": "Voice Agents & Realtime",
-   "momentum": 44,
-   "rank": 183
-  },
-  {
    "name": "piper",
    "full_name": "rhasspy/piper",
    "slug": "rhasspy-piper",
    "url": "https://github.com/rhasspy/piper",
    "owner": "rhasspy",
    "owner_avatar": "https://avatars.githubusercontent.com/u/59055969?v=4",
-   "stars": 11362,
+   "stars": 11366,
    "forks": 1147,
    "open_issues": 418,
    "language": "C++",
@@ -6137,7 +6096,7 @@
    ],
    "category": "Text-to-Speech",
    "momentum": 43,
-   "rank": 184
+   "rank": 183
   },
   {
    "name": "Amphion",
@@ -6147,7 +6106,7 @@
    "owner": "open-mmlab",
    "owner_avatar": "https://avatars.githubusercontent.com/u/10245193?v=4",
    "stars": 10369,
-   "forks": 861,
+   "forks": 860,
    "open_issues": 176,
    "language": "Python",
    "license": "MIT",
@@ -6175,7 +6134,7 @@
    ],
    "category": "Toolkits & Frameworks",
    "momentum": 43,
-   "rank": 185
+   "rank": 184
   },
   {
    "name": "TTS",
@@ -6184,7 +6143,7 @@
    "url": "https://github.com/mozilla/TTS",
    "owner": "mozilla",
    "owner_avatar": "https://avatars.githubusercontent.com/u/131524?v=4",
-   "stars": 10184,
+   "stars": 10183,
    "forks": 1310,
    "open_issues": 37,
    "language": "Jupyter Notebook",
@@ -6212,7 +6171,7 @@
    ],
    "category": "Text-to-Speech",
    "momentum": 43,
-   "rank": 186
+   "rank": 185
   },
   {
    "name": "DiffSinger",
@@ -6221,7 +6180,7 @@
    "url": "https://github.com/MoonInTheRiver/DiffSinger",
    "owner": "MoonInTheRiver",
    "owner_avatar": "https://avatars.githubusercontent.com/u/32165188?v=4",
-   "stars": 4945,
+   "stars": 4946,
    "forks": 838,
    "open_issues": 52,
    "language": "Python",
@@ -6244,27 +6203,7 @@
    ],
    "category": "Voice Cloning & Conversion",
    "momentum": 43,
-   "rank": 187
-  },
-  {
-   "name": "sopro",
-   "full_name": "samuel-vitorino/sopro",
-   "slug": "samuel-vitorino-sopro",
-   "url": "https://github.com/samuel-vitorino/sopro",
-   "owner": "samuel-vitorino",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/44442720?v=4",
-   "stars": 992,
-   "forks": 46,
-   "open_issues": 3,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-09-01T03:34:10Z",
-   "created_at": "2025-12-30T16:32:34Z",
-   "description": "A lightweight text-to-speech model with zero-shot voice cloning",
-   "topics": [],
-   "category": "Voice Cloning & Conversion",
-   "momentum": 43,
-   "rank": 188
+   "rank": 186
   },
   {
    "name": "audiblez",
@@ -6290,7 +6229,7 @@
    ],
    "category": "Text-to-Speech",
    "momentum": 42,
-   "rank": 189
+   "rank": 187
   },
   {
    "name": "clone-voice",
@@ -6316,7 +6255,7 @@
    ],
    "category": "Text-to-Speech",
    "momentum": 42,
-   "rank": 190
+   "rank": 188
   },
   {
    "name": "VoiceCraft",
@@ -6325,8 +6264,8 @@
    "url": "https://github.com/jasonppy/VoiceCraft",
    "owner": "jasonppy",
    "owner_avatar": "https://avatars.githubusercontent.com/u/47729801?v=4",
-   "stars": 8607,
-   "forks": 799,
+   "stars": 8606,
+   "forks": 798,
    "open_issues": 101,
    "language": "Jupyter Notebook",
    "license": "NOASSERTION",
@@ -6336,7 +6275,7 @@
    "topics": [],
    "category": "Text-to-Speech",
    "momentum": 42,
-   "rank": 191
+   "rank": 189
   },
   {
    "name": "ASRT_SpeechRecognition",
@@ -6345,8 +6284,8 @@
    "url": "https://github.com/nl8590687/ASRT_SpeechRecognition",
    "owner": "nl8590687",
    "owner_avatar": "https://avatars.githubusercontent.com/u/13351449?v=4",
-   "stars": 8402,
-   "forks": 1885,
+   "stars": 8400,
+   "forks": 1886,
    "open_issues": 112,
    "language": "Python",
    "license": "GPL-3.0",
@@ -6367,7 +6306,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 42,
-   "rank": 192
+   "rank": 190
   },
   {
    "name": "vits",
@@ -6376,7 +6315,7 @@
    "url": "https://github.com/jaywalnut310/vits",
    "owner": "jaywalnut310",
    "owner_avatar": "https://avatars.githubusercontent.com/u/20279210?v=4",
-   "stars": 7899,
+   "stars": 7898,
    "forks": 1364,
    "open_issues": 164,
    "language": "Python",
@@ -6393,7 +6332,7 @@
    ],
    "category": "Text-to-Speech",
    "momentum": 42,
-   "rank": 193
+   "rank": 191
   },
   {
    "name": "VALL-E-X",
@@ -6403,7 +6342,7 @@
    "owner": "Plachtaa",
    "owner_avatar": "https://avatars.githubusercontent.com/u/112609742?v=4",
    "stars": 7895,
-   "forks": 768,
+   "forks": 767,
    "open_issues": 98,
    "language": "Python",
    "license": "MIT",
@@ -6421,7 +6360,7 @@
    ],
    "category": "Enhancement & Analysis",
    "momentum": 42,
-   "rank": 194
+   "rank": 192
   },
   {
    "name": "MeloTTS",
@@ -6430,7 +6369,7 @@
    "url": "https://github.com/myshell-ai/MeloTTS",
    "owner": "myshell-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/127754094?v=4",
-   "stars": 7760,
+   "stars": 7762,
    "forks": 1080,
    "open_issues": 233,
    "language": "Python",
@@ -6451,7 +6390,7 @@
    ],
    "category": "Text-to-Speech",
    "momentum": 42,
-   "rank": 195
+   "rank": 193
   },
   {
    "name": "ChatTTS-ui",
@@ -6460,7 +6399,7 @@
    "url": "https://github.com/jianchang512/ChatTTS-ui",
    "owner": "jianchang512",
    "owner_avatar": "https://avatars.githubusercontent.com/u/3378335?v=4",
-   "stars": 7666,
+   "stars": 7667,
    "forks": 900,
    "open_issues": 201,
    "language": "Python",
@@ -6474,7 +6413,7 @@
    ],
    "category": "Text-to-Speech",
    "momentum": 42,
-   "rank": 196
+   "rank": 194
   },
   {
    "name": "ghost-pepper",
@@ -6494,7 +6433,27 @@
    "topics": [],
    "category": "Speech-to-Text",
    "momentum": 42,
-   "rank": 197
+   "rank": 195
+  },
+  {
+   "name": "sopro",
+   "full_name": "samuel-vitorino/sopro",
+   "slug": "samuel-vitorino-sopro",
+   "url": "https://github.com/samuel-vitorino/sopro",
+   "owner": "samuel-vitorino",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/44442720?v=4",
+   "stars": 992,
+   "forks": 46,
+   "open_issues": 3,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-09-01T03:34:10Z",
+   "created_at": "2025-12-30T16:32:34Z",
+   "description": "A lightweight text-to-speech model with zero-shot voice cloning",
+   "topics": [],
+   "category": "Voice Cloning & Conversion",
+   "momentum": 42,
+   "rank": 196
   },
   {
    "name": "Zonos",
@@ -6503,7 +6462,7 @@
    "url": "https://github.com/Zyphra/Zonos",
    "owner": "Zyphra",
    "owner_avatar": "https://avatars.githubusercontent.com/u/137229384?v=4",
-   "stars": 7251,
+   "stars": 7249,
    "forks": 809,
    "open_issues": 161,
    "language": "Python",
@@ -6514,7 +6473,7 @@
    "topics": [],
    "category": "Text-to-Speech",
    "momentum": 41,
-   "rank": 198
+   "rank": 197
   },
   {
    "name": "mycroft-core",
@@ -6552,7 +6511,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 41,
-   "rank": 199
+   "rank": 198
   },
   {
    "name": "Orpheus-TTS",
@@ -6561,7 +6520,7 @@
    "url": "https://github.com/canopyai/Orpheus-TTS",
    "owner": "canopyai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/157303550?v=4",
-   "stars": 6450,
+   "stars": 6453,
    "forks": 543,
    "open_issues": 129,
    "language": "Python",
@@ -6576,7 +6535,7 @@
    ],
    "category": "Voice Agents & Realtime",
    "momentum": 41,
-   "rank": 200
+   "rank": 199
   },
   {
    "name": "StyleTTS2",
@@ -6585,7 +6544,7 @@
    "url": "https://github.com/yl4579/StyleTTS2",
    "owner": "yl4579",
    "owner_avatar": "https://avatars.githubusercontent.com/u/71044569?v=4",
-   "stars": 6402,
+   "stars": 6403,
    "forks": 716,
    "open_issues": 119,
    "language": "Python",
@@ -6609,7 +6568,7 @@
    ],
    "category": "Text-to-Speech",
    "momentum": 41,
-   "rank": 201
+   "rank": 200
   },
   {
    "name": "parlor",
@@ -6618,7 +6577,7 @@
    "url": "https://github.com/fikrikarim/parlor",
    "owner": "fikrikarim",
    "owner_avatar": "https://avatars.githubusercontent.com/u/13066728?v=4",
-   "stars": 2118,
+   "stars": 2119,
    "forks": 279,
    "open_issues": 1,
    "language": "Python",
@@ -6643,7 +6602,7 @@
    ],
    "category": "Voice Agents & Realtime",
    "momentum": 41,
-   "rank": 202
+   "rank": 201
   },
   {
    "name": "EVA-OS",
@@ -6652,7 +6611,7 @@
    "url": "https://github.com/AutoArk/EVA-OS",
    "owner": "AutoArk",
    "owner_avatar": "https://avatars.githubusercontent.com/u/224494850?v=4",
-   "stars": 1807,
+   "stars": 1808,
    "forks": 116,
    "open_issues": 2,
    "language": "",
@@ -6671,7 +6630,7 @@
    ],
    "category": "Voice Agents & Realtime",
    "momentum": 40,
-   "rank": 203
+   "rank": 202
   },
   {
    "name": "ClearerVoice-Studio",
@@ -6680,7 +6639,7 @@
    "url": "https://github.com/modelscope/ClearerVoice-Studio",
    "owner": "modelscope",
    "owner_avatar": "https://avatars.githubusercontent.com/u/109945100?v=4",
-   "stars": 4757,
+   "stars": 4758,
    "forks": 400,
    "open_issues": 101,
    "language": "Python",
@@ -6703,7 +6662,7 @@
    ],
    "category": "Toolkits & Frameworks",
    "momentum": 39,
-   "rank": 204
+   "rank": 203
   },
   {
    "name": "whisper-jax",
@@ -6729,7 +6688,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 39,
-   "rank": 205
+   "rank": 204
   },
   {
    "name": "WhisperSpeech",
@@ -6739,7 +6698,7 @@
    "owner": "WhisperSpeech",
    "owner_avatar": "https://avatars.githubusercontent.com/u/170036162?v=4",
    "stars": 4661,
-   "forks": 281,
+   "forks": 282,
    "open_issues": 46,
    "language": "Jupyter Notebook",
    "license": "MIT",
@@ -6753,7 +6712,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 39,
-   "rank": 206
+   "rank": 205
   },
   {
    "name": "ultravox",
@@ -6778,7 +6737,7 @@
    ],
    "category": "Voice Agents & Realtime",
    "momentum": 39,
-   "rank": 207
+   "rank": 206
   },
   {
    "name": "metavoice-src",
@@ -6808,7 +6767,7 @@
    ],
    "category": "Text-to-Speech",
    "momentum": 39,
-   "rank": 208
+   "rank": 207
   },
   {
    "name": "distil-whisper",
@@ -6832,7 +6791,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 39,
-   "rank": 209
+   "rank": 208
   },
   {
    "name": "Qwen3-ASR",
@@ -6841,8 +6800,8 @@
    "url": "https://github.com/QwenLM/Qwen3-ASR",
    "owner": "QwenLM",
    "owner_avatar": "https://avatars.githubusercontent.com/u/141221163?v=4",
-   "stars": 4098,
-   "forks": 377,
+   "stars": 4109,
+   "forks": 378,
    "open_issues": 34,
    "language": "Python",
    "license": "Apache-2.0",
@@ -6852,7 +6811,7 @@
    "topics": [],
    "category": "Speech-to-Text",
    "momentum": 39,
-   "rank": 210
+   "rank": 209
   },
   {
    "name": "speech-to-text-wavenet",
@@ -6872,7 +6831,7 @@
    "topics": [],
    "category": "Speech-to-Text",
    "momentum": 39,
-   "rank": 211
+   "rank": 210
   },
   {
    "name": "TensorFlowTTS",
@@ -6913,7 +6872,7 @@
    ],
    "category": "Voice Agents & Realtime",
    "momentum": 39,
-   "rank": 212
+   "rank": 211
   },
   {
    "name": "seed-vc",
@@ -6936,7 +6895,7 @@
    ],
    "category": "Voice Cloning & Conversion",
    "momentum": 38,
-   "rank": 213
+   "rank": 212
   },
   {
    "name": "olivia",
@@ -6971,7 +6930,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 38,
-   "rank": 214
+   "rank": 213
   },
   {
    "name": "whisper_streaming",
@@ -6991,7 +6950,7 @@
    "topics": [],
    "category": "Voice Agents & Realtime",
    "momentum": 38,
-   "rank": 215
+   "rank": 214
   },
   {
    "name": "whisper-web",
@@ -7014,6 +6973,37 @@
     "whisper"
    ],
    "category": "Speech-to-Text",
+   "momentum": 38,
+   "rank": 215
+  },
+  {
+   "name": "3D-Speaker",
+   "full_name": "modelscope/3D-Speaker",
+   "slug": "modelscope-3d-speaker",
+   "url": "https://github.com/modelscope/3D-Speaker",
+   "owner": "modelscope",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/109945100?v=4",
+   "stars": 3263,
+   "forks": 275,
+   "open_issues": 5,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2025-12-08T07:20:17Z",
+   "created_at": "2023-03-06T04:05:27Z",
+   "description": "A Repository for Single- and Multi-modal Speaker Verification, Speaker Recognition and Speaker Diarization",
+   "topics": [
+    "3d-speaker",
+    "campplus",
+    "cnceleb",
+    "eres2net",
+    "language-identification",
+    "modelscope",
+    "sdpn",
+    "speaker-diarization",
+    "speaker-verification",
+    "voxceleb"
+   ],
+   "category": "Enhancement & Analysis",
    "momentum": 38,
    "rank": 216
   },
@@ -7052,44 +7042,13 @@
    "rank": 217
   },
   {
-   "name": "3D-Speaker",
-   "full_name": "modelscope/3D-Speaker",
-   "slug": "modelscope-3d-speaker",
-   "url": "https://github.com/modelscope/3D-Speaker",
-   "owner": "modelscope",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/109945100?v=4",
-   "stars": 3260,
-   "forks": 275,
-   "open_issues": 5,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2025-12-08T07:20:17Z",
-   "created_at": "2023-03-06T04:05:27Z",
-   "description": "A Repository for Single- and Multi-modal Speaker Verification, Speaker Recognition and Speaker Diarization",
-   "topics": [
-    "3d-speaker",
-    "campplus",
-    "cnceleb",
-    "eres2net",
-    "language-identification",
-    "modelscope",
-    "sdpn",
-    "speaker-diarization",
-    "speaker-verification",
-    "voxceleb"
-   ],
-   "category": "Enhancement & Analysis",
-   "momentum": 38,
-   "rank": 218
-  },
-  {
    "name": "MisoTTS",
    "full_name": "MisoLabsAI/MisoTTS",
    "slug": "misolabsai-misotts",
    "url": "https://github.com/MisoLabsAI/MisoTTS",
    "owner": "MisoLabsAI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/276445684?v=4",
-   "stars": 3250,
+   "stars": 3249,
    "forks": 320,
    "open_issues": 22,
    "language": "Python",
@@ -7100,7 +7059,7 @@
    "topics": [],
    "category": "Text-to-Speech",
    "momentum": 38,
-   "rank": 219
+   "rank": 218
   },
   {
    "name": "alexandria-audiobook",
@@ -7110,7 +7069,7 @@
    "owner": "Finrandojin",
    "owner_avatar": "https://avatars.githubusercontent.com/u/30663969?v=4",
    "stars": 1163,
-   "forks": 147,
+   "forks": 146,
    "open_issues": 29,
    "language": "Python",
    "license": "MIT",
@@ -7140,7 +7099,7 @@
    ],
    "category": "Voice Cloning & Conversion",
    "momentum": 38,
-   "rank": 220
+   "rank": 219
   },
   {
    "name": "delayed-streams-modeling",
@@ -7149,7 +7108,7 @@
    "url": "https://github.com/kyutai-labs/delayed-streams-modeling",
    "owner": "kyutai-labs",
    "owner_avatar": "https://avatars.githubusercontent.com/u/151010778?v=4",
-   "stars": 3065,
+   "stars": 3066,
    "forks": 317,
    "open_issues": 43,
    "language": "Python",
@@ -7160,7 +7119,7 @@
    "topics": [],
    "category": "Toolkits & Frameworks",
    "momentum": 37,
-   "rank": 221
+   "rank": 220
   },
   {
    "name": "jarvis",
@@ -7184,7 +7143,7 @@
    ],
    "category": "Voice Agents & Realtime",
    "momentum": 37,
-   "rank": 222
+   "rank": 221
   },
   {
    "name": "tacotron",
@@ -7194,7 +7153,7 @@
    "owner": "keithito",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1945356?v=4",
    "stars": 2994,
-   "forks": 933,
+   "forks": 932,
    "open_issues": 135,
    "language": "Python",
    "license": "MIT",
@@ -7211,7 +7170,7 @@
    ],
    "category": "Text-to-Speech",
    "momentum": 37,
-   "rank": 223
+   "rank": 222
   },
   {
    "name": "GPA",
@@ -7239,7 +7198,7 @@
    ],
    "category": "Voice Cloning & Conversion",
    "momentum": 37,
-   "rank": 224
+   "rank": 223
   },
   {
    "name": "Bark-Voice-Cloning",
@@ -7259,7 +7218,7 @@
    "topics": [],
    "category": "Voice Cloning & Conversion",
    "momentum": 37,
-   "rank": 225
+   "rank": 224
   },
   {
    "name": "whisper-vits-svc",
@@ -7290,7 +7249,7 @@
    ],
    "category": "Voice Cloning & Conversion",
    "momentum": 37,
-   "rank": 226
+   "rank": 225
   },
   {
    "name": "Automatic_Speech_Recognition",
@@ -7329,7 +7288,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 37,
-   "rank": 227
+   "rank": 226
   },
   {
    "name": "MARS5-TTS",
@@ -7338,7 +7297,7 @@
    "url": "https://github.com/Camb-ai/MARS5-TTS",
    "owner": "Camb-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/106663884?v=4",
-   "stars": 2809,
+   "stars": 2808,
    "forks": 243,
    "open_issues": 11,
    "language": "Jupyter Notebook",
@@ -7356,7 +7315,7 @@
    ],
    "category": "Text-to-Speech",
    "momentum": 37,
-   "rank": 228
+   "rank": 227
   },
   {
    "name": "gTTS",
@@ -7366,7 +7325,7 @@
    "owner": "pndurette",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1653771?v=4",
    "stars": 2643,
-   "forks": 391,
+   "forks": 390,
    "open_issues": 25,
    "language": "Python",
    "license": "MIT",
@@ -7386,7 +7345,7 @@
    ],
    "category": "Text-to-Speech",
    "momentum": 37,
-   "rank": 229
+   "rank": 228
   },
   {
    "name": "STT",
@@ -7417,7 +7376,7 @@
    ],
    "category": "Toolkits & Frameworks",
    "momentum": 37,
-   "rank": 230
+   "rank": 229
   },
   {
    "name": "juliusjs",
@@ -7437,7 +7396,7 @@
    "topics": [],
    "category": "Speech-to-Text",
    "momentum": 36,
-   "rank": 231
+   "rank": 230
   },
   {
    "name": "pytorch-kaldi",
@@ -7446,8 +7405,8 @@
    "url": "https://github.com/mravanelli/pytorch-kaldi",
    "owner": "mravanelli",
    "owner_avatar": "https://avatars.githubusercontent.com/u/16886998?v=4",
-   "stars": 2405,
-   "forks": 441,
+   "stars": 2404,
+   "forks": 440,
    "open_issues": 26,
    "language": "Python",
    "license": "",
@@ -7475,7 +7434,7 @@
    ],
    "category": "Toolkits & Frameworks",
    "momentum": 36,
-   "rank": 232
+   "rank": 231
   },
   {
    "name": "hifi-gan",
@@ -7504,7 +7463,7 @@
    ],
    "category": "Text-to-Speech",
    "momentum": 36,
-   "rank": 233
+   "rank": 232
   },
   {
    "name": "wavenet_vocoder",
@@ -7533,7 +7492,7 @@
    ],
    "category": "Text-to-Speech",
    "momentum": 36,
-   "rank": 234
+   "rank": 233
   },
   {
    "name": "Tacotron-2",
@@ -7561,7 +7520,7 @@
    ],
    "category": "Text-to-Speech",
    "momentum": 36,
-   "rank": 235
+   "rank": 234
   },
   {
    "name": "openai-edge-tts",
@@ -7601,7 +7560,7 @@
    ],
    "category": "Text-to-Speech",
    "momentum": 36,
-   "rank": 236
+   "rank": 235
   },
   {
    "name": "soloud",
@@ -7610,7 +7569,7 @@
    "url": "https://github.com/jarikomppa/soloud",
    "owner": "jarikomppa",
    "owner_avatar": "https://avatars.githubusercontent.com/u/4472647?v=4",
-   "stars": 2214,
+   "stars": 2215,
    "forks": 358,
    "open_issues": 121,
    "language": "C",
@@ -7642,7 +7601,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 36,
-   "rank": 237
+   "rank": 236
   },
   {
    "name": "tensorflow-speech-recognition",
@@ -7669,7 +7628,7 @@
    ],
    "category": "Toolkits & Frameworks",
    "momentum": 36,
-   "rank": 238
+   "rank": 237
   },
   {
    "name": "deepspeech.pytorch",
@@ -7689,7 +7648,7 @@
    "topics": [],
    "category": "Speech-to-Text",
    "momentum": 36,
-   "rank": 239
+   "rank": 238
   },
   {
    "name": "senko",
@@ -7699,7 +7658,7 @@
    "owner": "narcotic-sh",
    "owner_avatar": "https://avatars.githubusercontent.com/u/159318243?v=4",
    "stars": 317,
-   "forks": 29,
+   "forks": 30,
    "open_issues": 1,
    "language": "Python",
    "license": "MIT",
@@ -7718,7 +7677,7 @@
    ],
    "category": "Enhancement & Analysis",
    "momentum": 36,
-   "rank": 240
+   "rank": 239
   },
   {
    "name": "diart",
@@ -7746,7 +7705,7 @@
    ],
    "category": "Voice Agents & Realtime",
    "momentum": 35,
-   "rank": 241
+   "rank": 240
   },
   {
    "name": "FireRedASR",
@@ -7777,7 +7736,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 35,
-   "rank": 242
+   "rank": 241
   },
   {
    "name": "masr",
@@ -7802,7 +7761,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 35,
-   "rank": 243
+   "rank": 242
   },
   {
    "name": "julius",
@@ -7811,7 +7770,7 @@
    "url": "https://github.com/julius-speech/julius",
    "owner": "julius-speech",
    "owner_avatar": "https://avatars.githubusercontent.com/u/12144976?v=4",
-   "stars": 1942,
+   "stars": 1943,
    "forks": 302,
    "open_issues": 105,
    "language": "C",
@@ -7827,7 +7786,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 35,
-   "rank": 244
+   "rank": 243
   },
   {
    "name": "alan-sdk-ios",
@@ -7861,7 +7820,7 @@
    ],
    "category": "Toolkits & Frameworks",
    "momentum": 35,
-   "rank": 245
+   "rank": 244
   },
   {
    "name": "wer_are_we",
@@ -7885,7 +7844,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 35,
-   "rank": 246
+   "rank": 245
   },
   {
    "name": "alan-sdk-android",
@@ -7923,7 +7882,7 @@
    ],
    "category": "Toolkits & Frameworks",
    "momentum": 35,
-   "rank": 247
+   "rank": 246
   },
   {
    "name": "bailing",
@@ -7956,7 +7915,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 35,
-   "rank": 248
+   "rank": 247
   },
   {
    "name": "alan-sdk-flutter",
@@ -7995,7 +7954,7 @@
    ],
    "category": "Toolkits & Frameworks",
    "momentum": 35,
-   "rank": 249
+   "rank": 248
   },
   {
    "name": "jovo-framework",
@@ -8026,7 +7985,7 @@
    ],
    "category": "Toolkits & Frameworks",
    "momentum": 34,
-   "rank": 250
+   "rank": 249
   },
   {
    "name": "alan-sdk-ionic",
@@ -8064,7 +8023,7 @@
    ],
    "category": "Toolkits & Frameworks",
    "momentum": 34,
-   "rank": 251
+   "rank": 250
   },
   {
    "name": "video-analyzer",
@@ -8073,9 +8032,9 @@
    "url": "https://github.com/byjlw/video-analyzer",
    "owner": "byjlw",
    "owner_avatar": "https://avatars.githubusercontent.com/u/5281939?v=4",
-   "stars": 1637,
-   "forks": 228,
-   "open_issues": 7,
+   "stars": 1636,
+   "forks": 229,
+   "open_issues": 8,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-04-19T19:29:05Z",
@@ -8089,7 +8048,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 34,
-   "rank": 252
+   "rank": 251
   },
   {
    "name": "uis-rnn",
@@ -8117,7 +8076,7 @@
    ],
    "category": "Enhancement & Analysis",
    "momentum": 34,
-   "rank": 253
+   "rank": 252
   },
   {
    "name": "Chatterbox-TTS-Server",
@@ -8126,8 +8085,8 @@
    "url": "https://github.com/devnen/Chatterbox-TTS-Server",
    "owner": "devnen",
    "owner_avatar": "https://avatars.githubusercontent.com/u/195903272?v=4",
-   "stars": 1553,
-   "forks": 382,
+   "stars": 1552,
+   "forks": 381,
    "open_issues": 67,
    "language": "Python",
    "license": "MIT",
@@ -8157,7 +8116,7 @@
    ],
    "category": "Voice Cloning & Conversion",
    "momentum": 34,
-   "rank": 254
+   "rank": 253
   },
   {
    "name": "Voice-Cloning-App",
@@ -8185,7 +8144,7 @@
    ],
    "category": "Text-to-Speech",
    "momentum": 34,
-   "rank": 255
+   "rank": 254
   },
   {
    "name": "VideoChat",
@@ -8218,7 +8177,7 @@
    ],
    "category": "Voice Cloning & Conversion",
    "momentum": 33,
-   "rank": 256
+   "rank": 255
   },
   {
    "name": "merlin",
@@ -8248,7 +8207,7 @@
    ],
    "category": "Text-to-Speech",
    "momentum": 33,
-   "rank": 257
+   "rank": 256
   },
   {
    "name": "Twocast",
@@ -8273,7 +8232,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 33,
-   "rank": 258
+   "rank": 257
   },
   {
    "name": "audio-webui",
@@ -8311,7 +8270,7 @@
    ],
    "category": "Voice Cloning & Conversion",
    "momentum": 33,
-   "rank": 259
+   "rank": 258
   },
   {
    "name": "Qwen3-Audiobook-Converter",
@@ -8320,7 +8279,7 @@
    "url": "https://github.com/WhiskeyCoder/Qwen3-Audiobook-Converter",
    "owner": "WhiskeyCoder",
    "owner_avatar": "https://avatars.githubusercontent.com/u/153781818?v=4",
-   "stars": 1124,
+   "stars": 1125,
    "forks": 130,
    "open_issues": 4,
    "language": "Python",
@@ -8331,7 +8290,7 @@
    "topics": [],
    "category": "Voice Cloning & Conversion",
    "momentum": 33,
-   "rank": 260
+   "rank": 259
   },
   {
    "name": "autovc",
@@ -8358,7 +8317,7 @@
    ],
    "category": "Text-to-Speech",
    "momentum": 33,
-   "rank": 261
+   "rank": 260
   },
   {
    "name": "YourTTS",
@@ -8384,7 +8343,7 @@
    ],
    "category": "Voice Cloning & Conversion",
    "momentum": 32,
-   "rank": 262
+   "rank": 261
   },
   {
    "name": "Step-Audio-EditX",
@@ -8416,7 +8375,7 @@
    ],
    "category": "Enhancement & Analysis",
    "momentum": 32,
-   "rank": 263
+   "rank": 262
   },
   {
    "name": "NISQA",
@@ -8425,7 +8384,7 @@
    "url": "https://github.com/gabrielmittag/NISQA",
    "owner": "gabrielmittag",
    "owner_avatar": "https://avatars.githubusercontent.com/u/33029509?v=4",
-   "stars": 991,
+   "stars": 992,
    "forks": 156,
    "open_issues": 8,
    "language": "Python",
@@ -8447,7 +8406,7 @@
    ],
    "category": "Text-to-Speech",
    "momentum": 32,
-   "rank": 264
+   "rank": 263
   },
   {
    "name": "transcriptionstream",
@@ -8478,7 +8437,7 @@
    ],
    "category": "Enhancement & Analysis",
    "momentum": 32,
-   "rank": 265
+   "rank": 264
   },
   {
    "name": "Multilingual_Text_to_Speech",
@@ -8505,7 +8464,7 @@
    ],
    "category": "Voice Cloning & Conversion",
    "momentum": 31,
-   "rank": 266
+   "rank": 265
   },
   {
    "name": "FreeVC",
@@ -8515,7 +8474,7 @@
    "owner": "OlaWod",
    "owner_avatar": "https://avatars.githubusercontent.com/u/32514635?v=4",
    "stars": 720,
-   "forks": 128,
+   "forks": 127,
    "open_issues": 49,
    "language": "Python",
    "license": "MIT",
@@ -8529,7 +8488,7 @@
    ],
    "category": "Voice Cloning & Conversion",
    "momentum": 31,
-   "rank": 267
+   "rank": 266
   },
   {
    "name": "bark-voice-cloning-HuBERT-quantizer",
@@ -8555,7 +8514,7 @@
    ],
    "category": "Text-to-Speech",
    "momentum": 31,
-   "rank": 268
+   "rank": 267
   },
   {
    "name": "SpeechSplit",
@@ -8579,7 +8538,7 @@
    ],
    "category": "Speech-to-Text",
    "momentum": 30,
-   "rank": 269
+   "rank": 268
   },
   {
    "name": "pyannote-whisper",
@@ -8606,7 +8565,7 @@
    ],
    "category": "Enhancement & Analysis",
    "momentum": 30,
-   "rank": 270
+   "rank": 269
   },
   {
    "name": "lora-svc",
@@ -8637,7 +8596,7 @@
    ],
    "category": "Voice Cloning & Conversion",
    "momentum": 30,
-   "rank": 271
+   "rank": 270
   },
   {
    "name": "vits2",
@@ -8666,7 +8625,7 @@
    ],
    "category": "Text-to-Speech",
    "momentum": 30,
-   "rank": 272
+   "rank": 271
   },
   {
    "name": "sprocket",
@@ -8691,7 +8650,7 @@
    ],
    "category": "Voice Cloning & Conversion",
    "momentum": 30,
-   "rank": 273
+   "rank": 272
   },
   {
    "name": "CycleGAN-VC2",
@@ -8723,8 +8682,8 @@
     "voice-conversion"
    ],
    "category": "Voice Cloning & Conversion",
-   "momentum": 30,
-   "rank": 274
+   "momentum": 29,
+   "rank": 273
   },
   {
    "name": "knn-vc",
@@ -8733,8 +8692,8 @@
    "url": "https://github.com/bshall/knn-vc",
    "owner": "bshall",
    "owner_avatar": "https://avatars.githubusercontent.com/u/24506100?v=4",
-   "stars": 531,
-   "forks": 76,
+   "stars": 530,
+   "forks": 75,
    "open_issues": 7,
    "language": "Python",
    "license": "NOASSERTION",
@@ -8752,7 +8711,7 @@
    ],
    "category": "Voice Cloning & Conversion",
    "momentum": 29,
-   "rank": 275
+   "rank": 274
   },
   {
    "name": "Voice-Converter-CycleGAN",
@@ -8776,7 +8735,7 @@
    ],
    "category": "Voice Cloning & Conversion",
    "momentum": 29,
-   "rank": 276
+   "rank": 275
   },
   {
    "name": "rvc-webui",
@@ -8801,7 +8760,7 @@
    ],
    "category": "Voice Cloning & Conversion",
    "momentum": 29,
-   "rank": 277
+   "rank": 276
   },
   {
    "name": "StarGAN-Voice-Conversion",
@@ -8825,7 +8784,7 @@
    ],
    "category": "Voice Cloning & Conversion",
    "momentum": 29,
-   "rank": 278
+   "rank": 277
   },
   {
    "name": "StarGANv2-VC",
@@ -8834,7 +8793,7 @@
    "url": "https://github.com/yl4579/StarGANv2-VC",
    "owner": "yl4579",
    "owner_avatar": "https://avatars.githubusercontent.com/u/71044569?v=4",
-   "stars": 521,
+   "stars": 520,
    "forks": 108,
    "open_issues": 16,
    "language": "Python",
@@ -8853,7 +8812,7 @@
    ],
    "category": "Toolkits & Frameworks",
    "momentum": 29,
-   "rank": 279
+   "rank": 278
   },
   {
    "name": "gantts",
@@ -8879,7 +8838,7 @@
    ],
    "category": "Voice Cloning & Conversion",
    "momentum": 29,
-   "rank": 280
+   "rank": 279
   },
   {
    "name": "Speaker-Diarization",
@@ -8905,7 +8864,7 @@
    ],
    "category": "Enhancement & Analysis",
    "momentum": 29,
-   "rank": 281
+   "rank": 280
   },
   {
    "name": "subtitles-view",
@@ -8934,6 +8893,46 @@
     "voice-conversion"
    ],
    "category": "Speech-to-Text",
+   "momentum": 29,
+   "rank": 281
+  },
+  {
+   "name": "speech_dataset",
+   "full_name": "double22a/speech_dataset",
+   "slug": "double22a-speech-dataset",
+   "url": "https://github.com/double22a/speech_dataset",
+   "owner": "double22a",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/18691173?v=4",
+   "stars": 469,
+   "forks": 81,
+   "open_issues": 2,
+   "language": "",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-01-04T11:47:26Z",
+   "created_at": "2021-04-07T06:48:08Z",
+   "description": "The dataset of Speech Recognition",
+   "topics": [
+    "asr",
+    "audio",
+    "automatic-speech-recognition",
+    "dataset",
+    "deep-learning",
+    "deep-neural-networks",
+    "speech",
+    "speech-diarization",
+    "speech-enhancement",
+    "speech-recognition",
+    "speech-segmentation",
+    "speech-separation",
+    "speech-synthesis",
+    "speech-to-text",
+    "speech-translation",
+    "text-to-speech",
+    "tts",
+    "voice-conversion",
+    "wav"
+   ],
+   "category": "Enhancement & Analysis",
    "momentum": 29,
    "rank": 282
   },
